@@ -1,47 +1,187 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "level": "normal",
   "signals": {
     "newsDailyVolumeRisk": 46.0,
-    "socialDailyVolumeRisk": 0.0,
-    "negativeSocialShare": 8.1,
+    "socialDailyVolumeRisk": 28.3,
+    "negativeSocialShare": 16.7,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=16; prior-7d median=20.0; robust z=-0.27",
-    "socialVolume": "today=1; prior-7d median=44.0; robust z=-4.89"
+    "newsVolume": "today=21; prior-7d median=23.0; robust z=-0.27",
+    "socialVolume": "today=3; prior-7d median=33.0; robust z=-1.45"
   },
   "verifiedRedEvents": [],
   "highRiskPendingEvents": [],
   "lowEvidenceLeads": [
     {
-      "id": "llm-ad169e76a423",
-      "eventType": "regulatory_action",
+      "id": "llm-bb2726bd41aa",
+      "eventType": "industry_update",
+      "severity": 0.3,
+      "entities": [
+        "AFTECH",
+        "Chatpindar"
+      ],
+      "headline": "AFTECH Luncurkan Chatpindar, Asisten AI Gratis untuk Cek Legalitas Pinjol - Infobanknews",
+      "headlineZh": "AFTECH推出AI工具Chatpindar查网贷合法性",
+      "summaryZh": "行业协会AFTECH发布免费AI助手Chatpindar，供公众核查线上借贷平台合法性，属行业自律性工具发布。",
+      "rationale": "协会发布工具，属常规行业动态",
+      "independentSourceCount": 3,
+      "domains": [
+        "carisinyal.com",
+        "id.tradingview.com",
+        "infobanknews.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "e61fe97daf227a1b",
+        "2bf242ea9db16cd7",
+        "d39efbbfedfdf6b9"
+      ],
+      "articles": [
+        {
+          "title": "AFTECH Luncurkan Chatpindar, Asisten AI Gratis untuk Cek Legalitas Pinjol - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkc5ZjhDWHBuOFVuald1aC1UTTZzWGNtMU1ZajZIZF9JV3g3S0VfU3cxQklYa0FvVWRRRzBUdWtRNFJsdlZfMWhkSThvZFlyMHp1SmlpeDF3UFQ1eUtYclpRSXVYZ3RzOEhKdThqN19vUmpxaFhxbkdfQzBSSlNxM3FBRUNQSF84bFpwTVdENEFtdzVrS2tFcTM0MGlzZw?oc=5"
+        },
+        {
+          "title": "Kini Masyarakat Bisa Cek Pinjol Legal atau Ilegal Lewat AI, Begini Caranya - Carisinyal",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfRmgzV25PcUhNWnA5Vlk3VG5BX1hpNjdpS0FoeWptZ0kxX0pSU1Btam9TTVp3OTJ5MHh1M1lydzBvVXdPcjBsTDZoOHZld0pfanl3NzljTzlaTWxCVlRhbEVhaU1JNV94dkRIeA?oc=5"
+        },
+        {
+          "title": "Perluas Literasi Keuangan, Aftech dan Aftech LPD Luncurkan Chatpindar - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ybWZSeG1DSEtqS05kWTBpRmN4cTAzSk9sbkdreE1kbDdpSy1DU0pYQk9KTkY4dzFnWGdiNFZ5bVNzRTFLc2xtZ2dWaU14TlNIU016NmU3QUlPZzZkREQxakZJUmx6Zw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-3272343649b6",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.55,
+      "entities": [
+        "Polda DIY",
+        "Ditreskrimsus Polda DIY"
+      ],
+      "headline": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Tribratanews",
+      "headlineZh": "日惹警方破获网贷咨询诈骗案",
+      "summaryZh": "日惹警方破获以网贷咨询为幌子的网络诈骗，受害者损失2500万印尼盾，已立案侦查。",
+      "rationale": "警方立案侦破的诈骗案，属事件",
+      "independentSourceCount": 4,
+      "domains": [
+        "jogja.polri.go.id",
+        "radarjogja.jawapos.com",
+        "sorot.co",
+        "tribratanews.polri.go.id"
+      ],
+      "hasPrimarySource": true,
+      "articleIds": [
+        "5910925d661c8779",
+        "487fb09f501fd224",
+        "0098c6ea31719645",
+        "783d2dd124c8f1a2"
+      ],
+      "articles": [
+        {
+          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVm9hWkZDa2ZCdVdRRkw0cFJKd3ktenA3eTlJOUVvRE9WY2w2WXF3QldDcDJaYmhlV1h3bWEyR3dkZ2dCQ3dEYXg1MC1BV3hfcUJBQlZmeVFpU3Zfb1E4dkFfcTJtLVhiYXEtM0ZDR0ZZN3RaVzRqTlBqWVpydHdsdFRWUVo0Y1ZuZzhaWVJNc2VfbjdhM09jQ0ZWSkFIa0FrelZzb1V5dXdQWXhBM19fUHFya3FDaGpNWEQxS04xNFQ4YU1CbmZYRkFsQQ?oc=5"
+        },
+        {
+          "title": "DIT RESKRIMSUS - Ditreskrimsus Polda DIY Ungkap Penipuan Online Bermodus Jasa Konsultasi Pinjol, Korban Rugi Rp25 Juta - Polda DIY",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOU1kSzN5RDZjOURuVXFWM2ctSzY4cWlvY3EtaXVXdTRIU2pmVnUzR0RBS3JKd3lENWEwRFU2eC1meVczTlRwUGM5YjBOMHVCVkw3UnFkZG1QWVFCcVJpYzlnaVFkWXNLb213S0NUYWpXNUt4MnVpWWUtWFNlTXZ0d3dYWEtrSXZBLUNmVDBlZ1pTbTN4Vk91UWM3c2JPaDN5aDFudlF3Wmt1TmV6SnNXckt5ZDQ0dmZfaHByb016ODg0NmdrT3g5N0pHNkYtRG1WOXVKUHY0YS1lcTJVQURVU2dBQlBLM1hVdnY0U0tGallxMElZWEdyeTBac1FHNTU5SHF5bUwzYmQwOTRKaWc?oc=5"
+        },
+        {
+          "title": "Polda DIY Bongkar Penipuan Berkedok Konsultasi Pinjol, Korban Rugi Rp 25 Juta - Radar Jogja",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmhWQ0hseF92S0x4YmJuNkFpS045YldGRHZDdFB2V0pJOUs2cm02S0RTdlJ4TF9zYWpuVTBfRF9QWEM1WjRMNDgyVVFoWFBQR0xWNVFTOFQxc05fZjI1MjBpRWljZ3ZuTlRDT2pLa1BtMGs2RW96VDBwMWZxZmNrX0tETkJsNTFQNVVyNmhnR1dZZUc3SWJvVnVFQk03TXdlbFlCSTRpUzVGS0RUTjBvaWRuQTdVRnE4TGZkZlpsSlNLWmpfUDc4Z3kybWt3Z9IB0wFBVV95cUxOS2s4Vm5TR2MtVzBaeG5OSnVsczkyZVYxS2MybnM3WEpjQkY3WjdRVURnYVl6b0ZCTjh6dk5TMVhFMEtmdVhDNWdQMTFmN2hoTGs1SXJMMmdxQ21FYUNueWJjb3ZlekloMFNrNktKcUc3cHFNbldkZS1yRnVHY1NQX2w3a2lSaFlmT3ZjM1NyREd0SHBjeE9GLUJxbmFWVFNSLUpScXFrWTE3SGVUSGdGbUFNakRHNGtEb0JkNnJBbmU4N2xqMlhILVlITlh0dV95dDln?oc=5"
+        },
+        {
+          "title": "Tertipu Jasa Konsultasi Pinjol, Korban Justru Terjerat Tagihan Rp25 Juta - sorot.co",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3FaTzJyTDJDTXpMZzAyWEtseEE5b1loaWM3WExjckd1anlnVVR6LUlnZ2ducXpXa01WTlRoYko1QzFYZXdIRnF3X3JPSmg0NUdVTE44Umdudzc2bURiYTB5TVVkaEhYM3otbjFXeElmQTZlMlJiUU1ITWZ2amQtcUZ2V09hVUJCUjZzYm9mdVgwVGpPZjZlQlFKQQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 4,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-4a3feb3ca23b",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
         "OJK Sulselbar"
       ],
       "headline": "41.527 Aduan Masuk ke OJK Sulselbar, Pinjol Paling Banyak Dilaporkan - Journalist Independent",
-      "headlineZh": "OJK苏拉威西记录4.1万投诉",
-      "summaryZh": "OJK苏拉威西-东南苏拉威西分局收到41,527起投诉，其中网贷平台被投诉最多，反映区域消费者投诉集中。",
-      "rationale": "监管机构披露具体投诉数据，属监管介入事件",
-      "independentSourceCount": 1,
+      "headlineZh": "南苏拉威西OJK接获大量网贷投诉",
+      "summaryZh": "OJK南苏拉威西办事处记录41527件投诉，其中非法网贷投诉1389件为最多，反映区域性消费者受害规模。",
+      "rationale": "监管机构披露投诉数据，属事件",
+      "independentSourceCount": 2,
       "domains": [
-        "journalistindependent.com"
+        "journalistindependent.com",
+        "rri.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2feb0399703001c1"
+        "2feb0399703001c1",
+        "42a07714edfe6119"
       ],
       "articles": [
         {
           "title": "41.527 Aduan Masuk ke OJK Sulselbar, Pinjol Paling Banyak Dilaporkan - Journalist Independent",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0tuU0FldmxSWkFjcWt4TjFpQzZXQURoUGVWLUhCaFdGcGctVVI1NExhMEhqekw1QVdvaUdwVVZtY0FQeTZZNllWeEFMRmw3eXZ6WEtXS3pFeHc1YmM3NW5jbjh5MW9idXhsWHEtTmdZTXY4eTdrelQwaUpJd0lKcDRxa2NZdGVCQm1qTWFGV0tBR3BVTTlkM05lMEJZQ3VaZm40S285VlBCS3BsSmx1eTJGcw?oc=5"
+        },
+        {
+          "title": "OJK Sulselbar Catat Pengaduan Pinjol Ilegal di Sulsel Capai 1.389 Aduan - RRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1dTQi03S25meG41SENadHB4M3QwNWhiUG9DYmRiMHhPMm82T2Q2d3JheHpPMnBiOTNvQmlDM0JzeVZPejFCVnNyMlV6YXNGTGRNVVJra2Npb3Fic3M3cjRKbUFjU0JZaDA4bW95aXpaS1ZXRm1Rc3ZRVjQ0S1Q3LXhpZWFpcHFaamVzYkZ6S1hYa0xPc3NIODdlUjdWRXZmSGktMDF6X2tCWTRqX2JQYnRzcndQVFpwSTRMOHV3TQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-889c7175e393",
+      "eventType": "consumer_harm",
+      "severity": 0.75,
+      "entities": [
+        "催收人员（Enrekang）"
+      ],
+      "headline": "Debt Collector di Enrekang Sulsel Rampas Motor dan Culik Siswi SMA",
+      "headlineZh": "南苏拉威西催收员抢摩托并绑架女高中生",
+      "summaryZh": "恩雷康一名催收人员抢夺摩托车并绑架一名高中女生，属暴力催收伤害案，值得留痕。",
+      "rationale": "暴力催收伤害案，属事件",
+      "independentSourceCount": 1,
+      "domains": [
+        "cnnindonesia.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "1e07901c046feb0d"
+      ],
+      "articles": [
+        {
+          "title": "Debt Collector di Enrekang Sulsel Rampas Motor dan Culik Siswi SMA",
+          "link": "https://www.cnnindonesia.com/nasional/20261128160856-12-1432698/debt-collector-di-enrekang-sulsel-rampas-motor-dan-culik-siswi-sma"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -54,42 +194,31 @@
       }
     },
     {
-      "id": "llm-e95b6d9109eb",
-      "eventType": "fraud_or_illegal_practice",
+      "id": "llm-d894a1864af7",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
-        "Ditreskrimsus Polda DIY"
+        "OJK"
       ],
-      "headline": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Polda DIY",
-      "headlineZh": "日惹警方破获网贷咨询诈骗案",
-      "summaryZh": "日惹警方刑侦局破获以网贷咨询为幌子的网络诈骗，受害者损失2500万印尼盾，属已立案的欺诈案件。",
-      "rationale": "警方立案侦破的具体诈骗案件",
-      "independentSourceCount": 2,
+      "headline": "Kelompok Usia Produktif Mendominasi Pengaduan Pinjol Ilegal ke OJK - RRI.co.id",
+      "headlineZh": "OJK非法网贷投诉以生产年龄群体为主",
+      "summaryZh": "OJK数据显示向非法网贷投诉者以生产年龄群体为主，反映消费者受害结构，属监管披露数据。",
+      "rationale": "监管披露投诉结构，属事件",
+      "independentSourceCount": 1,
       "domains": [
-        "jogja.polri.go.id",
-        "sorot.co"
+        "rri.co.id"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "e73313d2298a9b3e",
-        "a6d49af741211e50",
-        "783d2dd124c8f1a2"
+        "c494519cbb04bf04"
       ],
       "articles": [
         {
-          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Polda DIY",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDllajZnQ3ZVazJHSmx4NTBoNEpfam84eTBFYzRxbHlzY05Zby1UWHJxZGRxMnV6OFUzNGpmS0xGNzV4ZkNLRVA0ZlhVNzdiTnBUOUtGTTVHb0NXUDRsbklycFlaTmZpLUNZLTgtVkdxSmtPX1F5dmdodHZlVVNoc3N4Y0FpTHBQUWt3aTA4bTFjUTI3V2pXbTA3dTZEWTgzY3lZMGJjU25LQ0hBRjVKd0lVZnhJSThJV3ZQTWJkUng1UDdrdnh0Ykc4SldVdkZZUTRSZDYxUklwMmxXYlBOUml5LWh2MGEza010TVBn?oc=5"
-        },
-        {
-          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Online Bermodus Jasa Konsultasi Pinjol, Korban Rugi Rp25 Juta - Polda DIY",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUU5pOUtzX25iek5BWlZLVTFvRm5yS2R5VGUwbjctNTF5akFHUnptbDJWY09HeklJaTE1cVJTUVJoVkhGOGNCdUxOZkhndUtVaFp1c1ZBeThQbDk3dkt5Vnc5WWMzcWIyVWF4ckRKWGNBeTRua2lCMDNTWjFKQ01DcW1nZ3RxcmVaOXhVYkJLc2dZbHZHYVpReWpubm41YVFIeF91Q1hEMFV5N01Ua2RsbHh3SlRMMnpMMjI2YklYeDNLMHY1Z21ZMTd2OFN4V1hYTkRfZnE3S1V4QlN4bW9uLThEQ29LUnh0akRPdm1FZkRzajdpbTM1YU13?oc=5"
-        },
-        {
-          "title": "Tertipu Jasa Konsultasi Pinjol, Korban Justru Terjerat Tagihan Rp25 Juta - sorot.co",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3FaTzJyTDJDTXpMZzAyWEtseEE5b1loaWM3WExjckd1anlnVVR6LUlnZ2ducXpXa01WTlRoYko1QzFYZXdIRnF3X3JPSmg0NUdVTE44Umdudzc2bURiYTB5TVVkaEhYM3otbjFXeElmQTZlMlJiUU1ITWZ2amQtcUZ2V09hVUJCUjZzYm9mdVgwVGpPZjZlQlFKQQ?oc=5"
+          "title": "Kelompok Usia Produktif Mendominasi Pengaduan Pinjol Ilegal ke OJK - RRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2Ffd2J4VjNzQU5PblVocDREa2pYTHpUUTNidXJ4eDZyVkJteDZHRXRhT0ptbnVhQ3Z1MnVZRmFhSWVIQmh5eHVGQWVMZ1JrTnZJYU5MYUFsWmdLcXNfWGFScXVtWDVaNXQ4TElUVTBSdjBGV2Z3RHQyaTFyZk4yREZWWW55MlpKZ2IxR3JIaklkMTlQOV9ob3liY0FUS0NLeHdYNy1KSHVGZmRGdWdGSjFBeTBrRkcyamc?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 3,
+      "bodyBackedSourceCount": 1,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -109,9 +238,9 @@
         "OJK"
       ],
       "headline": "Korban Penipuan Online di Samarinda Adukan SPinjam, Kredit Pintar dan Superbank ke OJK - Katakaltim.com",
-      "headlineZh": "三马林达诈骗受害者投诉三家平台",
-      "summaryZh": "三马林达网络诈骗受害者向OJK投诉SPinjam、Kredit Pintar和Superbank，要求免除被冒名产生的网贷分期。",
-      "rationale": "消费者向监管投诉具体平台，属受害事件",
+      "headlineZh": "三马林达网络诈骗受害者向OJK投诉三家平台",
+      "summaryZh": "三马林达网络诈骗受害者就SPinjam、Kredit Pintar、Superbank向OJK投诉，要求免除网贷还款负担。",
+      "rationale": "消费者向监管投诉具体平台，属事件",
       "independentSourceCount": 1,
       "domains": [
         "katakaltim.com"
@@ -124,106 +253,6 @@
         {
           "title": "Korban Penipuan Online di Samarinda Adukan SPinjam, Kredit Pintar dan Superbank ke OJK - Katakaltim.com",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWU1KSHRNRDdyR2s3VWpqM3Y1dV9sdlI0ak1hR0VRRUJPREN3RlRhVEYtR0M4ZmZkaGZfVzQ2b2s4WnZmRkNJODJlUjMtTVhkSWRGTzZzOVRsTkRFUl96a0N1ekNGMmE4UDhjRldybHBVTGc5Q0xqQ3hUQmM5UTlXVnFoWUhPUlBTSVJGY3BqVHM5TFZjUWJaZ1hQekNldFNfZEh6MURoRDZsWGpG?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-58df50549333",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [],
-      "headline": "Dana nasabah bank di Mrican Kediri dipakai bayar pinjol dan beli Vespa - Antara News jatim",
-      "headlineZh": "谏义里客户存款被盗还网贷",
-      "summaryZh": "谏义里Mrican一名银行客户存款被他人盗用偿还网贷并购买Vespa摩托车，属具体盗刷案件。",
-      "rationale": "具体盗刷资金案件，值得留痕",
-      "independentSourceCount": 1,
-      "domains": [
-        "jatim.antaranews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "8408746aecf1bbe1"
-      ],
-      "articles": [
-        {
-          "title": "Dana nasabah bank di Mrican Kediri dipakai bayar pinjol dan beli Vespa - Antara News jatim",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFZ2cVNac1Z4T0NLUENYUG1aYUtVOTBscnFRSG5QOWtNa3hoc1Rob1haUUM1VVJUQkVRdW9DWWM3YVhjV3VJdUp3cmZ6d2xOdGwyQXlqZ21QQUJzWHk3U2tmSC1kelF2blh4ODZkcHRsdGlZVW95T0JlTDhpRmkxZDZxUVRiR2g1NzRDZEF5UDNBV2QycDJDcXJHVnlwVW84MW11R2lDdXpxWFZ3bXpJRktQbkXSAboBQVVfeXFMUGVTU0dMV2pwWDhZNTVDSXM3S2lhRU9EVzdDeTBsZVpMbHBRZkZsNUNoWWthMGVULVgwN3VZMlBDYjJlMnlvTUxvSnNPRlFFdHoyYjAzTXlkYzRFc0tUcUpkb2Z6cWVpOG1xRUlyUmlGUFlzNWZPVVlfYmt3ZmRIR2xqSEdOcHFyWEZkV2lyZHpmSDdVOHFaRnZxb19ncEtwdklXVjZRZEhWUzlXcV9BZEhSLWMtck9BOWFn?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-80f9cc64a4dc",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "OJK DIY"
-      ],
-      "headline": "OJK DIY Ungkap 14.724 Penipuan Keuangan Hingga Oktober 2026, Modus Belanja Online hingga Pinjol Fiktif - tvOneNews",
-      "headlineZh": "日惹OJK记录1.4万起金融诈骗",
-      "summaryZh": "OJK日惹分局截至2026年10月记录14,724起金融诈骗，手法包括网购诈骗和虚构网贷，反映区域消费者受害规模。",
-      "rationale": "监管披露具体诈骗统计数据，属受害事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tvonenews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "d36bd1239cfca320"
-      ],
-      "articles": [
-        {
-          "title": "OJK DIY Ungkap 14.724 Penipuan Keuangan Hingga Oktober 2026, Modus Belanja Online hingga Pinjol Fiktif - tvOneNews",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmpfeDRZY1lVVmxGd2ZGbHNsZHFxLW1lcVdqS3ctbXJWaWt4MjNiaHZqeG9qMVhwSEgyY1U4aDRqbEZQamV3d2lhMmFxQUFfQ1dlUVNaZDVrN1FXaXN3Ul9vZFUyTWR3RlF6Wl9RNHpUMTE5QTAycjVnN2I4ZVhMRGhsWmZHaEhFZEVNVzdUUF9qZkxYZzJWN0xkMDl5eV94VUVlcVdZdDR2VHMxR2fSAbMBQVVfeXFMUFowTUxoa19mOUVQZ2Q4a2xKd2JSYklwRVpDRVdrQXNJd2sxM01HM3JtWHBGSTFtTGc2RnNGN0JUT3MwbkV2dUJ0eGVRV2JpM0R1dmhjRy1EZXh0VWU1NG1NMjZ6MEZwd1R5RUhrc1Z4eXhXOUU5bzZRWUpueU82LWp2c1VpUXRxdVdEekRaRFU1RXJ2cV91VnV4TXhmeGRPdVpYUkhrc21KNlhUWENoRF9icUk?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-1c6fbb2c226a",
-      "eventType": "regulatory_action",
-      "severity": 0.75,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Larang Pindar Akali Batas Bunga Lewat Biaya Tambahan, Ini Aturannya - Infobanknews",
-      "headlineZh": "OJK禁止网贷以附加费规避利率上限",
-      "summaryZh": "OJK出台规定禁止网贷平台通过附加费用规避利率上限，属监管机构对行业的约束性介入。",
-      "rationale": "监管出台约束性规则，属监管介入",
-      "independentSourceCount": 1,
-      "domains": [
-        "infobanknews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "3f0c35230c432230"
-      ],
-      "articles": [
-        {
-          "title": "OJK Larang Pindar Akali Batas Bunga Lewat Biaya Tambahan, Ini Aturannya - Infobanknews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzd5eGxvNENlZDJsS2ZvdUdNUy1hWlR1c1ZCLWdnX1JNZnlNLTZWb0VpT3IyazBOSGJ2YzBXc21tVk9NWXdROEdkS3d4em9qVDIwMVc0U1E1WGdBb3ZnNXpWbEtIZDhkeG9LSkNBOTl3N2xBZHlqX2ZHS2o5MWlxc2xGRWlXQW9rZ2VJQTFYeEVTNWNfZFVBeG9EWQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -240,39 +269,179 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 24,
+    "candidateCount": 39,
     "eventGroupCount": 6,
-    "rejectedNonEvents": 10,
+    "rejectedNonEvents": 13,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 24
+      "ok": 39
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-ad169e76a423",
-      "eventType": "regulatory_action",
+      "id": "llm-bb2726bd41aa",
+      "eventType": "industry_update",
+      "severity": 0.3,
+      "entities": [
+        "AFTECH",
+        "Chatpindar"
+      ],
+      "headline": "AFTECH Luncurkan Chatpindar, Asisten AI Gratis untuk Cek Legalitas Pinjol - Infobanknews",
+      "headlineZh": "AFTECH推出AI工具Chatpindar查网贷合法性",
+      "summaryZh": "行业协会AFTECH发布免费AI助手Chatpindar，供公众核查线上借贷平台合法性，属行业自律性工具发布。",
+      "rationale": "协会发布工具，属常规行业动态",
+      "independentSourceCount": 3,
+      "domains": [
+        "carisinyal.com",
+        "id.tradingview.com",
+        "infobanknews.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "e61fe97daf227a1b",
+        "2bf242ea9db16cd7",
+        "d39efbbfedfdf6b9"
+      ],
+      "articles": [
+        {
+          "title": "AFTECH Luncurkan Chatpindar, Asisten AI Gratis untuk Cek Legalitas Pinjol - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkc5ZjhDWHBuOFVuald1aC1UTTZzWGNtMU1ZajZIZF9JV3g3S0VfU3cxQklYa0FvVWRRRzBUdWtRNFJsdlZfMWhkSThvZFlyMHp1SmlpeDF3UFQ1eUtYclpRSXVYZ3RzOEhKdThqN19vUmpxaFhxbkdfQzBSSlNxM3FBRUNQSF84bFpwTVdENEFtdzVrS2tFcTM0MGlzZw?oc=5"
+        },
+        {
+          "title": "Kini Masyarakat Bisa Cek Pinjol Legal atau Ilegal Lewat AI, Begini Caranya - Carisinyal",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfRmgzV25PcUhNWnA5Vlk3VG5BX1hpNjdpS0FoeWptZ0kxX0pSU1Btam9TTVp3OTJ5MHh1M1lydzBvVXdPcjBsTDZoOHZld0pfanl3NzljTzlaTWxCVlRhbEVhaU1JNV94dkRIeA?oc=5"
+        },
+        {
+          "title": "Perluas Literasi Keuangan, Aftech dan Aftech LPD Luncurkan Chatpindar - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ybWZSeG1DSEtqS05kWTBpRmN4cTAzSk9sbkdreE1kbDdpSy1DU0pYQk9KTkY4dzFnWGdiNFZ5bVNzRTFLc2xtZ2dWaU14TlNIU016NmU3QUlPZzZkREQxakZJUmx6Zw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-3272343649b6",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.55,
+      "entities": [
+        "Polda DIY",
+        "Ditreskrimsus Polda DIY"
+      ],
+      "headline": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Tribratanews",
+      "headlineZh": "日惹警方破获网贷咨询诈骗案",
+      "summaryZh": "日惹警方破获以网贷咨询为幌子的网络诈骗，受害者损失2500万印尼盾，已立案侦查。",
+      "rationale": "警方立案侦破的诈骗案，属事件",
+      "independentSourceCount": 4,
+      "domains": [
+        "jogja.polri.go.id",
+        "radarjogja.jawapos.com",
+        "sorot.co",
+        "tribratanews.polri.go.id"
+      ],
+      "hasPrimarySource": true,
+      "articleIds": [
+        "5910925d661c8779",
+        "487fb09f501fd224",
+        "0098c6ea31719645",
+        "783d2dd124c8f1a2"
+      ],
+      "articles": [
+        {
+          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVm9hWkZDa2ZCdVdRRkw0cFJKd3ktenA3eTlJOUVvRE9WY2w2WXF3QldDcDJaYmhlV1h3bWEyR3dkZ2dCQ3dEYXg1MC1BV3hfcUJBQlZmeVFpU3Zfb1E4dkFfcTJtLVhiYXEtM0ZDR0ZZN3RaVzRqTlBqWVpydHdsdFRWUVo0Y1ZuZzhaWVJNc2VfbjdhM09jQ0ZWSkFIa0FrelZzb1V5dXdQWXhBM19fUHFya3FDaGpNWEQxS04xNFQ4YU1CbmZYRkFsQQ?oc=5"
+        },
+        {
+          "title": "DIT RESKRIMSUS - Ditreskrimsus Polda DIY Ungkap Penipuan Online Bermodus Jasa Konsultasi Pinjol, Korban Rugi Rp25 Juta - Polda DIY",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOU1kSzN5RDZjOURuVXFWM2ctSzY4cWlvY3EtaXVXdTRIU2pmVnUzR0RBS3JKd3lENWEwRFU2eC1meVczTlRwUGM5YjBOMHVCVkw3UnFkZG1QWVFCcVJpYzlnaVFkWXNLb213S0NUYWpXNUt4MnVpWWUtWFNlTXZ0d3dYWEtrSXZBLUNmVDBlZ1pTbTN4Vk91UWM3c2JPaDN5aDFudlF3Wmt1TmV6SnNXckt5ZDQ0dmZfaHByb016ODg0NmdrT3g5N0pHNkYtRG1WOXVKUHY0YS1lcTJVQURVU2dBQlBLM1hVdnY0U0tGallxMElZWEdyeTBac1FHNTU5SHF5bUwzYmQwOTRKaWc?oc=5"
+        },
+        {
+          "title": "Polda DIY Bongkar Penipuan Berkedok Konsultasi Pinjol, Korban Rugi Rp 25 Juta - Radar Jogja",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmhWQ0hseF92S0x4YmJuNkFpS045YldGRHZDdFB2V0pJOUs2cm02S0RTdlJ4TF9zYWpuVTBfRF9QWEM1WjRMNDgyVVFoWFBQR0xWNVFTOFQxc05fZjI1MjBpRWljZ3ZuTlRDT2pLa1BtMGs2RW96VDBwMWZxZmNrX0tETkJsNTFQNVVyNmhnR1dZZUc3SWJvVnVFQk03TXdlbFlCSTRpUzVGS0RUTjBvaWRuQTdVRnE4TGZkZlpsSlNLWmpfUDc4Z3kybWt3Z9IB0wFBVV95cUxOS2s4Vm5TR2MtVzBaeG5OSnVsczkyZVYxS2MybnM3WEpjQkY3WjdRVURnYVl6b0ZCTjh6dk5TMVhFMEtmdVhDNWdQMTFmN2hoTGs1SXJMMmdxQ21FYUNueWJjb3ZlekloMFNrNktKcUc3cHFNbldkZS1yRnVHY1NQX2w3a2lSaFlmT3ZjM1NyREd0SHBjeE9GLUJxbmFWVFNSLUpScXFrWTE3SGVUSGdGbUFNakRHNGtEb0JkNnJBbmU4N2xqMlhILVlITlh0dV95dDln?oc=5"
+        },
+        {
+          "title": "Tertipu Jasa Konsultasi Pinjol, Korban Justru Terjerat Tagihan Rp25 Juta - sorot.co",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3FaTzJyTDJDTXpMZzAyWEtseEE5b1loaWM3WExjckd1anlnVVR6LUlnZ2ducXpXa01WTlRoYko1QzFYZXdIRnF3X3JPSmg0NUdVTE44Umdudzc2bURiYTB5TVVkaEhYM3otbjFXeElmQTZlMlJiUU1ITWZ2amQtcUZ2V09hVUJCUjZzYm9mdVgwVGpPZjZlQlFKQQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 4,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-4a3feb3ca23b",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
         "OJK Sulselbar"
       ],
       "headline": "41.527 Aduan Masuk ke OJK Sulselbar, Pinjol Paling Banyak Dilaporkan - Journalist Independent",
-      "headlineZh": "OJK苏拉威西记录4.1万投诉",
-      "summaryZh": "OJK苏拉威西-东南苏拉威西分局收到41,527起投诉，其中网贷平台被投诉最多，反映区域消费者投诉集中。",
-      "rationale": "监管机构披露具体投诉数据，属监管介入事件",
-      "independentSourceCount": 1,
+      "headlineZh": "南苏拉威西OJK接获大量网贷投诉",
+      "summaryZh": "OJK南苏拉威西办事处记录41527件投诉，其中非法网贷投诉1389件为最多，反映区域性消费者受害规模。",
+      "rationale": "监管机构披露投诉数据，属事件",
+      "independentSourceCount": 2,
       "domains": [
-        "journalistindependent.com"
+        "journalistindependent.com",
+        "rri.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2feb0399703001c1"
+        "2feb0399703001c1",
+        "42a07714edfe6119"
       ],
       "articles": [
         {
           "title": "41.527 Aduan Masuk ke OJK Sulselbar, Pinjol Paling Banyak Dilaporkan - Journalist Independent",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0tuU0FldmxSWkFjcWt4TjFpQzZXQURoUGVWLUhCaFdGcGctVVI1NExhMEhqekw1QVdvaUdwVVZtY0FQeTZZNllWeEFMRmw3eXZ6WEtXS3pFeHc1YmM3NW5jbjh5MW9idXhsWHEtTmdZTXY4eTdrelQwaUpJd0lKcDRxa2NZdGVCQm1qTWFGV0tBR3BVTTlkM05lMEJZQ3VaZm40S285VlBCS3BsSmx1eTJGcw?oc=5"
+        },
+        {
+          "title": "OJK Sulselbar Catat Pengaduan Pinjol Ilegal di Sulsel Capai 1.389 Aduan - RRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1dTQi03S25meG41SENadHB4M3QwNWhiUG9DYmRiMHhPMm82T2Q2d3JheHpPMnBiOTNvQmlDM0JzeVZPejFCVnNyMlV6YXNGTGRNVVJra2Npb3Fic3M3cjRKbUFjU0JZaDA4bW95aXpaS1ZXRm1Rc3ZRVjQ0S1Q3LXhpZWFpcHFaamVzYkZ6S1hYa0xPc3NIODdlUjdWRXZmSGktMDF6X2tCWTRqX2JQYnRzcndQVFpwSTRMOHV3TQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-889c7175e393",
+      "eventType": "consumer_harm",
+      "severity": 0.75,
+      "entities": [
+        "催收人员（Enrekang）"
+      ],
+      "headline": "Debt Collector di Enrekang Sulsel Rampas Motor dan Culik Siswi SMA",
+      "headlineZh": "南苏拉威西催收员抢摩托并绑架女高中生",
+      "summaryZh": "恩雷康一名催收人员抢夺摩托车并绑架一名高中女生，属暴力催收伤害案，值得留痕。",
+      "rationale": "暴力催收伤害案，属事件",
+      "independentSourceCount": 1,
+      "domains": [
+        "cnnindonesia.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "1e07901c046feb0d"
+      ],
+      "articles": [
+        {
+          "title": "Debt Collector di Enrekang Sulsel Rampas Motor dan Culik Siswi SMA",
+          "link": "https://www.cnnindonesia.com/nasional/20261128160856-12-1432698/debt-collector-di-enrekang-sulsel-rampas-motor-dan-culik-siswi-sma"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -285,42 +454,31 @@
       }
     },
     {
-      "id": "llm-e95b6d9109eb",
-      "eventType": "fraud_or_illegal_practice",
+      "id": "llm-d894a1864af7",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
-        "Ditreskrimsus Polda DIY"
+        "OJK"
       ],
-      "headline": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Polda DIY",
-      "headlineZh": "日惹警方破获网贷咨询诈骗案",
-      "summaryZh": "日惹警方刑侦局破获以网贷咨询为幌子的网络诈骗，受害者损失2500万印尼盾，属已立案的欺诈案件。",
-      "rationale": "警方立案侦破的具体诈骗案件",
-      "independentSourceCount": 2,
+      "headline": "Kelompok Usia Produktif Mendominasi Pengaduan Pinjol Ilegal ke OJK - RRI.co.id",
+      "headlineZh": "OJK非法网贷投诉以生产年龄群体为主",
+      "summaryZh": "OJK数据显示向非法网贷投诉者以生产年龄群体为主，反映消费者受害结构，属监管披露数据。",
+      "rationale": "监管披露投诉结构，属事件",
+      "independentSourceCount": 1,
       "domains": [
-        "jogja.polri.go.id",
-        "sorot.co"
+        "rri.co.id"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "e73313d2298a9b3e",
-        "a6d49af741211e50",
-        "783d2dd124c8f1a2"
+        "c494519cbb04bf04"
       ],
       "articles": [
         {
-          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Berkedok Konsultasi Pinjol, Korban Merugi Rp25 Juta - Polda DIY",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDllajZnQ3ZVazJHSmx4NTBoNEpfam84eTBFYzRxbHlzY05Zby1UWHJxZGRxMnV6OFUzNGpmS0xGNzV4ZkNLRVA0ZlhVNzdiTnBUOUtGTTVHb0NXUDRsbklycFlaTmZpLUNZLTgtVkdxSmtPX1F5dmdodHZlVVNoc3N4Y0FpTHBQUWt3aTA4bTFjUTI3V2pXbTA3dTZEWTgzY3lZMGJjU25LQ0hBRjVKd0lVZnhJSThJV3ZQTWJkUng1UDdrdnh0Ykc4SldVdkZZUTRSZDYxUklwMmxXYlBOUml5LWh2MGEza010TVBn?oc=5"
-        },
-        {
-          "title": "Ditreskrimsus Polda DIY Ungkap Penipuan Online Bermodus Jasa Konsultasi Pinjol, Korban Rugi Rp25 Juta - Polda DIY",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUU5pOUtzX25iek5BWlZLVTFvRm5yS2R5VGUwbjctNTF5akFHUnptbDJWY09HeklJaTE1cVJTUVJoVkhGOGNCdUxOZkhndUtVaFp1c1ZBeThQbDk3dkt5Vnc5WWMzcWIyVWF4ckRKWGNBeTRua2lCMDNTWjFKQ01DcW1nZ3RxcmVaOXhVYkJLc2dZbHZHYVpReWpubm41YVFIeF91Q1hEMFV5N01Ua2RsbHh3SlRMMnpMMjI2YklYeDNLMHY1Z21ZMTd2OFN4V1hYTkRfZnE3S1V4QlN4bW9uLThEQ29LUnh0akRPdm1FZkRzajdpbTM1YU13?oc=5"
-        },
-        {
-          "title": "Tertipu Jasa Konsultasi Pinjol, Korban Justru Terjerat Tagihan Rp25 Juta - sorot.co",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3FaTzJyTDJDTXpMZzAyWEtseEE5b1loaWM3WExjckd1anlnVVR6LUlnZ2ducXpXa01WTlRoYko1QzFYZXdIRnF3X3JPSmg0NUdVTE44Umdudzc2bURiYTB5TVVkaEhYM3otbjFXeElmQTZlMlJiUU1ITWZ2amQtcUZ2V09hVUJCUjZzYm9mdVgwVGpPZjZlQlFKQQ?oc=5"
+          "title": "Kelompok Usia Produktif Mendominasi Pengaduan Pinjol Ilegal ke OJK - RRI.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2Ffd2J4VjNzQU5PblVocDREa2pYTHpUUTNidXJ4eDZyVkJteDZHRXRhT0ptbnVhQ3Z1MnVZRmFhSWVIQmh5eHVGQWVMZ1JrTnZJYU5MYUFsWmdLcXNfWGFScXVtWDVaNXQ4TElUVTBSdjBGV2Z3RHQyaTFyZk4yREZWWW55MlpKZ2IxR3JIaklkMTlQOV9ob3liY0FUS0NLeHdYNy1KSHVGZmRGdWdGSjFBeTBrRkcyamc?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 3,
+      "bodyBackedSourceCount": 1,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -340,9 +498,9 @@
         "OJK"
       ],
       "headline": "Korban Penipuan Online di Samarinda Adukan SPinjam, Kredit Pintar dan Superbank ke OJK - Katakaltim.com",
-      "headlineZh": "三马林达诈骗受害者投诉三家平台",
-      "summaryZh": "三马林达网络诈骗受害者向OJK投诉SPinjam、Kredit Pintar和Superbank，要求免除被冒名产生的网贷分期。",
-      "rationale": "消费者向监管投诉具体平台，属受害事件",
+      "headlineZh": "三马林达网络诈骗受害者向OJK投诉三家平台",
+      "summaryZh": "三马林达网络诈骗受害者就SPinjam、Kredit Pintar、Superbank向OJK投诉，要求免除网贷还款负担。",
+      "rationale": "消费者向监管投诉具体平台，属事件",
       "independentSourceCount": 1,
       "domains": [
         "katakaltim.com"
@@ -365,136 +523,36 @@
         "negativeShare": 0.0,
         "platforms": []
       }
-    },
-    {
-      "id": "llm-58df50549333",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [],
-      "headline": "Dana nasabah bank di Mrican Kediri dipakai bayar pinjol dan beli Vespa - Antara News jatim",
-      "headlineZh": "谏义里客户存款被盗还网贷",
-      "summaryZh": "谏义里Mrican一名银行客户存款被他人盗用偿还网贷并购买Vespa摩托车，属具体盗刷案件。",
-      "rationale": "具体盗刷资金案件，值得留痕",
-      "independentSourceCount": 1,
-      "domains": [
-        "jatim.antaranews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "8408746aecf1bbe1"
-      ],
-      "articles": [
-        {
-          "title": "Dana nasabah bank di Mrican Kediri dipakai bayar pinjol dan beli Vespa - Antara News jatim",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFZ2cVNac1Z4T0NLUENYUG1aYUtVOTBscnFRSG5QOWtNa3hoc1Rob1haUUM1VVJUQkVRdW9DWWM3YVhjV3VJdUp3cmZ6d2xOdGwyQXlqZ21QQUJzWHk3U2tmSC1kelF2blh4ODZkcHRsdGlZVW95T0JlTDhpRmkxZDZxUVRiR2g1NzRDZEF5UDNBV2QycDJDcXJHVnlwVW84MW11R2lDdXpxWFZ3bXpJRktQbkXSAboBQVVfeXFMUGVTU0dMV2pwWDhZNTVDSXM3S2lhRU9EVzdDeTBsZVpMbHBRZkZsNUNoWWthMGVULVgwN3VZMlBDYjJlMnlvTUxvSnNPRlFFdHoyYjAzTXlkYzRFc0tUcUpkb2Z6cWVpOG1xRUlyUmlGUFlzNWZPVVlfYmt3ZmRIR2xqSEdOcHFyWEZkV2lyZHpmSDdVOHFaRnZxb19ncEtwdklXVjZRZEhWUzlXcV9BZEhSLWMtck9BOWFn?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-80f9cc64a4dc",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "OJK DIY"
-      ],
-      "headline": "OJK DIY Ungkap 14.724 Penipuan Keuangan Hingga Oktober 2026, Modus Belanja Online hingga Pinjol Fiktif - tvOneNews",
-      "headlineZh": "日惹OJK记录1.4万起金融诈骗",
-      "summaryZh": "OJK日惹分局截至2026年10月记录14,724起金融诈骗，手法包括网购诈骗和虚构网贷，反映区域消费者受害规模。",
-      "rationale": "监管披露具体诈骗统计数据，属受害事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tvonenews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "d36bd1239cfca320"
-      ],
-      "articles": [
-        {
-          "title": "OJK DIY Ungkap 14.724 Penipuan Keuangan Hingga Oktober 2026, Modus Belanja Online hingga Pinjol Fiktif - tvOneNews",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmpfeDRZY1lVVmxGd2ZGbHNsZHFxLW1lcVdqS3ctbXJWaWt4MjNiaHZqeG9qMVhwSEgyY1U4aDRqbEZQamV3d2lhMmFxQUFfQ1dlUVNaZDVrN1FXaXN3Ul9vZFUyTWR3RlF6Wl9RNHpUMTE5QTAycjVnN2I4ZVhMRGhsWmZHaEhFZEVNVzdUUF9qZkxYZzJWN0xkMDl5eV94VUVlcVdZdDR2VHMxR2fSAbMBQVVfeXFMUFowTUxoa19mOUVQZ2Q4a2xKd2JSYklwRVpDRVdrQXNJd2sxM01HM3JtWHBGSTFtTGc2RnNGN0JUT3MwbkV2dUJ0eGVRV2JpM0R1dmhjRy1EZXh0VWU1NG1NMjZ6MEZwd1R5RUhrc1Z4eXhXOUU5bzZRWUpueU82LWp2c1VpUXRxdVdEekRaRFU1RXJ2cV91VnV4TXhmeGRPdVpYUkhrc21KNlhUWENoRF9icUk?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-1c6fbb2c226a",
-      "eventType": "regulatory_action",
-      "severity": 0.75,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Larang Pindar Akali Batas Bunga Lewat Biaya Tambahan, Ini Aturannya - Infobanknews",
-      "headlineZh": "OJK禁止网贷以附加费规避利率上限",
-      "summaryZh": "OJK出台规定禁止网贷平台通过附加费用规避利率上限，属监管机构对行业的约束性介入。",
-      "rationale": "监管出台约束性规则，属监管介入",
-      "independentSourceCount": 1,
-      "domains": [
-        "infobanknews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "3f0c35230c432230"
-      ],
-      "articles": [
-        {
-          "title": "OJK Larang Pindar Akali Batas Bunga Lewat Biaya Tambahan, Ini Aturannya - Infobanknews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzd5eGxvNENlZDJsS2ZvdUdNUy1hWlR1c1ZCLWdnX1JNZnlNLTZWb0VpT3IyazBOSGJ2YzBXc21tVk9NWXdROEdkS3d4em9qVDIwMVc0U1E1WGdBb3ZnNXpWbEtIZDhkeG9LSkNBOTl3N2xBZHlqX2ZHS2o5MWlxc2xGRWlXQW9rZ2VJQTFYeEVTNWNfZFVBeG9EWQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
     }
   ],
   "coverage": {
     "successfulChannels": [
       "google_news",
+      "media_rss",
       "google_trends",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "media_rss": "Collector ran successfully but found no relevant records.",
-      "gdelt": "'timeline'",
+      "gdelt": "HTTP Error 429: Too Many Requests",
       "kaskus": "Collector ran successfully but found no relevant records.",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 40,
-    "socialItemCount48h": 19
+    "articleCount48h": 47,
+    "socialItemCount48h": 6
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 555,
-    "classifiedCount": 138,
-    "irrelevantDropped": 102,
+    "inputCount": 538,
+    "classifiedCount": 167,
+    "irrelevantDropped": 73,
     "model": "deepseek-chat",
-    "fallbackCount": 315,
+    "fallbackCount": 298,
     "labelCounts": {
-      "NEG": 76,
-      "MIX": 36,
-      "POS": 26
+      "NEG": 96,
+      "MIX": 48,
+      "POS": 23
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
