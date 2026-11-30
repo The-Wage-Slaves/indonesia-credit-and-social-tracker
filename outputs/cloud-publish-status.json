@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-29T09:27:33.642946+00:00",
+  "generatedAt": "2026-11-30T10:36:52.549939+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-11-29",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-11-30",
     "risk": true,
-    "level": "orange",
+    "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **大规模抗议/镇压｜马朗警察总部遭围堵至凌晨，疑因学生遭霸凌致死案引发**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：social\n\n🟠 **司法/执法工具化｜总检察院拟对镍矿大亨Arif Kurniawan发布红色通缉令并限制出境**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **军警冲突/安全事件｜12名ULMWP成员在巴厘岛被禁止出境后获准飞往瓦努阿图**\n严重度 0.55｜4个独立来源（antaranews.com、bbc.com）｜影响支柱：coercive\n\n🟠 **仓促立法/政策骤变｜MPR特设委员会称副总统停职声明须载入TAP**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**已折叠的低证据线索**\n另有 6 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
+      "**制度/政治骤变**\n\n🔴 **关键官员更替/清洗｜前警察总长Listyo Sigit涉makаr与窃听案，道德审判缺席进行且本人拒不出席**\n严重度 0.75｜4个独立来源（antaranews.com、bbc.com）｜影响支柱：institutions\n\n🔴 **军警冲突/安全事件｜Komnas HAM认定亚齐Pidie枪击事件中TNI人员违反人权，要求撤换军区司令**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：coercive\n\n🔴 **司法/执法工具化｜总统Prabowo称前警察总长Listyo Sigit『想杀我』，并称就职前有人图谋将其拉下台**\n严重度 0.75｜4个独立来源（antaranews.com、bbc.com）｜影响支柱：institutions\n\n🟠 **大规模抗议/镇压｜玛琅女学生死亡案引发骚乱，警方接管案件并锁定新嫌疑人**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：social",
+      "**已折叠的低证据线索**\n另有 1 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-11-29:normal:amber:success"
+    "decisionId": "daily:2026-11-30:normal:red:success"
   },
   "feishu": "sent"
 }
