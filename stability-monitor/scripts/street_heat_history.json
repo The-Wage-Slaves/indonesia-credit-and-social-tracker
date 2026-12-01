@@ -1422,5 +1422,90 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "version": 3,
+    "heat": 34.8,
+    "suggested_score": 64,
+    "opposition": {
+      "status": "ok",
+      "rate": 58.5,
+      "detail": "250条中政治条目207条(浓度83%)，反对121/中性51/支持35 → 总反对率 58.5%（分侧: 民间YouTube 76% · 论坛Kaskus 43% · 媒体RSS 23%）"
+    },
+    "sources": {
+      "trends": {
+        "status": "ok",
+        "heat": 61.3,
+        "raw": {
+          "ratio_street": 1.1087902523933855,
+          "ratio_anger": 1.3441396508728183,
+          "per_kw": {
+            "demo hari ini": 6,
+            "demonstrasi": 4,
+            "unjuk rasa": 2,
+            "BBM naik": 1,
+            "aksi massa": 1,
+            "korupsi": 36,
+            "kejaksaan": 28,
+            "Indonesia gelap": 1,
+            "turunkan presiden": 0,
+            "krisis": 12
+          }
+        }
+      },
+      "kaskus": {
+        "status": "ok",
+        "heat": 3.2,
+        "raw": {
+          "n_threads": 25,
+          "n_hits": 1,
+          "share": 1.6178831666049154,
+          "examples": [
+            "Ijazah Untuk Kalangan Pejabat Pemerintah Perlu Ga Sih?"
+          ]
+        }
+      },
+      "youtube": {
+        "status": "ok",
+        "heat": 27.5,
+        "raw": {
+          "n_searched": 144,
+          "n_big": 11
+        }
+      },
+      "gdelt_vol": {
+        "status": "ok",
+        "heat": 70.5,
+        "raw": {
+          "avg7": 0.008871428571428572,
+          "baseline": 0.0062944444444444445,
+          "ratio": 1.40940612785273
+        }
+      },
+      "gdelt_tone": {
+        "status": "ok",
+        "heat": 45.8,
+        "raw": {
+          "avg_tone7": -2.575042857142857
+        }
+      },
+      "rss": {
+        "status": "ok",
+        "heat": 4.5,
+        "raw": {
+          "total": 443,
+          "matched": 2,
+          "share": 0.4514672686230248,
+          "examples": [
+            "[BBC Indonesia] Salam tiga jari dan bendera One Piece jadi barang bukti perkara makar, apakah si",
+            "[CNN Indonesia Nasional] Demo Mahasiswa 1 Desember di Makassar Ricuh, Polisi Terluka"
+          ],
+          "dead_feeds": [
+            "Fintech News Singapore"
+          ]
+        }
+      }
+    }
   }
 ]
