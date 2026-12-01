@@ -1,7 +1,7 @@
 window.MACRO_PENDING = {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-01",
   "reviewRequired": true,
   "methodology": {
     "cadence": "monthly",
@@ -56,23 +56,23 @@ window.MACRO_PENDING = {
     "usd_idr": {
       "indicator": "usd_idr",
       "label": "USD/IDR（JISDOR）",
-      "period": "2026.11",
-      "value": 18204.0,
+      "period": "2026.12",
+      "value": 18392.0,
       "unit": "IDR/USD",
       "source": "Bank Indonesia JISDOR",
       "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-      "released": "2026-11-24",
-      "note": "2026-11-24 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
+      "released": "2026-12-01",
+      "note": "2026-12-01 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
     },
     "cpi": {
       "indicator": "cpi",
       "label": "CPI 通胀",
-      "period": "2026.10",
-      "value": 3.23,
+      "period": "2026.11",
+      "value": 3.01,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADB3s1vV0e1xO8VfVkms6NYYKf0o_KJ8LAYlNXrUPZxqygjPgkBJ_m_D2xspdYV7m_KdPnBj6wDdAhfnYmKaOnq4bGG94Mk8mkqXC3isB_oZdb0jumvq-ovUiBSRt_Rqz-4YvpKNiryCa9DQKU-zWI5VWMcYJoNDODA46e7OBeXUXlsJZPHTxn4E9Q6A018TDMbLQtgUi8Zw9vtlxeBBFVlXarP564s1eH-XabsJr8s221mTGtMU2bw8LOVzsCQd-zXITaWiICakE96uBDRgUZhHll80M7Fmvw",
-      "released": "2026-11-02",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADbvKNvhBCnpkIMgRxlgArxd9iE_Z05UrPBgfQGWyIzOrUUjHzBGZBNLyN8vwu931p50SMK86AYS7UkTPDOK-PPiL3BzBfKYiBH9seAiaiCepEij030IJTGFjTcRZ1VyOXp285xONoBdzJccnkXx9EwNhl3k-soQFgLt-DRMc8qt0iERmIqwmFktqR6h_MJh-dyFpBSHFm2WqVcb50qJfHSkW6aHIpYPd_nFnlMkB0YN747wPsg_k59BeB2C632aPWnmeF66D9RPMohuFcCanuTJ-cLvdKSibtpw",
+      "released": "2026-12-01",
       "note": "全国 CPI 同比（year-on-year）。"
     },
     "gdp": {
@@ -82,7 +82,7 @@ window.MACRO_PENDING = {
       "value": 5.47,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADG3JcKvIkUea3ihhmgfNbiPf1BnEIzHVRV61J2iG9X4jsCna50tP4zV2iYr4Hjig_mIvkcR0BStkqtSFpgfMmEBQM0U8MeqIx-BNKFmjotn54vhMi4KjlVYDaBdrHKSS1Etm5S2EnrF5C4EyIbzNhVhwpd0OVQHP5Qel78q_W9YK7YV3YOtRGWsvWN--fDt-7kAV9BSt_UI88QeucI_HsrLpnZS41EzP7tMw1LsLU4_agvao90LoZbX10wBjompW1hdVsBEkfLaE",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADzSU8KawEmXAf0J_M1XToBKfBg1NFAWkPSvJlbgcCA4t0ik-t0k1yI92QM5bIvI0dIXidXd4yRh1jc2qa1uiQQ8IiVrJoV8vfvLfHOvKLgBPEmhIXOki4sH2POR-wY0Ihtfhv7ItCm6W4y_1PHM0rbKt_rl3_KooWrdjzi_4wRyJn2zF_gXUaShSRr6d4x7B3ZrO6d5o9I0wrvcMbhWIh4GDUfu4vMAb-o4xsbHcnFK2yZKCSzhDV8oiJi-Cb7CyQtcGag82PpJA",
       "released": "2026-11-05",
       "note": "全国实际 GDP 同比增速。"
     },
@@ -93,7 +93,7 @@ window.MACRO_PENDING = {
       "value": 4.75,
       "unit": "%",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADUsfGy1BC4ckpPXSfNfkSTNv2FpPBphylu8nD4jEgDbs7MpWCmcoactsUoVOLG-aag3hwDTkYnQ8jpTkeVaszRdh0V-1PunhHxT_DpGbFHweZ3uy0T1r1EyrrqM72nZq-27RPYLez0uUDHLV5zPY_qaIR0ECQdxFLekpFUtwS2t6nGVuQJiLG2wLV9A5uRV-mWQjiOBJupqWEfFMb_ysFTd_9Bi7xPrJA9Yi4kKOzuDzqeIKcGRsjCXcaAPF3ac_wDmJNtTxUGAZLYG-djtvN9gA",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADslDSdgGXXpHdKbda9QbRNdM0CFd6OacLzEIWOv5nhtaFDZkS0tPwy5pXTHgOSuGpoGdQCgou-gDZch4VwIqX9swBYoTRUIkSGx82rXmWzXOusWHbcuVwx_JmqtR3D3DMAcgY-EM9kqYpujvs_snVoxBi85ElDHqeYap-Ynr0Inrw6x87RXf2hlHxNMT39HEnS009pkNfgqRrEG2JAN6WSyfHecv83NzY4WS4nmwsKOnUDq8qsuZ9KAVfwgrQafuKSW9TTgfCtTqQJvy1xtVB0Bg",
       "released": "2026-11-05",
       "note": "Sakernas 全国公开失业率。"
     }
@@ -129,13 +129,13 @@ window.MACRO_PENDING = {
       "candidate": {
         "indicator": "usd_idr",
         "label": "USD/IDR（JISDOR）",
-        "period": "2026.11",
-        "value": 18204.0,
+        "period": "2026.12",
+        "value": 18392.0,
         "unit": "IDR/USD",
         "source": "Bank Indonesia JISDOR",
         "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-        "released": "2026-11-24",
-        "note": "2026-11-24 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
+        "released": "2026-12-01",
+        "note": "2026-12-01 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
       },
       "reason": "new_period"
     },
@@ -149,12 +149,12 @@ window.MACRO_PENDING = {
       "candidate": {
         "indicator": "cpi",
         "label": "CPI 通胀",
-        "period": "2026.10",
-        "value": 3.23,
+        "period": "2026.11",
+        "value": 3.01,
         "unit": "% YoY",
         "source": "BPS",
-        "source_url": "https://webapi.bps.go.id/download.php?f=AQADB3s1vV0e1xO8VfVkms6NYYKf0o_KJ8LAYlNXrUPZxqygjPgkBJ_m_D2xspdYV7m_KdPnBj6wDdAhfnYmKaOnq4bGG94Mk8mkqXC3isB_oZdb0jumvq-ovUiBSRt_Rqz-4YvpKNiryCa9DQKU-zWI5VWMcYJoNDODA46e7OBeXUXlsJZPHTxn4E9Q6A018TDMbLQtgUi8Zw9vtlxeBBFVlXarP564s1eH-XabsJr8s221mTGtMU2bw8LOVzsCQd-zXITaWiICakE96uBDRgUZhHll80M7Fmvw",
-        "released": "2026-11-02",
+        "source_url": "https://webapi.bps.go.id/download.php?f=AQADbvKNvhBCnpkIMgRxlgArxd9iE_Z05UrPBgfQGWyIzOrUUjHzBGZBNLyN8vwu931p50SMK86AYS7UkTPDOK-PPiL3BzBfKYiBH9seAiaiCepEij030IJTGFjTcRZ1VyOXp285xONoBdzJccnkXx9EwNhl3k-soQFgLt-DRMc8qt0iERmIqwmFktqR6h_MJh-dyFpBSHFm2WqVcb50qJfHSkW6aHIpYPd_nFnlMkB0YN747wPsg_k59BeB2C632aPWnmeF66D9RPMohuFcCanuTJ-cLvdKSibtpw",
+        "released": "2026-12-01",
         "note": "全国 CPI 同比（year-on-year）。"
       },
       "reason": "new_period"
