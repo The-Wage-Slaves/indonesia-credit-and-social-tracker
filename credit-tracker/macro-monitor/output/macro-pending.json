@@ -25,12 +25,12 @@
       "value": 5.47
     },
     "cpi": {
-      "period": "26.10",
-      "value": 3.23
+      "period": "26.11",
+      "value": 3.01
     },
     "bi_rate": {
-      "period": "26.10",
-      "value": 5.75
+      "period": "26.11",
+      "value": 6.0
     },
     "usd_idr": {
       "period": "26.10",
@@ -71,7 +71,7 @@
       "value": 3.01,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADbvKNvhBCnpkIMgRxlgArxd9iE_Z05UrPBgfQGWyIzOrUUjHzBGZBNLyN8vwu931p50SMK86AYS7UkTPDOK-PPiL3BzBfKYiBH9seAiaiCepEij030IJTGFjTcRZ1VyOXp285xONoBdzJccnkXx9EwNhl3k-soQFgLt-DRMc8qt0iERmIqwmFktqR6h_MJh-dyFpBSHFm2WqVcb50qJfHSkW6aHIpYPd_nFnlMkB0YN747wPsg_k59BeB2C632aPWnmeF66D9RPMohuFcCanuTJ-cLvdKSibtpw",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQAD3anG8g--pE8QjyXwTxqhHUCy_suV60W7LDwLQkNndbr2IyNE83vZtzc_AhPPQanidztEyrWmLx2TuJj_g_Q_D__pdBNjPdEZaIAWaJUQ4Wp42f1RhxDN7_H__1Diy7zRAGa2_FvQYTGHMR6bzeBuw6faWb1PNGllsxJP4_MhSHcJZphA8Etn72S-XEE2JC0gk6LP3tBkEoTzQ26HT4XQqYL6eTlrBemNjwQAWLwenfIcb2WzeMUEEdsG8626GnXh-5MAOJmfSZCENmLM6fLG7MBSgvTz66BGKA",
       "released": "2026-12-01",
       "note": "全国 CPI 同比（year-on-year）。"
     },
@@ -82,7 +82,7 @@
       "value": 5.47,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADzSU8KawEmXAf0J_M1XToBKfBg1NFAWkPSvJlbgcCA4t0ik-t0k1yI92QM5bIvI0dIXidXd4yRh1jc2qa1uiQQ8IiVrJoV8vfvLfHOvKLgBPEmhIXOki4sH2POR-wY0Ihtfhv7ItCm6W4y_1PHM0rbKt_rl3_KooWrdjzi_4wRyJn2zF_gXUaShSRr6d4x7B3ZrO6d5o9I0wrvcMbhWIh4GDUfu4vMAb-o4xsbHcnFK2yZKCSzhDV8oiJi-Cb7CyQtcGag82PpJA",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQAD87U3C7JQxCBrB-J3rR7M77Ez_rNyRkfrZPLlVuDO561G-bVwq0hZ-pBbjSBi6hKPpA0JDsYgPelOMmnSdW8Ui3QyQw9cpRVGK3X9IMuSRskG1QctDuv2teNpFT5VXzfXtpzdeu7OsLtWk0f-efBl4mb9-HscDMo7iz0qN2wifmUwpnDhYDeio7BXpq4onX_xKt00IoalbKDILW0mkUOr8PeAUzkVubf3_g7HFMX4N7VD3S3-lcMCME3PROwv5xDtOUtT1BPWJ8s",
       "released": "2026-11-05",
       "note": "全国实际 GDP 同比增速。"
     },
@@ -93,7 +93,7 @@
       "value": 4.75,
       "unit": "%",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADslDSdgGXXpHdKbda9QbRNdM0CFd6OacLzEIWOv5nhtaFDZkS0tPwy5pXTHgOSuGpoGdQCgou-gDZch4VwIqX9swBYoTRUIkSGx82rXmWzXOusWHbcuVwx_JmqtR3D3DMAcgY-EM9kqYpujvs_snVoxBi85ElDHqeYap-Ynr0Inrw6x87RXf2hlHxNMT39HEnS009pkNfgqRrEG2JAN6WSyfHecv83NzY4WS4nmwsKOnUDq8qsuZ9KAVfwgrQafuKSW9TTgfCtTqQJvy1xtVB0Bg",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADNUmqfbtIenN9lmYXRfwOh9GD0ARqU_5DNUmHcWVAHB7kid1lJMXyOfWlYozIOZ6TJ_fnz-4Y4me2QCGcEWju1_l0HwIwTeJOviS0Ue8bBukK7EMonbwslSlbGimC_SgUxo4lBcXVcWEek9u_7v3rtapOJLKwMW_gRThvgtFPlMDGVcc19y5a0cotJgYyL8C-QxJv9FLOG0E-dj1WOi9B41EHmT3ou4I0rxhLghCPe3gK1Iw7FaKptQyuaVOq_T8MVA8EK7aR4PCk7qBZoN8_Se8",
       "released": "2026-11-05",
       "note": "Sakernas 全国公开失业率。"
     }
@@ -103,8 +103,8 @@
       "indicator": "bi_rate",
       "label": "BI 基准利率",
       "confirmed": {
-        "period": "26.10",
-        "value": 5.75
+        "period": "26.11",
+        "value": 6.0
       },
       "candidate": {
         "indicator": "bi_rate",
@@ -143,8 +143,8 @@
       "indicator": "cpi",
       "label": "CPI 通胀",
       "confirmed": {
-        "period": "26.10",
-        "value": 3.23
+        "period": "26.11",
+        "value": 3.01
       },
       "candidate": {
         "indicator": "cpi",
@@ -153,7 +153,7 @@
         "value": 3.01,
         "unit": "% YoY",
         "source": "BPS",
-        "source_url": "https://webapi.bps.go.id/download.php?f=AQADbvKNvhBCnpkIMgRxlgArxd9iE_Z05UrPBgfQGWyIzOrUUjHzBGZBNLyN8vwu931p50SMK86AYS7UkTPDOK-PPiL3BzBfKYiBH9seAiaiCepEij030IJTGFjTcRZ1VyOXp285xONoBdzJccnkXx9EwNhl3k-soQFgLt-DRMc8qt0iERmIqwmFktqR6h_MJh-dyFpBSHFm2WqVcb50qJfHSkW6aHIpYPd_nFnlMkB0YN747wPsg_k59BeB2C632aPWnmeF66D9RPMohuFcCanuTJ-cLvdKSibtpw",
+        "source_url": "https://webapi.bps.go.id/download.php?f=AQAD3anG8g--pE8QjyXwTxqhHUCy_suV60W7LDwLQkNndbr2IyNE83vZtzc_AhPPQanidztEyrWmLx2TuJj_g_Q_D__pdBNjPdEZaIAWaJUQ4Wp42f1RhxDN7_H__1Diy7zRAGa2_FvQYTGHMR6bzeBuw6faWb1PNGllsxJP4_MhSHcJZphA8Etn72S-XEE2JC0gk6LP3tBkEoTzQ26HT4XQqYL6eTlrBemNjwQAWLwenfIcb2WzeMUEEdsG8626GnXh-5MAOJmfSZCENmLM6fLG7MBSgvTz66BGKA",
         "released": "2026-12-01",
         "note": "全国 CPI 同比（year-on-year）。"
       },
