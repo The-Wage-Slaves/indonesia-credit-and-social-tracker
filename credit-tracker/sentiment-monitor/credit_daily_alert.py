@@ -14,6 +14,7 @@ ACKNOWLEDGED = HERE / "acknowledged-events.json"
 # 只有真实事件类才配打扰人。general_sentiment / industry_update 一类是话题热度，
 # 不是事件；credit_quality_stress 走周度指数，不走日频警报。
 ALERTABLE_EVENT_TYPES = {
+    "collective_action",
     "regulatory_action",
     "consumer_harm",
     "systemic_platform_stress",

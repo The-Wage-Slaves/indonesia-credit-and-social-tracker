@@ -40,12 +40,18 @@ CANDIDATE_TERMS = (
     "pelecehan", "penipuan", "scam", "ilegal", "galbay", "gagal bayar",
     "sanksi", "denda", "pinjam online", "gagal cair", "saldo hilang",
     "bunga", "kredit", "pembiayaan", "data pribadi", "kebocoran",
+    # 2026-11 Manang Soebeti「全国性赖账」事件后补：集体行动与辟谣的召回词
+    "boikot", "hoaks", "hoax", "klarifikasi",
 )
+# 有号召力、过去推动过网贷舆情的账号/人物。命中即优先送审并在事件上留标记——
+# 这类人物的「号召」本身就是信贷风险事件，不能等媒体把它写成「新闻事件」。
+WATCHED_ENTITIES = ("manang soebeti", "pak bray")
 MAX_CANDIDATES = 40          # 单日送审上限，控成本
 MAX_BODY_CHARS = 1200        # 每篇正文送进提示词的长度上限
 FETCH_TIMEOUT = 12
 
 ALERTABLE_EVENT_TYPES = {
+    "collective_action",
     "regulatory_action",
     "consumer_harm",
     "systemic_platform_stress",
@@ -60,10 +66,16 @@ def select_candidates(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
     picked = []
     for article in articles:
         blob = f"{article.get('title', '')} {article.get('summary', '')}".lower()
-        if any(term in blob for term in CANDIDATE_TERMS):
+        if any(term in blob for term in CANDIDATE_TERMS) or watched_hit(blob):
             picked.append(article)
+    # 观察名单命中的排在最前，避免被当天的常规稿件挤出 MAX_CANDIDATES。
     picked.sort(key=lambda a: str(a.get("date", "")), reverse=True)
+    picked.sort(key=lambda a: not watched_hit(f"{a.get('title', '')} {a.get('summary', '')}".lower()))
     return picked[:MAX_CANDIDATES]
+
+
+def watched_hit(blob: str) -> bool:
+    return any(name in blob for name in WATCHED_ENTITIES)
 
 
 # ---- 2. 取正文 -------------------------------------------------------------
@@ -123,19 +135,23 @@ PROMPT_HEAD = """你在为印尼线上信贷（pinjol/pindar）风险监测做�
    - 观点评论、专家分析、政策解读
    - 个人转述与轶事（例如「我姐被催收恐吓，可她从没借过」），除非有机构介入或已立案
    - 营销稿、产品推广、财报常规披露
+   **例外**：有影响力的人物、组织或社群**公开号召或威胁发起集体不还款、抵制还款、集体投诉**，即使只是号召或威胁、尚未发生，也算事件，类型用 collective_action。
 2. **把同一事件的多篇报道归成一组**。判断依据是涉及的机构/公司/地点/当事人是否同一件事，不要按标题措辞。
 3. 对每个事件组给出结构化判定。
 
-事件类型只能用：regulatory_action（监管介入）、consumer_harm（消费者受害）、systemic_platform_stress（平台系统性故障）、fraud_or_illegal_practice（欺诈或违规经营）、credit_quality_stress（资产质量承压）、industry_update（行业常规动态）、general_sentiment（泛话题）。
+事件类型只能用：collective_action（借款人集体行动：集体赖账/抵制还款的号召或运动）、regulatory_action（监管介入）、consumer_harm（消费者受害）、systemic_platform_stress（平台系统性故障）、fraud_or_illegal_practice（欺诈或违规经营）、credit_quality_stress（资产质量承压）、industry_update（行业常规动态）、general_sentiment（泛话题）。
 
 严重度按实际影响判断，不要因为标题用词激烈就给高分：
 - 0.9：监管吊销牌照、平台挤兑或倒闭、致死案件、大规模数据泄露
 - 0.75：监管约谈或处罚、警方立案的催收伤害案、大范围服务中断
 - 0.55：值得记录但影响局部
 - 0.3 以下：常规动态
+- collective_action：有影响力的人物或组织公开号召/威胁 = 0.75；已有人响应、话题扩散或监管回应 = 0.9；无名个人的气话 = 0.3
+
+另判断每个事件组的真实性 veracity，只能用：confirmed（有机构或官方证实）、unverified（尚无证实也无否认）、disputed（当事方否认或有争议）、debunked（报道显示当事人承认不实、被证实为谣言或已撤回）。**如果候选里有辟谣、当事人认错、协会或官方澄清的报道，把它与原事件归为同一组并标 debunked。即使被辟谣的原始报道不在本批候选里，辟谣报道本身也要作为一个事件组输出：isEvent 为 true，eventType 沿用被辟谣事件的类型，veracity 为 debunked，headlineZh 写明「辟谣：……」——这类澄清不是科普，必须让读者知道此前的传闻不实。**
 
 只输出 JSON 数组，每个元素代表一个事件组：
-{"memberIds":["条目的方括号编号，如 A1"], "isEvent":true/false, "eventType":"类型key", "severity":0~1,
+{"memberIds":["条目的方括号编号，如 A1"], "isEvent":true/false, "eventType":"类型key", "severity":0~1, "veracity":"confirmed/unverified/disputed/debunked",
  "entities":["涉及的机构或公司"], "headlineZh":"中文标题20字内", "summaryZh":"中文说明50字内：发生了什么、涉及谁、为什么值得留痕",
  "rationale":"为什么判定为事件或不是事件，20字内"}
 
@@ -240,6 +256,16 @@ def adjudicate(
         except (TypeError, ValueError):
             severity = 0.0
         domains = sorted({str(m.get("domain") or "") for m in members if m.get("domain")})
+        veracity = str(group.get("veracity") or "unverified").lower()
+        if veracity not in VERACITY_VALUES:
+            veracity = "unverified"
+        member_text = " ".join(
+            f"{m.get('title', '')} {m.get('summary', '')} {m.get('bodyText', '')}" for m in members
+        ).lower()
+        # 模型会把「协会澄清」当成一条被证实的行业动态（veracity 判的是澄清本身），
+        # 2026-11-25 回测实测如此。明确的辟谣词出现时按规则兜底改判 debunked。
+        if veracity != "debunked" and any(term in member_text for term in DEBUNK_TERMS):
+            veracity = "debunked"
         body_ok = sum(1 for m in members if m.get("bodyStatus") == "ok")
         events.append({
             "id": "llm-" + _group_id(domains, group.get("entities"), group.get("headlineZh")),
@@ -259,6 +285,8 @@ def adjudicate(
                 for m in members[:5]
             ],
             "bodyBackedSourceCount": body_ok,
+            "veracity": veracity,
+            "watchedEntity": watched_hit(member_text),
             "machineClassified": True,
         })
     diagnostics["status"] = "ok"
@@ -269,6 +297,11 @@ def adjudicate(
     if diagnostics["unassignedCount"]:
         diagnostics["status"] = "partial"
     return events, diagnostics
+
+
+VERACITY_VALUES = {"confirmed", "unverified", "disputed", "debunked"}
+# 只收明确的辟谣措辞；「mengaku」单独出现常是「冒充」（mengaku petugas），不能用。
+DEBUNK_TERMS = ("hoaks", "hoax", "kabar bohong", "tidak benar", "bukan pengalaman pribadi")
 
 
 def _group_id(domains: list[str], entities: Any, headline: Any) -> str:
@@ -317,10 +350,21 @@ def cross_check_social(
 # ---- 5. 裁定 ---------------------------------------------------------------
 
 def classify(events: list[dict[str, Any]], acknowledged: set[str]) -> dict[str, list]:
-    """三档裁定。证据够且社媒印证 → red；证据够 → high_pending；其余 → lead。"""
+    """三档裁定。证据够且社媒印证 → red；证据够 → high_pending；其余 → lead。
+
+    两条 2026-12 补充规则（来自 Manang Soebeti / PinjamanGo 事件复盘）：
+    * 已被辟谣（veracity=debunked）的事件一律降为线索，不再推送——那次红色警报推出当天，
+      发帖人已承认故事不实。
+    * 集体违约号召（collective_action）门槛更低：严重度≥0.55 且有两个独立来源或出自
+      观察名单人物，就至少进 high_pending——它影响的是还款意愿，等到社媒印证往往已经晚了。
+    """
     verified, pending, leads = [], [], []
     for event in events:
         if event.get("id") in acknowledged:
+            continue
+        if event.get("veracity") == "debunked":
+            event["demotedReason"] = "debunked"
+            leads.append(event)
             continue
         alertable = event.get("eventType") in ALERTABLE_EVENT_TYPES
         severe = float(event.get("severity") or 0) >= 0.75
@@ -328,6 +372,17 @@ def classify(events: list[dict[str, Any]], acknowledged: set[str]) -> dict[str, 
         corroborated = sources >= 2 or bool(event.get("hasPrimarySource"))
         social = event.get("social") or {}
         socially_echoed = (social.get("mentionCount") or 0) >= 3
+
+        if event.get("eventType") == "collective_action":
+            notable = float(event.get("severity") or 0) >= 0.55
+            backed = corroborated or bool(event.get("watchedEntity"))
+            if severe and corroborated and socially_echoed:
+                verified.append(event)
+            elif notable and backed:
+                pending.append(event)
+            else:
+                leads.append(event)
+            continue
 
         if not (alertable and severe):
             leads.append(event)

@@ -329,6 +329,14 @@ def source_class(article: dict[str, Any]) -> str:
     return "other_media"
 
 
+COLLECTIVE_ACTION_TERMS = (
+    "gagal bayar nasional", "galbay nasional", "galbay massal", "gagal bayar massal",
+    "gerakan galbay", "gerakan gagal bayar", "boikot bayar", "stop bayar pinjol",
+    "kampanye gagal bayar", "kampanyekan gagal bayar",
+)
+STANDING_THREAT_DAYS = 28
+
+
 def event_profile(text: str) -> tuple[str, float]:
     normalized = normalize_text(text)
     if "ojk" in normalized and any(
@@ -347,6 +355,9 @@ def event_profile(text: str) -> tuple[str, float]:
         return "systemic_platform_stress", 0.82
     if any(term in normalized for term in ("penipuan", "pinjol ilegal", "bunga harian", "scam")):
         return "fraud_or_illegal_practice", 0.74
+    # 集体赖账号召必须排在泛化的「gagal bayar」之前，否则会被当成资产质量话题（0.58）。
+    if any(term in normalized for term in COLLECTIVE_ACTION_TERMS):
+        return "collective_action", 0.82
     if any(term in normalized for term in ("gagal bayar", "galbay", "twp90", "ekuitas minimum")):
         return "credit_quality_stress", 0.58
     if any(term in normalized for term in ("tumbuh", "laba", "terjaga")):
@@ -825,6 +836,47 @@ def score_week(
     }
 
 
+def apply_standing_threats(
+    weeks: list[dict[str, Any]], old_weeks: list[dict[str, Any]]
+) -> None:
+    """集体赖账号召在新闻量回落后仍是有效威胁：带进最近 28 天内后续各周。
+
+    2026-11-22 那周 Manang Soebeti 号召「全国性赖账」，下一周新闻量回落、指数回到
+    58「正常」，但号召没有撤回。周度指数只看当周声量，等于把威胁当成已经过去。
+    这里不改恐慌指数本身（它度量的是声量与情绪），只在告警里挂出「未撤回威胁」，
+    并让通知至少保持 amber。已确认（acknowledged）的事件不再挂出。
+    """
+    acknowledged = load_acknowledged_events()
+    by_end: dict[str, dict[str, Any]] = {}
+    for week in old_weeks + weeks:  # 本次重算的周覆盖旧记录
+        by_end[str(week.get("weekEnd"))] = week
+    history = [by_end[key] for key in sorted(by_end)]
+    for week in weeks:
+        end = parse_date(week["weekEnd"])
+        threats: dict[str, dict[str, Any]] = {}
+        for past in history:
+            past_end = parse_date(past.get("weekEnd"))
+            if not (end - dt.timedelta(days=STANDING_THREAT_DAYS) < past_end <= end):
+                continue
+            for event in past.get("events") or []:
+                if event.get("eventType") != "collective_action":
+                    continue
+                if str(event.get("id") or "") in acknowledged:
+                    continue
+                threats.setdefault(str(event.get("id")), {
+                    "id": event.get("id"),
+                    "headline": event.get("headline"),
+                    "firstSeenWeek": past.get("weekEnd"),
+                    "severity": event.get("severity"),
+                    "independentSourceCount": event.get("independentSourceCount"),
+                })
+        alert = week["alert"]
+        alert["standingThreats"] = list(threats.values())
+        if threats and alert.get("notificationLevel") == "normal":
+            alert["notificationLevel"] = "amber"
+            alert.setdefault("notificationReasons", []).append("standing_collective_action_threat")
+
+
 def build_result(
     articles: list[dict[str, Any]],
     as_of: dt.date,
@@ -862,6 +914,7 @@ def build_result(
         news_history.append(float(week["_newsVolumeRaw"]))
         social_history.append(float(week["_socialVolumeRaw"]))
         weeks.append(week)
+    apply_standing_threats(weeks, old_weeks)
     latest_alert = weeks[-1]["alert"]
     return {
         "schemaVersion": 2,
