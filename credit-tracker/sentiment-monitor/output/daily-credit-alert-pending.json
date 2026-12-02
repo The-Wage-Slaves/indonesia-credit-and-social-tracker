@@ -1,394 +1,185 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-01",
-  "level": "normal",
+  "date": "2026-12-02",
+  "level": "high_pending",
   "signals": {
-    "newsDailyVolumeRisk": 100.0,
-    "socialDailyVolumeRisk": 14.3,
-    "negativeSocialShare": 34.6,
+    "newsDailyVolumeRisk": 85.4,
+    "socialDailyVolumeRisk": 39.9,
+    "negativeSocialShare": 22.7,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=49; prior-7d median=17.0; robust z=4.32",
-    "socialVolume": "today=11; prior-7d median=21.0; robust z=-2.38"
+    "newsVolume": "today=62; prior-7d median=20.0; robust z=2.36",
+    "socialVolume": "today=25; prior-7d median=31.0; robust z=-0.67"
   },
   "verifiedRedEvents": [],
-  "highRiskPendingEvents": [],
+  "highRiskPendingEvents": [
+    {
+      "id": "llm-4ccfe0c8d656",
+      "eventType": "regulatory_action",
+      "severity": 0.75,
+      "entities": [
+        "OJK",
+        "Satgas Pasti"
+      ],
+      "headline": "1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol - Kompas.com",
+      "headlineZh": "OJK取缔1512家非法金融实体",
+      "summaryZh": "OJK/Satgas Pasti截至10月已停止1512家非法金融实体活动，多数为非法网贷，属监管执法事件。",
+      "rationale": "监管机构确认的执法行动",
+      "independentSourceCount": 2,
+      "domains": [
+        "m.antaranews.com",
+        "money.kompas.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "8266bb7da5926d66",
+        "b7171944844a6cab",
+        "a265469cdf4bb28b",
+        "a12c8ceed5337606",
+        "2f8d958c61a37985",
+        "c8cf8c0dcdea3275"
+      ],
+      "articles": [
+        {
+          "title": "1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXZEVk50UHk2UEJLN2VDSkRoMWNtY3h1eEpUSUJrc25HQThTOHYzYWR0QmY3SkxIWU1zZm1SVm04VHl6SXN5UGxtd3NPckk5R1dNeVA5RGx4TTVBaWt1dU5DWV9OS3VRX3hqR1oxOElWbC1pZ0Z5aE5MT05NSVMyNmtnRkVvMXpQOEFTSEFZcXVHaWhJYmpPTUQ1T3E1QzlBN2JCeW14MmJiSEJkTlE?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 1 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWRZaUpuZ2s1aHo5alE3ZzZSakZQY2czZklzV2luQjJHOG5QbDFCWUtsQkhCWFJLa3AwMHI1aWNYbFR2WlRDRDI5bFJockRFZHZRSEdjdEFoUEI5ZFNCMmQ5TGpCbTZSblgtRjJHRnRDYzZ1aFYyclpMUlVqcGxJNm95bjloUHZja2pxZHhwUERpMVJPWXY0X0xZUk11a0s4c3l0UXZxTjVLN0dHUG9pS0hrb3YyNkc3?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 2 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamk0RS1uREc4SXY2RWZnWUJVUHAzN1dkV0pWOTRwQTZHMTc0U1JROGVHMWZWWmtGUkxSWUN4Zkp0TXBGeG1fVGJ1OUhoVWQtMkxZSFp1bUU2ME9IeExuYmhGZTlXWGVNZlNYcXZEQlRVbWlVclUxdGhRSXN2bHZiejZsQWw5VUc1blYyWUJiaENSTEZBM0lIRVhfcERPY1J5b3dyelpXeXhlTEpuak91clpaYU9ZVmxC?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 3 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0hTWFR0NFg0MzR5d2VEOUZlekNpRWtKUGxCRGxpX0xnWk5Yd2ZYRkViT2lKVldScTN3enhFM0ozSEpnRzduRjlzSzkyUERqSnlNYlJHUHUwRGdTWW5Ic0hnLXY5Z0xwXzc5SUFsV2VxeW1xam5OeEhIbVhMUjJjMmxqVWt5cTRXbGNGcm9nOER1MldjejNod3NJd0x0YXgwblEwdjA1eGpzbTNXVllsS0hubnJFSWY0?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 4 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY2g2bmZnbV9SZ0t4Zm1MLVpxMWNpN1oxSHhOemRSOV9fa1pmcU1kaHRuOXpidDF5c3VxbHpMRk41eE1qZUFGZkh0bTRwOUh0M2UydmRCZVdURW5FemJ4WWJZS1hTc2lEcVpxS2hJUzJqMXk5Q1ZyRVlYekFpUWRmV2E5MndLWFRybGR3Mlc5RXNhd2NDWE44LVg0Mk41RElMU0FYYWZhdlU0U3ZDQ0VDYWdzR051R3dT?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 6,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 1,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    }
+  ],
   "lowEvidenceLeads": [
     {
-      "id": "llm-969a0e2cdb93",
-      "eventType": "industry_update",
-      "severity": 0.3,
-      "entities": [
-        "AFTECH",
-        "Aftech LPD"
-      ],
-      "headline": "AFTECH Luncurkan chatpindar, Asisten AI untuk Tingkatkan Literasi Pindar - MIX Marcomm",
-      "headlineZh": "AFTECH推出AI助手chatpindar",
-      "summaryZh": "行业协会AFTECH发布AI助手chatpindar以提升Pindar素养，属行业常规动态。",
-      "rationale": "行业产品发布，常规动态",
-      "independentSourceCount": 2,
-      "domains": [
-        "mix.co.id",
-        "topbusiness.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7d9eaf9bc298d00c",
-        "dd11aedb61fb9993"
-      ],
-      "articles": [
-        {
-          "title": "AFTECH Luncurkan chatpindar, Asisten AI untuk Tingkatkan Literasi Pindar - MIX Marcomm",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTJzTlFMMjhUUENQYXQ5dG5qUlV2MVRlSnNNenJjQTUzZWRxN1Z6RGdWMnEtRDIxMmdvRzJrbDhXbWlNbHd3NlFxQlJxMUhaNm56M3AzZUlxUFNiblFuZmdvWVYxV29CYkppRlpMcDg3aUVXZklTY3JnUWJCV0JoTUxoLTkxbVBLR0xLMndjcUM2RDZKSUY5R0xSOUhVZTBaN3pB?oc=5"
-        },
-        {
-          "title": "Perluas Literasi Pinjaman Daring Berbasis AI, Aftech dan Aftech LPD Luncurkan Chatpindar - TopBusiness.id",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTNwMGhaVEJkdlktQzVHbU82NFJDb215X3Iyc2JwOG1VSVVZVGt2WGE1NkJMX2ZNUzU4YkNvQUxaMFdjNF9Id3dpTGRTX3YwZG1kX0V6ck5yelJZV0h0NXlCcG0yWUdOTWt5eS1LbnRLZ0FQLVZua25yQjBJb1NpWkJsY0FsNEh4ck51ZFNSRU1qMXpWd0Utenp2bmpGeGtiN05sQUpWUWpMaV9kOXY5M2xHM092aHB0Z1ZrNExDMzYxb1ZZ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-cb9e72486867",
-      "eventType": "industry_update",
-      "severity": 0.3,
-      "entities": [
-        "AdaKami"
-      ],
-      "headline": "AdaKami Edukasi Pengunjung BFN Fest 2026 soal Pindar - SuaraGarut.ID",
-      "headlineZh": "AdaKami在BFN Fest设展宣导",
-      "summaryZh": "AdaKami在BFN Fest Expo 2026设展开展Pindar理性借贷教育，属营销/宣导活动。",
-      "rationale": "企业宣导活动，常规动态",
-      "independentSourceCount": 3,
-      "domains": [
-        "cnbcindonesia.com",
-        "id.headtopics.com",
-        "suaragarut.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "dedf85fe175fcc39",
-        "651554f3f9e098f9",
-        "a2dd3b4c92f81aad"
-      ],
-      "articles": [
-        {
-          "title": "AdaKami Edukasi Pengunjung BFN Fest 2026 soal Pindar - SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MV1djN0JWR0V4TW5YWi02cW03cVBVamIyZmZ1Z3VCeXh0RTJfQ2o5ejVjOVdyTzlhbWJmbklUbWJxYlA2aFowOXNZeTJleWN5emoxSTMwZHUzckxycjlIMURyb3AyTUpl?oc=5"
-        },
-        {
-          "title": "Ajak Bijaksana Kenali Pindar, AdaKami Hadir di BFN Fest Expo 2026 - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFFCQnl6SnFVMUFLc2UtV2pXRWQ3ZjFQZ191VU9tWDdJVS1FNVpsbWtJbGVENTNWa3NMOVlOYXk0QUVBOUdYc3RHa3NHRHVOemZ2Z2JaLVVZa2hwbGFFYjNFdUhDQU5BTVhNRng3LUdvc1FEQzZhbW4xcV9mQ21TQUR1cjllYmhfbkdOM2JiODdvUkVlX2RJalk5b1U5SzUxYnpOMjBXR3dyYTZpNnBxelZEdUV4YTZSel92SS1ZYmctQ3BpTkE?oc=5"
-        },
-        {
-          "title": "Ajak Bijaksana Kenali Pindar, AdaKami Hadir di BFN Fest Expo 2026 - Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1dJcVA1WEFuVlFqeUtlY1pJY2NQdzhyNW9COWdtSV92X2VEWDgwTmtvXzhxSWhVOTAxMm0tMk1VS09MZnNsSWZxeVdTM2s3dFZObjZLWldCbjBhV0x6azFaMDViTHBqRmN3VkJXdVQzZUdPOURWWmpNbjVqa3Bid292RGJ4U1d1dDVnU3diay1Sc256SGxmSFhR?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-54723118a631",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Komisi VIII DPR",
-        "Baznas"
-      ],
-      "headline": "Baznas didorong perkuat bantuan sosial untuk tekan risiko gagal bayar pinjol di Indonesia - Traders Union",
-      "headlineZh": "国会促Baznas救助网贷受害者",
-      "summaryZh": "印尼国会第八委员会要求Baznas用社会救助资金帮扶陷入网贷的贫困群体，属政策推动。",
-      "rationale": "立法机构介入推动，值得留痕",
-      "independentSourceCount": 9,
-      "domains": [
-        "aktual.com",
-        "antaranews.com",
-        "balipuspanews.com",
-        "jakarta.suaramerdeka.com",
-        "megapolitan.antaranews.com",
-        "nasional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a89a1b521d841cde",
-        "1d197c2ca8be2eab",
-        "758cc730164382f7",
-        "08bc878736b94ea1",
-        "519f7bdc07846694",
-        "caa206fcd8566e0f",
-        "34ed14027703999e",
-        "a14ed4bf31021af9",
-        "a966fbe8671d156e"
-      ],
-      "articles": [
-        {
-          "title": "Baznas didorong perkuat bantuan sosial untuk tekan risiko gagal bayar pinjol di Indonesia - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV293XzZxdjg3bG9DQjhvdThYNzBTMzhHWjlJQW9mdGl3QnlsSW1xeXk1T3J6a0NOV2Z0anhRVzZtdm56bzZ4ZTVNX3I1MDRELW0tSnhmTEhWcTdYM2ZlT0gtZ2xXbFdhQ0pzMzZGV1FKcmFPSXcxd1Jwc1MzMElVRVRvVGR0emQ3R2hOZXVXUHdZazVkbmlZYVRB?oc=5"
-        },
-        {
-          "title": "DPR Dorong Baznas Bantu Masyarakat Miskin Terjerat Pinjol - Aktual.com",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG95UnI2b2RCeWZWYW1qUnpuNllHY2dJeVlKYmFIYnlmVEc0WjZXaVdyMFBTSGtjSzh2TnAxMmtIc0g2b0tJby1UbUg2UGNSclZQYkRXa2dMbnN3SlZwRWdrdFE4Y0cxVEMxLW5pODJNVDd1SnFVNDNBOENRRHpmd2o5QQ?oc=5"
-        },
-        {
-          "title": "Ketua Komisi VIII Minta Baznas Bantu Warga yang Gagal Bayar: Kenapa Kalah dengan Pinjol? - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVThpcjFFZndIb0FBSFpoN0lLbWdGcXd4MXpMTWd3OWV2b05MTzIxZXl3NzNmaWZFSVlWTTctRWNReHp5N0VhY2puQXBhaFpiRnBDTnZmR0VSaTR3T0tEUzFjSlEzVnRyR1hfTGRNNTRVYnlvbzRMWWZoOGk2b1d0ckNoYWRtYWpMeWRlRFBkM1ZQR2x3UV9NY00zOFZiU2ExR05Kc2RhcVVnSktoczlNbm81SDFwSVNDVlNxMUQ3dDNmTzg?oc=5"
-        },
-        {
-          "title": "Komisi VIII DPR Dorong Baznas Bantu Masyarakat Miskin Terjerat Pinjol - Balipuspanews.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0VGYzZzS1JWdzhOdTRwQ1JwSS1wd1R1UTdvSkRHMVBZV3BBSVE1VmdoNTMtM2V1Vlc3dFI3VW02Y0lNczRRR2EteEQwU0E1cWdEbU85alBUeTloYVoxcHZlZVFKbTJ4eXhVcmlLWkEtM0ZMQzNSUTNFSVAwM0NBLTBrdlBoNjJ1RnljZkZPckN0b0s5RlEzYlNoUnkzdmVLYmpSckFZZw?oc=5"
-        },
-        {
-          "title": "Komisi VIII DPR Minta Baznas Selamatkan Korban Pinjol - Suara Surabaya",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmFRX3Z0b2xhXzRTSExQSTVYcTFObzNpS196QXcyMFFybXh2djBTcDFUMnNFX1hsZmV0aVdqQzJfbzV0emxpaVE1VDZwVHA5SDVMZElvcTZKemptWEZneHFNRGNrUTZ2cWdDWEVwRVVEWXY5VVJweFhUVzBMYW5ReGZFeWFEZUJfYTc1d3B6WGFNRWFlc19LNVc0M3VCdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 8,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-cac085abb7b6",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "DPR",
-        "Komdigi",
-        "PKB"
-      ],
-      "headline": "DPR Desak Komdigi Tutup Pinjol: Jangan Biarkan Rakyat Terus Jadi Korban - Aktual.com",
-      "headlineZh": "国会与PKB促Komdigi关停网贷",
-      "summaryZh": "国会及PKB党派公开要求Komdigi全面关停网贷应用，属政治施压与监管呼吁。",
-      "rationale": "立法机构公开施压，值得留痕",
-      "independentSourceCount": 2,
-      "domains": [
-        "aktual.com",
-        "lenteratoday.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e9759edfa58f8a1d",
-        "200e39831d2ef72a"
-      ],
-      "articles": [
-        {
-          "title": "DPR Desak Komdigi Tutup Pinjol: Jangan Biarkan Rakyat Terus Jadi Korban - Aktual.com",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzVyZEJ1bHliMTBnVjN3T2tVVmdMTnlFVFdFNnMwc3FHempqWDFnSzhES3Q1NTlUWVhlSlRrYUVPUEFyM1lOa0hienFFSHZZNXpZbE4xU2FDREdVRjgxamxEZFZ4NEFNeHVOZjhXSjF2Qm9vUEZaaHo5dmtkZ0pKLWQzY216d0JraHRRRkhZMllFX1kt?oc=5"
-        },
-        {
-          "title": "Fraksi PKB: Pinjol Haram dan Desak Komdigi Menututup Total - Lentera Today",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWG10bEpXV1oyQkNqaXVDRlBZYU11LUNvLUo1NThiMXVlZVFsWU85UjV4c2F5LXNERVVxalJBUHR5Ri1zQWdyVkgzbzlNVUk2WUhIZ25zSExsVDhCeHlYRWIxUGJoV2ZNdTgzOHkyMjBmLVNQUlVRaWY5b0xpc0JEd3RzUVdseEZXWjNucG9yQi1OOW9KdzZ4dHlkaGJhbnlw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-caeb2c54ed10",
+      "id": "llm-2a2a597bb0c8",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK",
-        "Fauzi Amro"
+        "Mafirion"
       ],
-      "headline": "Fauzi Amro Gandeng OJK Edukasi 500 Warga Lubuklinggau, Waspadai Pinjol Ilegal - katanda.id",
-      "headlineZh": "OJK与议员在Lubuklinggau宣导",
-      "summaryZh": "OJK联合议员Fauzi Amro在Lubuklinggau开展反非法网贷教育，当地投诉量居苏南第二。",
-      "rationale": "监管机构实地介入，值得留痕",
-      "independentSourceCount": 3,
+      "headline": "Bela Hak Rakyat, Mafirion Desak OJK Tindak Tegas Pinjol yang Meneror Masyarakat - BERITAINHIL.com",
+      "headlineZh": "Mafirion促OJK严打恐吓性催收",
+      "summaryZh": "组织Mafirion公开呼吁OJK对恐吓民众的网贷采取严厉措施，属公开施压监管的诉求。",
+      "rationale": "组织公开呼吁监管介入",
+      "independentSourceCount": 1,
       "domains": [
-        "beritapagi.co.id",
-        "detiksuararakyat.id",
-        "katanda.id"
+        "beritainhil.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2d95c81e89c08851",
-        "ecab3d18fc7c7d15",
-        "964cea4d0b67f7f2"
+        "29cb5934fbf74105"
       ],
       "articles": [
         {
-          "title": "Fauzi Amro Gandeng OJK Edukasi 500 Warga Lubuklinggau, Waspadai Pinjol Ilegal - katanda.id",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWld2dEVVYXpLWmg4ZjV2czFhT2ozM3hYZzl3amZ3aGtfR2xIZWRpczFaRmhZMjVEenAzT1UtLTRQejd0eDdCSXF1Y2NhYmtmU3ZUSlA0NWVBM2ZvMm9JZXc5WHRISlIza2lxcjYzeFprc3JxOUlJQ0w2R29xc1B5T2xyTFlKTnBXYnoyZnlvZlJmNmVqUWhQNlVDcC1qMTRfcEE?oc=5"
-        },
-        {
-          "title": "Lubuklinggau Nomor Dua Pengaduan Pinjol di Sumsel, OJK dan Fauzi Amro Turun Tangan - beritapagi.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUF0bDl1c3Q3ZDdWb2d1Q1hHUTRaZEdHVHNpZ0pWdkxTbzE2NU45ZFQ4RGpqSW45ZHNkX3Budnd6ZjBzaTRLZENKQjMzeUwwcDNYR1lnUVRmNnNuNlRPUHV5SWx4MG9vLUg4dlVGbzhKdEZCcDZiWjNsSm5pNUVZemNrU1VDX1M4eEZkbEJRajdkeURiNTM3Zi1icWxBZVZOYlBhWTVNOC1SR1Y3aVJMNFMzWlVfQVl0Z3c?oc=5"
-        },
-        {
-          "title": "Ribuan Pelaku UMKM Padati Hotel Grand Zuri, Fauzi Amro Edukasi Bahaya Pinjol Ilegal - detik suara rakyat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ29OWFFpV2R2QjVIYnJqcGVWcVlTUHNIOEdmY3k4NmpUNDBzdDhyQ1NxeC1nZktFMFdRUW1UNGpVeDNRTDBIbWZyZVg1V096azl4X2ZsVUYyRTNGRFJvdktHRnF6NHBYcTh5a1pQY0pEZ2Y1MENGLWJZS01HWDRmbzBCQS1rR3gxM1JqdEU1bTRveGlvTGNKdUNEMk5mbXprMTM4Q2prRkFnX2NSYUxfWk1CdlJqdw?oc=5"
+          "title": "Bela Hak Rakyat, Mafirion Desak OJK Tindak Tegas Pinjol yang Meneror Masyarakat - BERITAINHIL.com",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTRlOVdyUk9VR19QbzBBU0QwWnJUVVpHWHFvN1Z3blluQ2s0eVdRWU1kb3RfUW9mWEY4RmlIRVBwNTkyR2k4YWtWTGt5cVlFclhKQi1hSGVpM01TZGxkQXVMYjB5eXRuS2g1eWtCVENPTkpaeHZBRHB2S2JreklyYg?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 3,
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-3e1ed14113e0",
+      "id": "llm-e33f7f4fe386",
       "eventType": "general_sentiment",
-      "severity": 0.55,
-      "entities": [
-        "A Muhaimin Iskandar",
-        "Prabowo"
-      ],
-      "headline": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop",
-      "headlineZh": "Cak Imin称印尼网贷紧急状态",
-      "summaryZh": "统筹部长Cak Imin称网贷债务达106.48万亿盾、印尼进入紧急状态，总统要求叫停。",
-      "rationale": "高层表态，泛话题但值得留痕",
-      "independentSourceCount": 3,
-      "domains": [
-        "chatnews.id",
-        "cnbcindonesia.com",
-        "cnnindonesia.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "bb4d92d6a95102d5",
-        "417a5b339f40b88c",
-        "67c8d5ceabe4e692",
-        "dcfea67c37429edd",
-        "e1bdfca3aae83e14"
-      ],
-      "articles": [
-        {
-          "title": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop",
-          "link": "https://www.cnnindonesia.com/nasional/20261201211841-32-1433872/imin-sebut-ri-darurat-pinjol-presiden-prabowo-minta-harus-disetop"
-        },
-        {
-          "title": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTl0VGxIMjNYdXZTVU9wZWdIbXF3YzluUi1nU25UTVRJOFIyLWZHN2lQQmdPTTg0a0FQYW5uVjFQRlFCTWc2RWhLRmJaN0xvTWtzamcybGVDRzZ3TnJMbl9iVVpfYlUzNHFTNnpfMXdyVWJQTW9ybV94ODQwVHk5Z0UyelVrZnZCd21DR3liUERneDhMQ21kRG5ReXNHcWQ1Uk1GVW9LRUIycFNQUTJkOG5YVkFaTVl0TEVaWHV0V2Z3dUhFeHpaMtIBzgFBVV95cUxPUWxoajJSb0pGUDRzdnlfNlVRSDRiRWtxYWhUTWtlbVFGTXl3QzUtTWprNlVJT0tfeG1xaUlEV3A4SU9va0RjUDJ4UkJUc0dZVTJyU2s4SlY0cl8xZEt6aXE3WmtIX3dZRmNYS05aSTVOLU9YXzYyV0NJOXBxRnRURWt3dVdHTWtRd2c1THYwLWMzX1h3eVlDbENKMlg4UFNQX1pqWFJmNGRfeGlTVjJJcmFQYml5LVZESWlsbVlBS1FTLWVWbmhtQXA1eXRTdw?oc=5"
-        },
-        {
-          "title": "Muhaimin Sebut Indonesia Darurat Utang Pinjol Rp106,48 Triliun - ChatNews.id",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vY2xiSWtJdXlaWXc4XzlUSUdSNVhxQmM3NUVOeEhWVTlqbzFGWFBSYVQyd0c4dEJiMDg2OFZDMDZOc0tXd2J3MUp0aGVZTjViN2MzbW82NDJFR19aeUpNdnBVWW5BSEhvbHVv?oc=5"
-        },
-        {
-          "title": "Utang Pinjol Tembus Rp106,48 T, Cak Imin: Indonesia Darurat Pinjol",
-          "link": "https://www.cnbcindonesia.com/market/20261201183649-17-790230/utang-pinjol-tembus-rp10648-t-cak-imin-indonesia-darurat-pinjol"
-        },
-        {
-          "title": "Utang Pinjol Tembus Rp106,48 T, Cak Imin: Indonesia Darurat Pinjol - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3lKQS1DZmlyanVXVFNLdmkxNDl2MHJ6RjRwZlpRQWw1S1BpN0NrTkRTUGJNN0VJbnV1VUczcU5FczRKVTJLbW93eUdUVUFpcFBOeHdLdmJRa1NuWnJfMHc5LWZMZ0Y2LVJITG1ZOE10VVdWWXFZcFBmX29NUnFlc0pBZ0l5N1F2bHc4cVAzS1hsaE5qUW1HTXBJNlpwZUlqVGt3SEZORlFCOGNTdkU1NXZLTWtxVms4YUJnTVNIemtKdkHSAcgBQVVfeXFMTnUxM3ktM05VLUpFOXoxeENDZGdvS1FQc1FaWU1rM1dkUDdTUG9Sbmc4Z2hfLTJnMjNmZWl5WXVLb2FhQXFwWHBTTzdLNUZ5Y1Z4aDBnRzJkVGc0QUx0d092aGZkUEVDRGI0UUZqRHE0MmFaRmN1UndoWHM5MXp2c0VDcTJTMTBkRVJmcDFtV3h5ZkFhc2hQZVVSRFdCVmFFMzhaUFE5aVR3V3lNbTYtOUZFZjJPY3Z5al9MSlVQOUdSN0gtVDlBaGs?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 5,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9ff805945bb4",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "MUI",
-        "GADPI"
-      ],
-      "headline": "MUI dan GADPI Bahas Maraknya Pinjol, Dorong Penguatan Fatwa dan Penegakan Hukum - Integritas News",
-      "headlineZh": "MUI与GADPI商讨网贷治理",
-      "summaryZh": "印尼伊斯兰教士理事会MUI与GADPI会晤，推动强化教令与执法以保护网贷受害者。",
-      "rationale": "宗教权威机构介入，值得留痕",
-      "independentSourceCount": 2,
-      "domains": [
-        "integritasnews.com",
-        "mui.or.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "f8fe0392209c5656",
-        "daac292d754c5814"
-      ],
-      "articles": [
-        {
-          "title": "MUI dan GADPI Bahas Maraknya Pinjol, Dorong Penguatan Fatwa dan Penegakan Hukum - Integritas News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlZCdFBxSU5SSGxkcU9JVnR2X000bUtzV2I5Mk5HZVRMT1Z0MTg3TG9fbkxsVVlOdHpxeVFsd1NuSnhZUlp6QndoeGZpWmMtb0ZMM0ZOWlFzaGlWWFh6SUwxT0EzQjk1R3QyT2RDQXI4VzJXYjRUQ2xzOUFWN1U5bDc3MkdmVzBRb0RadHNKYXc3d0pzMFlkc1d6VXhxMmhJMWtwT3BmcUFGUQ?oc=5"
-        },
-        {
-          "title": "Terima Audiensi GADPI, MUI Dorong Kolaborasi Lindungi Korban Pinjaman Online | MUI - Majelis Ulama Indonesia - MUI - Majelis Ulama Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEhTVVVpYlE4SDNZZzRlOXdYcm9ndk5kbTRqWHBqMk8zWnVwb2xjTHJfYWtudnI0NHJKZ056UUdOazdsZkdxNnppa0lyeUNLWlZETVNNenVfR2phRzA2bkVTczY0R1BOS1JmRS1yNE1CRFAxSXNiblBfbzdvbFBrWUNOUWVEa3MyTkZOSWpURzNtOXNHWVNEZDREVGtiYjRRWEZpNkptaXA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-19eded7cebf9",
-      "eventType": "industry_update",
       "severity": 0.3,
       "entities": [
-        "Cermati"
+        "Cak Imin",
+        "PKB"
       ],
-      "headline": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - TradingView",
-      "headlineZh": "Cermati扩展Pindar业务策略",
-      "summaryZh": "Cermati公布扩展Pindar消费者覆盖的策略，属企业常规经营动态。",
-      "rationale": "企业经营动态，常规",
-      "independentSourceCount": 2,
+      "headline": "Cak Imin Dorong Pembiayaan Alternatif bagi UMKM untuk Lawan Pinjol - InvestorTrust",
+      "headlineZh": "Cak Imin称印尼进入网贷紧急状态",
+      "summaryZh": "副总统候选人Cak Imin公开称网贷债务达106.48万亿盾、印尼进入紧急状态，属政治表态而非具体事件。",
+      "rationale": "政治人物表态，非具体事件",
+      "independentSourceCount": 9,
       "domains": [
-        "id.tradingview.com",
-        "keuangan.kontan.co.id"
+        "askara.co",
+        "cnbcindonesia.com",
+        "infobanknews.com",
+        "investortrust.id",
+        "katadata.co.id",
+        "m.antaranews.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "061aea001b06d140",
-        "4eee5c7557b2085a"
+        "0e9e14ed1386e1e8",
+        "c25e2ff6d753b83b",
+        "11dbd57631786861",
+        "50db80556e1a7ad9",
+        "f6a788e8e3fafdfa",
+        "f00a8557bb255684",
+        "c5f296642a893a8a",
+        "c8f990b6a5f57f6b",
+        "4605002c516235b9",
+        "314a47f5f8e5b5f2",
+        "c8cf8c0dcdea3275"
       ],
       "articles": [
         {
-          "title": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GY3VpWVh1anhaVWhwbGhLSEdhMXpKRnBsQlRGNFA2OWdySkZPYkQwaVJKM0xHTVNMWk0yR0tNWnZXWVJvSVN5WmlnNW5qM05qWjlBZ1pEOHhiX2JucHJHOG9hajZXUQ?oc=5"
+          "title": "Cak Imin Dorong Pembiayaan Alternatif bagi UMKM untuk Lawan Pinjol - InvestorTrust",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0RIaDJLOGdNU0J2b2M0dWhDMFF2Wmg1VDZPV0xVb0tpSUJsWkNQT2wxclRmb2FLekZITTVUcW1nQzJEeWJRRjBSczZBajlJYUk1NDBUdUZtblhuRG1ucDA1Q01aVTBwZWtZY2QtVlVTVlcyelJBLWZXLWlBc1J3RlhBbzR4THl0ZnRXcGpQR2FRNUN5S0liTW5veWhob296SHJxVEY4clJndTA?oc=5"
         },
         {
-          "title": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWYxRFBFSkdWbTl2TUs3bENueUtwckMwMEJNanBLMWRWYkNtTzdfZml1YUhhc1l0OWJTbUQ1QUNZMDlYTi1FY3dmT3Z4RnB4bF9aRnRKX2ExSTNULTM2TGJsVUZ0Y3JYQ0lvdmN6cEJvU3ozUzFMdnhKNmZCRVF1TENEV0tBNm9uQlFCM1Nn0gGHAUFVX3lxTFAzWXpXYXloZlZ6UFFnZDc2bW4zcFhxY0pLSXZfZW1mOGt6RWp3MHZLY3F2NFcybElVeWFvaHpLSUFSTVgyLTcyS0dialRzQzFIYmx4LXBjbzNKOVctTlZ5dHczbm9FVjhXTW1aWEhGVDhjTWdTejl1SHpXbXkyOW40NkZEYXJLTQ?oc=5"
+          "title": "Cak Imin Sebut Indonesia Darurat Pinjol - OWRITE",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXM2SVRTSlhOWUhTSUxEZVlyZTVrU19xV2l3LWdWd2dybWNqNHBHeG5HdkZiYjJCZm16ZThTMTRpMXRnTllsUmhCaGRuVGhNYk11V3VJeE5YUC00Tm5HSjZZM0tUTjlsTU9sSk5pbG5SMHpGUEFOMDdfd0xTQlV4S1M0anNqVmRKb0E?oc=5"
+        },
+        {
+          "title": "Cak Imin Sebut RI Darurat Pinjol, Begini Cara Cek Pinjaman Online Legal Versi OJK - NNC Netralnews",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0hSWlQ0VDBlMjF3ckhZQURWbGw3TExaVm9uZXNkX1RZMUJxUVpFWGdSVlhpMHBIUi1fanh0R3l0bTFDVTJIVDl6TzQ4amhUdURXUHdjUFlHV0piWE1SSFBQX2l1WndDQU5xM1JjNFA1OU9BMnVWSlNoU19xTFAzbEFfWVlTb2VSMi10UFY2OTBITVlreDRqckFnak8yWnFXczNhUUZoOXJWeG4tWTduN1BMb1NOdHRm?oc=5"
+        },
+        {
+          "title": "Cak Imin Sebut RI Darurat Pinjol, Utang Tembus Rp106,48 Triliun - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3VwYUVqcHB4SnhZdmlob3RwdndPZnE2RXFlc3pyWGpyX3FrZDNMNERNemhXc0JCNVRTYU5hN0VBOXRBeFh1VVZwWVB0M3JFMXdKV2FNMVVuYWpyM1JUVnJfeWlaMlZ6VUhOVzExamhaejlJWEczWHBoN0dHY0Uxb1QwMFNfa1ktZ2tteDJRYw?oc=5"
+        },
+        {
+          "title": "Cak Imin Soroti Utang Pinjol Rp 106 Triliun, Sebut Prabowo Instruksikan Setop - Katadata.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMG55Nno1NklwQXJ6NW9jVGFuUGVXVWd2X0hKeDU0cE5TN0xpYmtjcS1tZkhDS2Z2Q3pEUWNWQllQQjFGT0hhdzNpZ3MwTklSRENacUplREJubmQ3cmJlYnVBampkbzlPMm5ZbWI2U0N6THZxNWRjYU1SSmdQQmxndTRXa09CalExVjZ0bG1HQ2EyUTBUeWo0MmdiNGNYMUtYMElnUnl4NV9ncDhBMDBlazZBRGV6a2NwNXVIMkZuazBMd0lzbVNHZdIBzgFBVV95cUxPaWVLWnBWWDRRUUVKUF9vS3IzZEdfZjRIaTM1Rm5kSEF6RmZuaTVCQUpTZUlPSW1UakE3RGl2eG82MWtQT0xrRnEzMjYxN2JJZ3hSY1RWSzFPcEVMX0EzWEJhVmQ5Y283LU9xTlp5dkRrNE1RdTl4WEY3Z3BRc2xOdkdVT1YtYnBGbGw4X2xpSnd0UGhZZEJSNkg1TmxxUUVhN01xRjNjcFg3YVpZbWJ5b2dacnZaejllblZEWmFweUx4cHRJcFVaZy0zeThVdw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 11,
+      "veracity": "confirmed",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -398,29 +189,31 @@
       }
     },
     {
-      "id": "llm-b1c127ab5095",
+      "id": "llm-51f1e36ad7e3",
       "eventType": "consumer_harm",
       "severity": 0.75,
       "entities": [],
-      "headline": "Satpam di Surabaya Didakwa Bunuh Rekannya gegara Utang Pinjol - detikcom",
-      "headlineZh": "泗水保安因网贷债务杀人受审",
-      "summaryZh": "泗水一名保安因网贷债务杀害同事被起诉，属警方立案的致死案件。",
-      "rationale": "警方立案致死案，高严重度",
+      "headline": "Fakta-fakta Satpam di Surabaya Bunuh Rekan Kerja gegara Utang Pinjol - detikcom",
+      "headlineZh": "泗水保安因网贷债务杀害同事",
+      "summaryZh": "泗水一名保安因网贷债务纠纷杀害同事，警方已介入，属网贷引发的致死案件。",
+      "rationale": "致死案件，警方介入",
       "independentSourceCount": 1,
       "domains": [
         "detik.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "4bbc2adcd4073a10"
+        "24206deedef1c515"
       ],
       "articles": [
         {
-          "title": "Satpam di Surabaya Didakwa Bunuh Rekannya gegara Utang Pinjol - detikcom",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1E4U3l1VS1jeVpoaDhXZFpPRUpGZjN1MHFVdG1OZ3FPVFNVMWpYSGhvUEt2elZ2eXhka0h4Zlc0MkpDbGVxMHY5dVM4Uk5GaFI2ZlZFVnlnVl9LLURiMWVXcTZmZXEyc1BYQVE5aHFaRjlBdzJzQ08zTDY4SU0xaWM2blRwbm9wejhoVmh4ZTdCRE9SNjVjd2NWenZweUZVQ0k2dTFvLUNsM285cmNCR1IxcTh5RUNtSHfSAb8BQVVfeXFMTV9vQjZqOHM3bjNjanRvenQ0YVNrZlplQ2NwY0plc19fTGUta21JeS0zYTZ4WnZpcUZmUndwOERqdEE3UVdwUHZQLUJoWWtPQnpjV19kdzdBUWhHR2pyVUs2UHhsMUttVExodE9VNE53VnptTzhCYXAtbDdZcDd6QWxjOXdld2dLRXRmY09FUEMtSE85WUQzc0cydnVYMVdtRl8zTXAxam5PenF1anZUMmVEQUhISG5TSVVyQUhNWlE?oc=5"
+          "title": "Fakta-fakta Satpam di Surabaya Bunuh Rekan Kerja gegara Utang Pinjol - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTJPajFfUHpnQ0JEbGZjY3pKODF5UTEzakhQYmVVRVdvN2JkOWJ2dXZfeERvVEtiblg3Qld5R3ZMU2Q0b0hwcV9hMml4OF8wUWRFTTdKOFQxZ21kd0Z0QThqZzhLM3VpY1dyblM2YmJwU1oxbDQ4QWZGZzJNNzR5T29CWGEwd3pIUTFJZXVxV2NwbTlkU2RwQkdQR0pYYjQtenFDTzRicmRrSzNRbFVNR25iUVQ4NHFCZ3NMNGowZVpEMnRwcFJVWtIByAFBVV95cUxOOTJPajFfUHpnQ0JEbGZjY3pKODF5UTEzakhQYmVVRVdvN2JkOWJ2dXZfeERvVEtiblg3Qld5R3ZMU2Q0b0hwcV9hMml4OF8wUWRFTTdKOFQxZ21kd0Z0QThqZzhLM3VpY1dyblM2YmJwU1oxbDQ4QWZGZzJNNzR5T29CWGEwd3pIUTFJZXVxV2NwbTlkU2RwQkdQR0pYYjQtenFDTzRicmRrSzNRbFVNR25iUVQ4NHFCZ3NMNGowZVpEMnRwcFJVWg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "no_entities",
@@ -430,31 +223,258 @@
       }
     },
     {
-      "id": "llm-b47f68718968",
-      "eventType": "credit_quality_stress",
+      "id": "llm-d0177c0fdfed",
+      "eventType": "regulatory_action",
       "severity": 0.3,
       "entities": [
-        "Amartha"
+        "DPR"
       ],
-      "headline": "Amartha Jaga Penyaluran Pinjaman Produktif UMKM di Tengah Risiko Kredit Pindar - kontan.co.id",
-      "headlineZh": "Amartha在信贷风险下维持放贷",
-      "summaryZh": "Amartha表示在Pindar信贷风险上升背景下维持UMKM生产性贷款投放，属常规披露。",
-      "rationale": "企业常规披露，低严重度",
+      "headline": "Kaisar Abu Hanifah Usul Pemerintah Bangun Pusat Rehabilitasi Khusus Korban Pinjol - Radarbangsa.com",
+      "headlineZh": "议员建议设网贷受害者康复中心",
+      "summaryZh": "议员Kaisar Abu Hanifah建议政府为网贷受害者建康复中心，属政策建议表态。",
+      "rationale": "议员政策建议，非事件",
       "independentSourceCount": 1,
       "domains": [
-        "keuangan.kontan.co.id"
+        "radarbangsa.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "227d4bcab948759f"
+        "38970d9e8d0c38fa"
       ],
       "articles": [
         {
-          "title": "Amartha Jaga Penyaluran Pinjaman Produktif UMKM di Tengah Risiko Kredit Pindar - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVRQU2RITUxaOTNvdFJnRUk3Wl92SHFQd0k0a1p1Z0xuU2FiVS1QVThEZnhmUFh1SWNibE9teDNTUEF5eEl5ZlZsTk8tdUlRb21CczVGUVFOcWpoWHlUZVZjQ0JoUXJ0Qm91R19KM283bFBGSnRaWWQxWjZZaXF3T2h0Rml6bUpCVWdLSzBVdHFtSFNzUGpxeWtmWFduQUh3WkVfcFBlYlBBVXZIYzZXT2FWc9IBrAFBVV95cUxQR1M0eGVJdzlUenVwZF9FSjlNU1AwLVctdzBudFpDWXJFVzlsVVMwWGtQUXluTHFsc0pkR0RyWTJkNDRvX0V4T3ZlVzg5cVM0QVl4dUF1TGFWYllTbjFXV3dRY2swNGpuaUxMWkRhLUN4UVRhUXVBbG5Uc3NuaVVYM1dybWVsRWFsbWM5MGxTaExKQ3pRQlJHX1k1RXdlcFE5eUpLSkh3WC1DY2s4?oc=5"
+          "title": "Kaisar Abu Hanifah Usul Pemerintah Bangun Pusat Rehabilitasi Khusus Korban Pinjol - Radarbangsa.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmhVT3RtZXpPVlNuUkNDbWdSOFdiYlQ5bWdnc3JBelQxcXMxUWxSS0l4U3RPNjFoSi1UeS1ncVdZYzJjeGNhWG5xT05DQjJHMlZvYmtXSUs5YUJBcFc0NnEzdG1pN2hmaVQ4cEp5VjRCTjRPMTlwcVo5YTg3WXdINGpGdVcwcEczME1FTmpLcEZiM2d0V21rZS1VODZIOTBGUTVjNzJCQkgtY2h3TmFzOHZHLWhobEJ4d1hCZQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-8ab4d6804036",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Komdigi",
+        "DPR"
+      ],
+      "headline": "Komdigi Diminta Tutup Total Pinjol, Ini Kata Anggota Komisi 1 DPR-RI - Antarwaktu.com",
+      "headlineZh": "议员要求彻底关闭网贷",
+      "summaryZh": "国会第一委员会议员要求Komdigi彻底关闭网贷平台，属公开施压监管的诉求。",
+      "rationale": "议员公开呼吁监管行动",
+      "independentSourceCount": 1,
+      "domains": [
+        "antarwaktu.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "dce2a00d641d4460"
+      ],
+      "articles": [
+        {
+          "title": "Komdigi Diminta Tutup Total Pinjol, Ini Kata Anggota Komisi 1 DPR-RI - Antarwaktu.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEZjTTRNdmJNYzBZMEd0ODc1WVgyTk85VndUUmhzZnJWZWdvSlBvYVJqOEJ4SGJjNlF6YWFoRHdTaF85R0ZReDBfWndwYzJwTVZZeEpoemcxZ1FCUjRkMERJTTExQlBoWjFXT0lwb05vVTR0bVF4Qmp0SE9QVkxMRUF4TEdPOHVoUzRtTklvcG5Mam05bjRNNkJFVDZvREFETjBpaA?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-3097ff6c9fa2",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "DPR"
+      ],
+      "headline": "Komisi I DPR Soroti Teror Pinjol, Data Pribadi Korban Jangan Dijadikan Senjata - Indonesiadefense.com",
+      "headlineZh": "国会关注网贷恐吓与数据滥用",
+      "summaryZh": "国会第一委员会关注网贷催收恐吓及受害者个人数据被滥用问题，属议会监督表态。",
+      "rationale": "议会监督表态，涉及消费者受害",
+      "independentSourceCount": 1,
+      "domains": [
+        "indonesiadefense.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "aa1fbae441e8ad2d"
+      ],
+      "articles": [
+        {
+          "title": "Komisi I DPR Soroti Teror Pinjol, Data Pribadi Korban Jangan Dijadikan Senjata - Indonesiadefense.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWlsS2pyNGRfaG5MWGx1c0FOakx5T1J0Y1hQR19BWkF6bHVyckNRTF8wRWhpYXZyMEJ3NFVBVWlXNDVHNHNucEN2V1FqdzRhdFBadVBYOWFtN0gyenkyVE9aQW9CYTNOaDJzTzRxN2k1bTNzQm5LeGdDaktqQXp6bVJHNmNBSDBUaG9HcjFiSG1BSl9RejVYa193NEZMUi1YTGs1NW5QdzlPQQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-e2e66fee1fd2",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
+      "entities": [
+        "DPR",
+        "BAZNAS"
+      ],
+      "headline": "Komisi VIII DPR Dorong Dana Zakat Bisa Talangi Utang Korban Pinjol",
+      "headlineZh": "议员建议用天课资金偿还网贷债",
+      "summaryZh": "国会第八委员会及议员Marwan Dasopang建议用天课资金帮助偿还网贷受害者债务，属政策建议。",
+      "rationale": "议员政策建议表态",
+      "independentSourceCount": 2,
+      "domains": [
+        "fraksipkb.com",
+        "katadata.co.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "55fb0ab854f277a5",
+        "e043b10fed669ff6"
+      ],
+      "articles": [
+        {
+          "title": "Komisi VIII DPR Dorong Dana Zakat Bisa Talangi Utang Korban Pinjol",
+          "link": "https://katadata.co.id/berita/nasional/6b0fee00918b1/komisi-viii-dpr-dorong-dana-zakat-bisa-talangi-utang-korban-pinjol"
+        },
+        {
+          "title": "Marwan Dasopang Minta BAZNAS Atasi Kemiskinan dan Korban Pinjol - FPKB DPR RI",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3Z4ZWQyNEltV1lxSkM1OUZGRzVoZ1NaTDNTdjJYUk9oYUtfZ1dneXY4OXBvcU8yNFlfY29pNGJfUWl5VjNXNHEzTjlQQUFCQ1pqX2tNelRsNGxOdlNDQkhTVTZSMjN5Vm5WdHMtOEdIbzNpUHVUT1MyZ1F5RjZENlpaM1pCM2tvSHdyZWFYOFZCRzhHY1ZlVHZEbjJ1XzhUN19V?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-680a611b5d22",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Lubuklinggau"
+      ],
+      "headline": "Lubuklinggau Catat 2.500 Aduan Pinjol Sepanjang 2026 - detikcom",
+      "headlineZh": "Lubuklinggau全年2500起网贷投诉",
+      "summaryZh": "Lubuklinggau市2026年全年记录2500起网贷相关投诉，反映地方消费者受害规模。",
+      "rationale": "官方投诉数据，消费者受害",
+      "independentSourceCount": 1,
+      "domains": [
+        "detik.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "c8d9a9b9c6fd1f34"
+      ],
+      "articles": [
+        {
+          "title": "Lubuklinggau Catat 2.500 Aduan Pinjol Sepanjang 2026 - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1gyRjBiSzlOLTB3SG5iYzlqTnFvaGVzdEIxUzl0SFd2bzN0NUhZVWFPRm15RG1mVjQxN2lIRDZRc2xCRDdEcVVuZEYyVWJib2JsSWJ4eUdSSmtjbHFybDVIWU1CQzFiRGtLYVAyQ0xTbFFPaE5KamU0emt1dXRZa3gyTHo3Q1JmLWF6T1FWdlIzRjVQUmF2LXphVjlxaWVQbDlj0gGoAUFVX3lxTFBMZFZwRVJtcUROeGdfcmFtN1BHYTE5dUVYRjg5QlFlWHlwcFd1ajFDLWdiTDVReEszMVdQa1RNNnE0eFVsNVFJeDh2MFVHa0xGdWhMd2RWclVZUHhlVmJlQXJ2MnNybDVSRklaSTJ4NGxoVHNoNXF0c2d0bm1Nc01Sb1owZVcwY09MQTk5cDhFSlpwOGV4V3lrSkwzQzlRaENSUlpYTVBUcw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-958b96a9dfd9",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Kemensos"
+      ],
+      "headline": "Mensos Akui Masih Ada Warga Pakai Bansos Buat Bayar Pinjol-Main Judol - kumparan.com - kumparan",
+      "headlineZh": "社会部长承认救助金被用于还网贷",
+      "summaryZh": "社会部长承认仍有民众用社会救助金偿还网贷和赌博，反映消费者受害与资金滥用。",
+      "rationale": "部长确认的消费者受害现象",
+      "independentSourceCount": 1,
+      "domains": [
+        "kumparan.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "cc2915b513980de1"
+      ],
+      "articles": [
+        {
+          "title": "Mensos Akui Masih Ada Warga Pakai Bansos Buat Bayar Pinjol-Main Judol - kumparan.com - kumparan",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYzJRU0xVXzZFNWRCMGdEV3hheldXdF91enQ3bDR4YTlLSHd0V1gxUWJlT0ZQa2pjXzZzNFAxMlFacEFyQmt0VlpRRV9aR296YWswN0VXbEhCWU5uVGh0T1VKTUsybWxiZlptZ0pBQ2wwMUg2ZklzT0hsM1F6NDMwZ3FUdWxOVDEzYTdZRUxXWkxGWHY3akpmdXYtckZ3ay1ERTR4QW1oSDRDTDRLdXRQUDVZQk9BQdIBvgFBVV95cUxOQnFYRmVLOXctYmRfLWhITHZWdnpwaEpXNk4yRUJfZDVsdkc4TTlUTVhyRTUtMlRwVURUQXl1SHM4SW15bFQ4bUExOFl2MW9jSG01elRxaDE3QzRvcGpveWdROXlhMlJZQzA0d3dnc3ZIRURGdmlzdmlkeDlBeG5hbWJsZzRDdXlnQ0E2N3dlbjJsd3dOOUpVMUNIZWFYOTE4WU5aUDRLUzBQc0xFSkJ2OERYakR2THYyZ1JSaFlB?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-9500bc044f6b",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Ida Fauziyah",
+        "Kemnaker"
+      ],
+      "headline": "Minta Pemerintah Stop Pinjol Bermasalah, Ida Fauziyah: Rakyat Sudah Sulit, Jangan Tambah Dipersulit - Telusur.co.id",
+      "headlineZh": "部长要求政府叫停问题网贷",
+      "summaryZh": "部长Ida Fauziyah公开要求政府停止问题网贷平台，称民众已很困难，属官员施压表态。",
+      "rationale": "官员公开呼吁监管行动",
+      "independentSourceCount": 1,
+      "domains": [
+        "telusur.co.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "f48abdd2942ac606"
+      ],
+      "articles": [
+        {
+          "title": "Minta Pemerintah Stop Pinjol Bermasalah, Ida Fauziyah: Rakyat Sudah Sulit, Jangan Tambah Dipersulit - Telusur.co.id",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVBnX1YtbENqUWhPRzZwck1JTXBsNXhzdFM3a2JIVWxxS3BPQ05nZWxfVmYxTE45YjVKTDFrZU5CVHdHUFRVNUFta0NBd0tBM3RKb2FyaHh0dzVoVExwMk5aa3RUWG5uUDhjRVJGdGNWck5pTHlMakdoekZySnp4Z1RiQTFFSE5pTjNELVIxckxVcWx5WXl5QjgzMnZqeG9MOFdKZUQ3bTBKbFVtZ0o0WW5WR0lBNHQ5LU1NYVVkOERFSlNxeHc?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -469,386 +489,175 @@
     "method": "deepseek_credit_event_v1",
     "status": "ok",
     "candidateCount": 40,
-    "eventGroupCount": 10,
-    "rejectedNonEvents": 6,
+    "eventGroupCount": 11,
+    "rejectedNonEvents": 4,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 39,
-      "fetch_failed": 1
+      "ok": 40
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-969a0e2cdb93",
-      "eventType": "industry_update",
-      "severity": 0.3,
+      "id": "llm-4ccfe0c8d656",
+      "eventType": "regulatory_action",
+      "severity": 0.75,
       "entities": [
-        "AFTECH",
-        "Aftech LPD"
+        "OJK",
+        "Satgas Pasti"
       ],
-      "headline": "AFTECH Luncurkan chatpindar, Asisten AI untuk Tingkatkan Literasi Pindar - MIX Marcomm",
-      "headlineZh": "AFTECH推出AI助手chatpindar",
-      "summaryZh": "行业协会AFTECH发布AI助手chatpindar以提升Pindar素养，属行业常规动态。",
-      "rationale": "行业产品发布，常规动态",
+      "headline": "1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol - Kompas.com",
+      "headlineZh": "OJK取缔1512家非法金融实体",
+      "summaryZh": "OJK/Satgas Pasti截至10月已停止1512家非法金融实体活动，多数为非法网贷，属监管执法事件。",
+      "rationale": "监管机构确认的执法行动",
       "independentSourceCount": 2,
       "domains": [
-        "mix.co.id",
-        "topbusiness.id"
+        "m.antaranews.com",
+        "money.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "7d9eaf9bc298d00c",
-        "dd11aedb61fb9993"
+        "8266bb7da5926d66",
+        "b7171944844a6cab",
+        "a265469cdf4bb28b",
+        "a12c8ceed5337606",
+        "2f8d958c61a37985",
+        "c8cf8c0dcdea3275"
       ],
       "articles": [
         {
-          "title": "AFTECH Luncurkan chatpindar, Asisten AI untuk Tingkatkan Literasi Pindar - MIX Marcomm",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTJzTlFMMjhUUENQYXQ5dG5qUlV2MVRlSnNNenJjQTUzZWRxN1Z6RGdWMnEtRDIxMmdvRzJrbDhXbWlNbHd3NlFxQlJxMUhaNm56M3AzZUlxUFNiblFuZmdvWVYxV29CYkppRlpMcDg3aUVXZklTY3JnUWJCV0JoTUxoLTkxbVBLR0xLMndjcUM2RDZKSUY5R0xSOUhVZTBaN3pB?oc=5"
+          "title": "1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXZEVk50UHk2UEJLN2VDSkRoMWNtY3h1eEpUSUJrc25HQThTOHYzYWR0QmY3SkxIWU1zZm1SVm04VHl6SXN5UGxtd3NPckk5R1dNeVA5RGx4TTVBaWt1dU5DWV9OS3VRX3hqR1oxOElWbC1pZ0Z5aE5MT05NSVMyNmtnRkVvMXpQOEFTSEFZcXVHaWhJYmpPTUQ1T3E1QzlBN2JCeW14MmJiSEJkTlE?oc=5"
         },
         {
-          "title": "Perluas Literasi Pinjaman Daring Berbasis AI, Aftech dan Aftech LPD Luncurkan Chatpindar - TopBusiness.id",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTNwMGhaVEJkdlktQzVHbU82NFJDb215X3Iyc2JwOG1VSVVZVGt2WGE1NkJMX2ZNUzU4YkNvQUxaMFdjNF9Id3dpTGRTX3YwZG1kX0V6ck5yelJZV0h0NXlCcG0yWUdOTWt5eS1LbnRLZ0FQLVZua25yQjBJb1NpWkJsY0FsNEh4ck51ZFNSRU1qMXpWd0Utenp2bmpGeGtiN05sQUpWUWpMaV9kOXY5M2xHM092aHB0Z1ZrNExDMzYxb1ZZ?oc=5"
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 1 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWRZaUpuZ2s1aHo5alE3ZzZSakZQY2czZklzV2luQjJHOG5QbDFCWUtsQkhCWFJLa3AwMHI1aWNYbFR2WlRDRDI5bFJockRFZHZRSEdjdEFoUEI5ZFNCMmQ5TGpCbTZSblgtRjJHRnRDYzZ1aFYyclpMUlVqcGxJNm95bjloUHZja2pxZHhwUERpMVJPWXY0X0xZUk11a0s4c3l0UXZxTjVLN0dHUG9pS0hrb3YyNkc3?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 2 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamk0RS1uREc4SXY2RWZnWUJVUHAzN1dkV0pWOTRwQTZHMTc0U1JROGVHMWZWWmtGUkxSWUN4Zkp0TXBGeG1fVGJ1OUhoVWQtMkxZSFp1bUU2ME9IeExuYmhGZTlXWGVNZlNYcXZEQlRVbWlVclUxdGhRSXN2bHZiejZsQWw5VUc1blYyWUJiaENSTEZBM0lIRVhfcERPY1J5b3dyelpXeXhlTEpuak91clpaYU9ZVmxC?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 3 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0hTWFR0NFg0MzR5d2VEOUZlekNpRWtKUGxCRGxpX0xnWk5Yd2ZYRkViT2lKVldScTN3enhFM0ozSEpnRzduRjlzSzkyUERqSnlNYlJHUHUwRGdTWW5Ic0hnLXY5Z0xwXzc5SUFsV2VxeW1xam5OeEhIbVhMUjJjMmxqVWt5cTRXbGNGcm9nOER1MldjejNod3NJd0x0YXgwblEwdjA1eGpzbTNXVllsS0hubnJFSWY0?oc=5"
+        },
+        {
+          "title": "Foto : 1.512 Entitas Keuangan Ilegal Ditindak OJK, Mayoritas Pinjol Halaman 4 - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY2g2bmZnbV9SZ0t4Zm1MLVpxMWNpN1oxSHhOemRSOV9fa1pmcU1kaHRuOXpidDF5c3VxbHpMRk41eE1qZUFGZkh0bTRwOUh0M2UydmRCZVdURW5FemJ4WWJZS1hTc2lEcVpxS2hJUzJqMXk5Q1ZyRVlYekFpUWRmV2E5MndLWFRybGR3Mlc5RXNhd2NDWE44LVg0Mk41RElMU0FYYWZhdlU0U3ZDQ0VDYWdzR051R3dT?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 6,
+      "veracity": "confirmed",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-cb9e72486867",
-      "eventType": "industry_update",
-      "severity": 0.3,
-      "entities": [
-        "AdaKami"
-      ],
-      "headline": "AdaKami Edukasi Pengunjung BFN Fest 2026 soal Pindar - SuaraGarut.ID",
-      "headlineZh": "AdaKami在BFN Fest设展宣导",
-      "summaryZh": "AdaKami在BFN Fest Expo 2026设展开展Pindar理性借贷教育，属营销/宣导活动。",
-      "rationale": "企业宣导活动，常规动态",
-      "independentSourceCount": 3,
-      "domains": [
-        "cnbcindonesia.com",
-        "id.headtopics.com",
-        "suaragarut.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "dedf85fe175fcc39",
-        "651554f3f9e098f9",
-        "a2dd3b4c92f81aad"
-      ],
-      "articles": [
-        {
-          "title": "AdaKami Edukasi Pengunjung BFN Fest 2026 soal Pindar - SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MV1djN0JWR0V4TW5YWi02cW03cVBVamIyZmZ1Z3VCeXh0RTJfQ2o5ejVjOVdyTzlhbWJmbklUbWJxYlA2aFowOXNZeTJleWN5emoxSTMwZHUzckxycjlIMURyb3AyTUpl?oc=5"
-        },
-        {
-          "title": "Ajak Bijaksana Kenali Pindar, AdaKami Hadir di BFN Fest Expo 2026 - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFFCQnl6SnFVMUFLc2UtV2pXRWQ3ZjFQZ191VU9tWDdJVS1FNVpsbWtJbGVENTNWa3NMOVlOYXk0QUVBOUdYc3RHa3NHRHVOemZ2Z2JaLVVZa2hwbGFFYjNFdUhDQU5BTVhNRng3LUdvc1FEQzZhbW4xcV9mQ21TQUR1cjllYmhfbkdOM2JiODdvUkVlX2RJalk5b1U5SzUxYnpOMjBXR3dyYTZpNnBxelZEdUV4YTZSel92SS1ZYmctQ3BpTkE?oc=5"
-        },
-        {
-          "title": "Ajak Bijaksana Kenali Pindar, AdaKami Hadir di BFN Fest Expo 2026 - Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1dJcVA1WEFuVlFqeUtlY1pJY2NQdzhyNW9COWdtSV92X2VEWDgwTmtvXzhxSWhVOTAxMm0tMk1VS09MZnNsSWZxeVdTM2s3dFZObjZLWldCbjBhV0x6azFaMDViTHBqRmN3VkJXdVQzZUdPOURWWmpNbjVqa3Bid292RGJ4U1d1dDVnU3diay1Sc256SGxmSFhR?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-54723118a631",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Komisi VIII DPR",
-        "Baznas"
-      ],
-      "headline": "Baznas didorong perkuat bantuan sosial untuk tekan risiko gagal bayar pinjol di Indonesia - Traders Union",
-      "headlineZh": "国会促Baznas救助网贷受害者",
-      "summaryZh": "印尼国会第八委员会要求Baznas用社会救助资金帮扶陷入网贷的贫困群体，属政策推动。",
-      "rationale": "立法机构介入推动，值得留痕",
-      "independentSourceCount": 9,
-      "domains": [
-        "aktual.com",
-        "antaranews.com",
-        "balipuspanews.com",
-        "jakarta.suaramerdeka.com",
-        "megapolitan.antaranews.com",
-        "nasional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a89a1b521d841cde",
-        "1d197c2ca8be2eab",
-        "758cc730164382f7",
-        "08bc878736b94ea1",
-        "519f7bdc07846694",
-        "caa206fcd8566e0f",
-        "34ed14027703999e",
-        "a14ed4bf31021af9",
-        "a966fbe8671d156e"
-      ],
-      "articles": [
-        {
-          "title": "Baznas didorong perkuat bantuan sosial untuk tekan risiko gagal bayar pinjol di Indonesia - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV293XzZxdjg3bG9DQjhvdThYNzBTMzhHWjlJQW9mdGl3QnlsSW1xeXk1T3J6a0NOV2Z0anhRVzZtdm56bzZ4ZTVNX3I1MDRELW0tSnhmTEhWcTdYM2ZlT0gtZ2xXbFdhQ0pzMzZGV1FKcmFPSXcxd1Jwc1MzMElVRVRvVGR0emQ3R2hOZXVXUHdZazVkbmlZYVRB?oc=5"
-        },
-        {
-          "title": "DPR Dorong Baznas Bantu Masyarakat Miskin Terjerat Pinjol - Aktual.com",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG95UnI2b2RCeWZWYW1qUnpuNllHY2dJeVlKYmFIYnlmVEc0WjZXaVdyMFBTSGtjSzh2TnAxMmtIc0g2b0tJby1UbUg2UGNSclZQYkRXa2dMbnN3SlZwRWdrdFE4Y0cxVEMxLW5pODJNVDd1SnFVNDNBOENRRHpmd2o5QQ?oc=5"
-        },
-        {
-          "title": "Ketua Komisi VIII Minta Baznas Bantu Warga yang Gagal Bayar: Kenapa Kalah dengan Pinjol? - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVThpcjFFZndIb0FBSFpoN0lLbWdGcXd4MXpMTWd3OWV2b05MTzIxZXl3NzNmaWZFSVlWTTctRWNReHp5N0VhY2puQXBhaFpiRnBDTnZmR0VSaTR3T0tEUzFjSlEzVnRyR1hfTGRNNTRVYnlvbzRMWWZoOGk2b1d0ckNoYWRtYWpMeWRlRFBkM1ZQR2x3UV9NY00zOFZiU2ExR05Kc2RhcVVnSktoczlNbm81SDFwSVNDVlNxMUQ3dDNmTzg?oc=5"
-        },
-        {
-          "title": "Komisi VIII DPR Dorong Baznas Bantu Masyarakat Miskin Terjerat Pinjol - Balipuspanews.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0VGYzZzS1JWdzhOdTRwQ1JwSS1wd1R1UTdvSkRHMVBZV3BBSVE1VmdoNTMtM2V1Vlc3dFI3VW02Y0lNczRRR2EteEQwU0E1cWdEbU85alBUeTloYVoxcHZlZVFKbTJ4eXhVcmlLWkEtM0ZMQzNSUTNFSVAwM0NBLTBrdlBoNjJ1RnljZkZPckN0b0s5RlEzYlNoUnkzdmVLYmpSckFZZw?oc=5"
-        },
-        {
-          "title": "Komisi VIII DPR Minta Baznas Selamatkan Korban Pinjol - Suara Surabaya",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmFRX3Z0b2xhXzRTSExQSTVYcTFObzNpS196QXcyMFFybXh2djBTcDFUMnNFX1hsZmV0aVdqQzJfbzV0emxpaVE1VDZwVHA5SDVMZElvcTZKemptWEZneHFNRGNrUTZ2cWdDWEVwRVVEWXY5VVJweFhUVzBMYW5ReGZFeWFEZUJfYTc1d3B6WGFNRWFlc19LNVc0M3VCdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 8,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-cac085abb7b6",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "DPR",
-        "Komdigi",
-        "PKB"
-      ],
-      "headline": "DPR Desak Komdigi Tutup Pinjol: Jangan Biarkan Rakyat Terus Jadi Korban - Aktual.com",
-      "headlineZh": "国会与PKB促Komdigi关停网贷",
-      "summaryZh": "国会及PKB党派公开要求Komdigi全面关停网贷应用，属政治施压与监管呼吁。",
-      "rationale": "立法机构公开施压，值得留痕",
-      "independentSourceCount": 2,
-      "domains": [
-        "aktual.com",
-        "lenteratoday.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e9759edfa58f8a1d",
-        "200e39831d2ef72a"
-      ],
-      "articles": [
-        {
-          "title": "DPR Desak Komdigi Tutup Pinjol: Jangan Biarkan Rakyat Terus Jadi Korban - Aktual.com",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzVyZEJ1bHliMTBnVjN3T2tVVmdMTnlFVFdFNnMwc3FHempqWDFnSzhES3Q1NTlUWVhlSlRrYUVPUEFyM1lOa0hienFFSHZZNXpZbE4xU2FDREdVRjgxamxEZFZ4NEFNeHVOZjhXSjF2Qm9vUEZaaHo5dmtkZ0pKLWQzY216d0JraHRRRkhZMllFX1kt?oc=5"
-        },
-        {
-          "title": "Fraksi PKB: Pinjol Haram dan Desak Komdigi Menututup Total - Lentera Today",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWG10bEpXV1oyQkNqaXVDRlBZYU11LUNvLUo1NThiMXVlZVFsWU85UjV4c2F5LXNERVVxalJBUHR5Ri1zQWdyVkgzbzlNVUk2WUhIZ25zSExsVDhCeHlYRWIxUGJoV2ZNdTgzOHkyMjBmLVNQUlVRaWY5b0xpc0JEd3RzUVdseEZXWjNucG9yQi1OOW9KdzZ4dHlkaGJhbnlw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-caeb2c54ed10",
+      "id": "llm-2a2a597bb0c8",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK",
-        "Fauzi Amro"
+        "Mafirion"
       ],
-      "headline": "Fauzi Amro Gandeng OJK Edukasi 500 Warga Lubuklinggau, Waspadai Pinjol Ilegal - katanda.id",
-      "headlineZh": "OJK与议员在Lubuklinggau宣导",
-      "summaryZh": "OJK联合议员Fauzi Amro在Lubuklinggau开展反非法网贷教育，当地投诉量居苏南第二。",
-      "rationale": "监管机构实地介入，值得留痕",
-      "independentSourceCount": 3,
+      "headline": "Bela Hak Rakyat, Mafirion Desak OJK Tindak Tegas Pinjol yang Meneror Masyarakat - BERITAINHIL.com",
+      "headlineZh": "Mafirion促OJK严打恐吓性催收",
+      "summaryZh": "组织Mafirion公开呼吁OJK对恐吓民众的网贷采取严厉措施，属公开施压监管的诉求。",
+      "rationale": "组织公开呼吁监管介入",
+      "independentSourceCount": 1,
       "domains": [
-        "beritapagi.co.id",
-        "detiksuararakyat.id",
-        "katanda.id"
+        "beritainhil.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2d95c81e89c08851",
-        "ecab3d18fc7c7d15",
-        "964cea4d0b67f7f2"
+        "29cb5934fbf74105"
       ],
       "articles": [
         {
-          "title": "Fauzi Amro Gandeng OJK Edukasi 500 Warga Lubuklinggau, Waspadai Pinjol Ilegal - katanda.id",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWld2dEVVYXpLWmg4ZjV2czFhT2ozM3hYZzl3amZ3aGtfR2xIZWRpczFaRmhZMjVEenAzT1UtLTRQejd0eDdCSXF1Y2NhYmtmU3ZUSlA0NWVBM2ZvMm9JZXc5WHRISlIza2lxcjYzeFprc3JxOUlJQ0w2R29xc1B5T2xyTFlKTnBXYnoyZnlvZlJmNmVqUWhQNlVDcC1qMTRfcEE?oc=5"
-        },
-        {
-          "title": "Lubuklinggau Nomor Dua Pengaduan Pinjol di Sumsel, OJK dan Fauzi Amro Turun Tangan - beritapagi.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUF0bDl1c3Q3ZDdWb2d1Q1hHUTRaZEdHVHNpZ0pWdkxTbzE2NU45ZFQ4RGpqSW45ZHNkX3Budnd6ZjBzaTRLZENKQjMzeUwwcDNYR1lnUVRmNnNuNlRPUHV5SWx4MG9vLUg4dlVGbzhKdEZCcDZiWjNsSm5pNUVZemNrU1VDX1M4eEZkbEJRajdkeURiNTM3Zi1icWxBZVZOYlBhWTVNOC1SR1Y3aVJMNFMzWlVfQVl0Z3c?oc=5"
-        },
-        {
-          "title": "Ribuan Pelaku UMKM Padati Hotel Grand Zuri, Fauzi Amro Edukasi Bahaya Pinjol Ilegal - detik suara rakyat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ29OWFFpV2R2QjVIYnJqcGVWcVlTUHNIOEdmY3k4NmpUNDBzdDhyQ1NxeC1nZktFMFdRUW1UNGpVeDNRTDBIbWZyZVg1V096azl4X2ZsVUYyRTNGRFJvdktHRnF6NHBYcTh5a1pQY0pEZ2Y1MENGLWJZS01HWDRmbzBCQS1rR3gxM1JqdEU1bTRveGlvTGNKdUNEMk5mbXprMTM4Q2prRkFnX2NSYUxfWk1CdlJqdw?oc=5"
+          "title": "Bela Hak Rakyat, Mafirion Desak OJK Tindak Tegas Pinjol yang Meneror Masyarakat - BERITAINHIL.com",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTRlOVdyUk9VR19QbzBBU0QwWnJUVVpHWHFvN1Z3blluQ2s0eVdRWU1kb3RfUW9mWEY4RmlIRVBwNTkyR2k4YWtWTGt5cVlFclhKQi1hSGVpM01TZGxkQXVMYjB5eXRuS2g1eWtCVENPTkpaeHZBRHB2S2JreklyYg?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 3,
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-3e1ed14113e0",
+      "id": "llm-e33f7f4fe386",
       "eventType": "general_sentiment",
-      "severity": 0.55,
-      "entities": [
-        "A Muhaimin Iskandar",
-        "Prabowo"
-      ],
-      "headline": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop",
-      "headlineZh": "Cak Imin称印尼网贷紧急状态",
-      "summaryZh": "统筹部长Cak Imin称网贷债务达106.48万亿盾、印尼进入紧急状态，总统要求叫停。",
-      "rationale": "高层表态，泛话题但值得留痕",
-      "independentSourceCount": 3,
-      "domains": [
-        "chatnews.id",
-        "cnbcindonesia.com",
-        "cnnindonesia.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "bb4d92d6a95102d5",
-        "417a5b339f40b88c",
-        "67c8d5ceabe4e692",
-        "dcfea67c37429edd",
-        "e1bdfca3aae83e14"
-      ],
-      "articles": [
-        {
-          "title": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop",
-          "link": "https://www.cnnindonesia.com/nasional/20261201211841-32-1433872/imin-sebut-ri-darurat-pinjol-presiden-prabowo-minta-harus-disetop"
-        },
-        {
-          "title": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTl0VGxIMjNYdXZTVU9wZWdIbXF3YzluUi1nU25UTVRJOFIyLWZHN2lQQmdPTTg0a0FQYW5uVjFQRlFCTWc2RWhLRmJaN0xvTWtzamcybGVDRzZ3TnJMbl9iVVpfYlUzNHFTNnpfMXdyVWJQTW9ybV94ODQwVHk5Z0UyelVrZnZCd21DR3liUERneDhMQ21kRG5ReXNHcWQ1Uk1GVW9LRUIycFNQUTJkOG5YVkFaTVl0TEVaWHV0V2Z3dUhFeHpaMtIBzgFBVV95cUxPUWxoajJSb0pGUDRzdnlfNlVRSDRiRWtxYWhUTWtlbVFGTXl3QzUtTWprNlVJT0tfeG1xaUlEV3A4SU9va0RjUDJ4UkJUc0dZVTJyU2s4SlY0cl8xZEt6aXE3WmtIX3dZRmNYS05aSTVOLU9YXzYyV0NJOXBxRnRURWt3dVdHTWtRd2c1THYwLWMzX1h3eVlDbENKMlg4UFNQX1pqWFJmNGRfeGlTVjJJcmFQYml5LVZESWlsbVlBS1FTLWVWbmhtQXA1eXRTdw?oc=5"
-        },
-        {
-          "title": "Muhaimin Sebut Indonesia Darurat Utang Pinjol Rp106,48 Triliun - ChatNews.id",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vY2xiSWtJdXlaWXc4XzlUSUdSNVhxQmM3NUVOeEhWVTlqbzFGWFBSYVQyd0c4dEJiMDg2OFZDMDZOc0tXd2J3MUp0aGVZTjViN2MzbW82NDJFR19aeUpNdnBVWW5BSEhvbHVv?oc=5"
-        },
-        {
-          "title": "Utang Pinjol Tembus Rp106,48 T, Cak Imin: Indonesia Darurat Pinjol",
-          "link": "https://www.cnbcindonesia.com/market/20261201183649-17-790230/utang-pinjol-tembus-rp10648-t-cak-imin-indonesia-darurat-pinjol"
-        },
-        {
-          "title": "Utang Pinjol Tembus Rp106,48 T, Cak Imin: Indonesia Darurat Pinjol - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3lKQS1DZmlyanVXVFNLdmkxNDl2MHJ6RjRwZlpRQWw1S1BpN0NrTkRTUGJNN0VJbnV1VUczcU5FczRKVTJLbW93eUdUVUFpcFBOeHdLdmJRa1NuWnJfMHc5LWZMZ0Y2LVJITG1ZOE10VVdWWXFZcFBmX29NUnFlc0pBZ0l5N1F2bHc4cVAzS1hsaE5qUW1HTXBJNlpwZUlqVGt3SEZORlFCOGNTdkU1NXZLTWtxVms4YUJnTVNIemtKdkHSAcgBQVVfeXFMTnUxM3ktM05VLUpFOXoxeENDZGdvS1FQc1FaWU1rM1dkUDdTUG9Sbmc4Z2hfLTJnMjNmZWl5WXVLb2FhQXFwWHBTTzdLNUZ5Y1Z4aDBnRzJkVGc0QUx0d092aGZkUEVDRGI0UUZqRHE0MmFaRmN1UndoWHM5MXp2c0VDcTJTMTBkRVJmcDFtV3h5ZkFhc2hQZVVSRFdCVmFFMzhaUFE5aVR3V3lNbTYtOUZFZjJPY3Z5al9MSlVQOUdSN0gtVDlBaGs?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 5,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9ff805945bb4",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "MUI",
-        "GADPI"
-      ],
-      "headline": "MUI dan GADPI Bahas Maraknya Pinjol, Dorong Penguatan Fatwa dan Penegakan Hukum - Integritas News",
-      "headlineZh": "MUI与GADPI商讨网贷治理",
-      "summaryZh": "印尼伊斯兰教士理事会MUI与GADPI会晤，推动强化教令与执法以保护网贷受害者。",
-      "rationale": "宗教权威机构介入，值得留痕",
-      "independentSourceCount": 2,
-      "domains": [
-        "integritasnews.com",
-        "mui.or.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "f8fe0392209c5656",
-        "daac292d754c5814"
-      ],
-      "articles": [
-        {
-          "title": "MUI dan GADPI Bahas Maraknya Pinjol, Dorong Penguatan Fatwa dan Penegakan Hukum - Integritas News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlZCdFBxSU5SSGxkcU9JVnR2X000bUtzV2I5Mk5HZVRMT1Z0MTg3TG9fbkxsVVlOdHpxeVFsd1NuSnhZUlp6QndoeGZpWmMtb0ZMM0ZOWlFzaGlWWFh6SUwxT0EzQjk1R3QyT2RDQXI4VzJXYjRUQ2xzOUFWN1U5bDc3MkdmVzBRb0RadHNKYXc3d0pzMFlkc1d6VXhxMmhJMWtwT3BmcUFGUQ?oc=5"
-        },
-        {
-          "title": "Terima Audiensi GADPI, MUI Dorong Kolaborasi Lindungi Korban Pinjaman Online | MUI - Majelis Ulama Indonesia - MUI - Majelis Ulama Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEhTVVVpYlE4SDNZZzRlOXdYcm9ndk5kbTRqWHBqMk8zWnVwb2xjTHJfYWtudnI0NHJKZ056UUdOazdsZkdxNnppa0lyeUNLWlZETVNNenVfR2phRzA2bkVTczY0R1BOS1JmRS1yNE1CRFAxSXNiblBfbzdvbFBrWUNOUWVEa3MyTkZOSWpURzNtOXNHWVNEZDREVGtiYjRRWEZpNkptaXA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-19eded7cebf9",
-      "eventType": "industry_update",
       "severity": 0.3,
       "entities": [
-        "Cermati"
+        "Cak Imin",
+        "PKB"
       ],
-      "headline": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - TradingView",
-      "headlineZh": "Cermati扩展Pindar业务策略",
-      "summaryZh": "Cermati公布扩展Pindar消费者覆盖的策略，属企业常规经营动态。",
-      "rationale": "企业经营动态，常规",
-      "independentSourceCount": 2,
+      "headline": "Cak Imin Dorong Pembiayaan Alternatif bagi UMKM untuk Lawan Pinjol - InvestorTrust",
+      "headlineZh": "Cak Imin称印尼进入网贷紧急状态",
+      "summaryZh": "副总统候选人Cak Imin公开称网贷债务达106.48万亿盾、印尼进入紧急状态，属政治表态而非具体事件。",
+      "rationale": "政治人物表态，非具体事件",
+      "independentSourceCount": 9,
       "domains": [
-        "id.tradingview.com",
-        "keuangan.kontan.co.id"
+        "askara.co",
+        "cnbcindonesia.com",
+        "infobanknews.com",
+        "investortrust.id",
+        "katadata.co.id",
+        "m.antaranews.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "061aea001b06d140",
-        "4eee5c7557b2085a"
+        "0e9e14ed1386e1e8",
+        "c25e2ff6d753b83b",
+        "11dbd57631786861",
+        "50db80556e1a7ad9",
+        "f6a788e8e3fafdfa",
+        "f00a8557bb255684",
+        "c5f296642a893a8a",
+        "c8f990b6a5f57f6b",
+        "4605002c516235b9",
+        "314a47f5f8e5b5f2",
+        "c8cf8c0dcdea3275"
       ],
       "articles": [
         {
-          "title": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GY3VpWVh1anhaVWhwbGhLSEdhMXpKRnBsQlRGNFA2OWdySkZPYkQwaVJKM0xHTVNMWk0yR0tNWnZXWVJvSVN5WmlnNW5qM05qWjlBZ1pEOHhiX2JucHJHOG9hajZXUQ?oc=5"
+          "title": "Cak Imin Dorong Pembiayaan Alternatif bagi UMKM untuk Lawan Pinjol - InvestorTrust",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0RIaDJLOGdNU0J2b2M0dWhDMFF2Wmg1VDZPV0xVb0tpSUJsWkNQT2wxclRmb2FLekZITTVUcW1nQzJEeWJRRjBSczZBajlJYUk1NDBUdUZtblhuRG1ucDA1Q01aVTBwZWtZY2QtVlVTVlcyelJBLWZXLWlBc1J3RlhBbzR4THl0ZnRXcGpQR2FRNUN5S0liTW5veWhob296SHJxVEY4clJndTA?oc=5"
         },
         {
-          "title": "Perluas Jangkauan Konsumen, Cermati Strategi Pindar - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWYxRFBFSkdWbTl2TUs3bENueUtwckMwMEJNanBLMWRWYkNtTzdfZml1YUhhc1l0OWJTbUQ1QUNZMDlYTi1FY3dmT3Z4RnB4bF9aRnRKX2ExSTNULTM2TGJsVUZ0Y3JYQ0lvdmN6cEJvU3ozUzFMdnhKNmZCRVF1TENEV0tBNm9uQlFCM1Nn0gGHAUFVX3lxTFAzWXpXYXloZlZ6UFFnZDc2bW4zcFhxY0pLSXZfZW1mOGt6RWp3MHZLY3F2NFcybElVeWFvaHpLSUFSTVgyLTcyS0dialRzQzFIYmx4LXBjbzNKOVctTlZ5dHczbm9FVjhXTW1aWEhGVDhjTWdTejl1SHpXbXkyOW40NkZEYXJLTQ?oc=5"
+          "title": "Cak Imin Sebut Indonesia Darurat Pinjol - OWRITE",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXM2SVRTSlhOWUhTSUxEZVlyZTVrU19xV2l3LWdWd2dybWNqNHBHeG5HdkZiYjJCZm16ZThTMTRpMXRnTllsUmhCaGRuVGhNYk11V3VJeE5YUC00Tm5HSjZZM0tUTjlsTU9sSk5pbG5SMHpGUEFOMDdfd0xTQlV4S1M0anNqVmRKb0E?oc=5"
+        },
+        {
+          "title": "Cak Imin Sebut RI Darurat Pinjol, Begini Cara Cek Pinjaman Online Legal Versi OJK - NNC Netralnews",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0hSWlQ0VDBlMjF3ckhZQURWbGw3TExaVm9uZXNkX1RZMUJxUVpFWGdSVlhpMHBIUi1fanh0R3l0bTFDVTJIVDl6TzQ4amhUdURXUHdjUFlHV0piWE1SSFBQX2l1WndDQU5xM1JjNFA1OU9BMnVWSlNoU19xTFAzbEFfWVlTb2VSMi10UFY2OTBITVlreDRqckFnak8yWnFXczNhUUZoOXJWeG4tWTduN1BMb1NOdHRm?oc=5"
+        },
+        {
+          "title": "Cak Imin Sebut RI Darurat Pinjol, Utang Tembus Rp106,48 Triliun - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3VwYUVqcHB4SnhZdmlob3RwdndPZnE2RXFlc3pyWGpyX3FrZDNMNERNemhXc0JCNVRTYU5hN0VBOXRBeFh1VVZwWVB0M3JFMXdKV2FNMVVuYWpyM1JUVnJfeWlaMlZ6VUhOVzExamhaejlJWEczWHBoN0dHY0Uxb1QwMFNfa1ktZ2tteDJRYw?oc=5"
+        },
+        {
+          "title": "Cak Imin Soroti Utang Pinjol Rp 106 Triliun, Sebut Prabowo Instruksikan Setop - Katadata.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMG55Nno1NklwQXJ6NW9jVGFuUGVXVWd2X0hKeDU0cE5TN0xpYmtjcS1tZkhDS2Z2Q3pEUWNWQllQQjFGT0hhdzNpZ3MwTklSRENacUplREJubmQ3cmJlYnVBampkbzlPMm5ZbWI2U0N6THZxNWRjYU1SSmdQQmxndTRXa09CalExVjZ0bG1HQ2EyUTBUeWo0MmdiNGNYMUtYMElnUnl4NV9ncDhBMDBlazZBRGV6a2NwNXVIMkZuazBMd0lzbVNHZdIBzgFBVV95cUxPaWVLWnBWWDRRUUVKUF9vS3IzZEdfZjRIaTM1Rm5kSEF6RmZuaTVCQUpTZUlPSW1UakE3RGl2eG82MWtQT0xrRnEzMjYxN2JJZ3hSY1RWSzFPcEVMX0EzWEJhVmQ5Y283LU9xTlp5dkRrNE1RdTl4WEY3Z3BRc2xOdkdVT1YtYnBGbGw4X2xpSnd0UGhZZEJSNkg1TmxxUUVhN01xRjNjcFg3YVpZbWJ5b2dacnZaejllblZEWmFweUx4cHRJcFVaZy0zeThVdw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 11,
+      "veracity": "confirmed",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -858,29 +667,31 @@
       }
     },
     {
-      "id": "llm-b1c127ab5095",
+      "id": "llm-51f1e36ad7e3",
       "eventType": "consumer_harm",
       "severity": 0.75,
       "entities": [],
-      "headline": "Satpam di Surabaya Didakwa Bunuh Rekannya gegara Utang Pinjol - detikcom",
-      "headlineZh": "泗水保安因网贷债务杀人受审",
-      "summaryZh": "泗水一名保安因网贷债务杀害同事被起诉，属警方立案的致死案件。",
-      "rationale": "警方立案致死案，高严重度",
+      "headline": "Fakta-fakta Satpam di Surabaya Bunuh Rekan Kerja gegara Utang Pinjol - detikcom",
+      "headlineZh": "泗水保安因网贷债务杀害同事",
+      "summaryZh": "泗水一名保安因网贷债务纠纷杀害同事，警方已介入，属网贷引发的致死案件。",
+      "rationale": "致死案件，警方介入",
       "independentSourceCount": 1,
       "domains": [
         "detik.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "4bbc2adcd4073a10"
+        "24206deedef1c515"
       ],
       "articles": [
         {
-          "title": "Satpam di Surabaya Didakwa Bunuh Rekannya gegara Utang Pinjol - detikcom",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1E4U3l1VS1jeVpoaDhXZFpPRUpGZjN1MHFVdG1OZ3FPVFNVMWpYSGhvUEt2elZ2eXhka0h4Zlc0MkpDbGVxMHY5dVM4Uk5GaFI2ZlZFVnlnVl9LLURiMWVXcTZmZXEyc1BYQVE5aHFaRjlBdzJzQ08zTDY4SU0xaWM2blRwbm9wejhoVmh4ZTdCRE9SNjVjd2NWenZweUZVQ0k2dTFvLUNsM285cmNCR1IxcTh5RUNtSHfSAb8BQVVfeXFMTV9vQjZqOHM3bjNjanRvenQ0YVNrZlplQ2NwY0plc19fTGUta21JeS0zYTZ4WnZpcUZmUndwOERqdEE3UVdwUHZQLUJoWWtPQnpjV19kdzdBUWhHR2pyVUs2UHhsMUttVExodE9VNE53VnptTzhCYXAtbDdZcDd6QWxjOXdld2dLRXRmY09FUEMtSE85WUQzc0cydnVYMVdtRl8zTXAxam5PenF1anZUMmVEQUhISG5TSVVyQUhNWlE?oc=5"
+          "title": "Fakta-fakta Satpam di Surabaya Bunuh Rekan Kerja gegara Utang Pinjol - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTJPajFfUHpnQ0JEbGZjY3pKODF5UTEzakhQYmVVRVdvN2JkOWJ2dXZfeERvVEtiblg3Qld5R3ZMU2Q0b0hwcV9hMml4OF8wUWRFTTdKOFQxZ21kd0Z0QThqZzhLM3VpY1dyblM2YmJwU1oxbDQ4QWZGZzJNNzR5T29CWGEwd3pIUTFJZXVxV2NwbTlkU2RwQkdQR0pYYjQtenFDTzRicmRrSzNRbFVNR25iUVQ4NHFCZ3NMNGowZVpEMnRwcFJVWtIByAFBVV95cUxOOTJPajFfUHpnQ0JEbGZjY3pKODF5UTEzakhQYmVVRVdvN2JkOWJ2dXZfeERvVEtiblg3Qld5R3ZMU2Q0b0hwcV9hMml4OF8wUWRFTTdKOFQxZ21kd0Z0QThqZzhLM3VpY1dyblM2YmJwU1oxbDQ4QWZGZzJNNzR5T29CWGEwd3pIUTFJZXVxV2NwbTlkU2RwQkdQR0pYYjQtenFDTzRicmRrSzNRbFVNR25iUVQ4NHFCZ3NMNGowZVpEMnRwcFJVWg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "no_entities",
@@ -890,31 +701,258 @@
       }
     },
     {
-      "id": "llm-b47f68718968",
-      "eventType": "credit_quality_stress",
+      "id": "llm-d0177c0fdfed",
+      "eventType": "regulatory_action",
       "severity": 0.3,
       "entities": [
-        "Amartha"
+        "DPR"
       ],
-      "headline": "Amartha Jaga Penyaluran Pinjaman Produktif UMKM di Tengah Risiko Kredit Pindar - kontan.co.id",
-      "headlineZh": "Amartha在信贷风险下维持放贷",
-      "summaryZh": "Amartha表示在Pindar信贷风险上升背景下维持UMKM生产性贷款投放，属常规披露。",
-      "rationale": "企业常规披露，低严重度",
+      "headline": "Kaisar Abu Hanifah Usul Pemerintah Bangun Pusat Rehabilitasi Khusus Korban Pinjol - Radarbangsa.com",
+      "headlineZh": "议员建议设网贷受害者康复中心",
+      "summaryZh": "议员Kaisar Abu Hanifah建议政府为网贷受害者建康复中心，属政策建议表态。",
+      "rationale": "议员政策建议，非事件",
       "independentSourceCount": 1,
       "domains": [
-        "keuangan.kontan.co.id"
+        "radarbangsa.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "227d4bcab948759f"
+        "38970d9e8d0c38fa"
       ],
       "articles": [
         {
-          "title": "Amartha Jaga Penyaluran Pinjaman Produktif UMKM di Tengah Risiko Kredit Pindar - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVRQU2RITUxaOTNvdFJnRUk3Wl92SHFQd0k0a1p1Z0xuU2FiVS1QVThEZnhmUFh1SWNibE9teDNTUEF5eEl5ZlZsTk8tdUlRb21CczVGUVFOcWpoWHlUZVZjQ0JoUXJ0Qm91R19KM283bFBGSnRaWWQxWjZZaXF3T2h0Rml6bUpCVWdLSzBVdHFtSFNzUGpxeWtmWFduQUh3WkVfcFBlYlBBVXZIYzZXT2FWc9IBrAFBVV95cUxQR1M0eGVJdzlUenVwZF9FSjlNU1AwLVctdzBudFpDWXJFVzlsVVMwWGtQUXluTHFsc0pkR0RyWTJkNDRvX0V4T3ZlVzg5cVM0QVl4dUF1TGFWYllTbjFXV3dRY2swNGpuaUxMWkRhLUN4UVRhUXVBbG5Uc3NuaVVYM1dybWVsRWFsbWM5MGxTaExKQ3pRQlJHX1k1RXdlcFE5eUpLSkh3WC1DY2s4?oc=5"
+          "title": "Kaisar Abu Hanifah Usul Pemerintah Bangun Pusat Rehabilitasi Khusus Korban Pinjol - Radarbangsa.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmhVT3RtZXpPVlNuUkNDbWdSOFdiYlQ5bWdnc3JBelQxcXMxUWxSS0l4U3RPNjFoSi1UeS1ncVdZYzJjeGNhWG5xT05DQjJHMlZvYmtXSUs5YUJBcFc0NnEzdG1pN2hmaVQ4cEp5VjRCTjRPMTlwcVo5YTg3WXdINGpGdVcwcEczME1FTmpLcEZiM2d0V21rZS1VODZIOTBGUTVjNzJCQkgtY2h3TmFzOHZHLWhobEJ4d1hCZQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-8ab4d6804036",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Komdigi",
+        "DPR"
+      ],
+      "headline": "Komdigi Diminta Tutup Total Pinjol, Ini Kata Anggota Komisi 1 DPR-RI - Antarwaktu.com",
+      "headlineZh": "议员要求彻底关闭网贷",
+      "summaryZh": "国会第一委员会议员要求Komdigi彻底关闭网贷平台，属公开施压监管的诉求。",
+      "rationale": "议员公开呼吁监管行动",
+      "independentSourceCount": 1,
+      "domains": [
+        "antarwaktu.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "dce2a00d641d4460"
+      ],
+      "articles": [
+        {
+          "title": "Komdigi Diminta Tutup Total Pinjol, Ini Kata Anggota Komisi 1 DPR-RI - Antarwaktu.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEZjTTRNdmJNYzBZMEd0ODc1WVgyTk85VndUUmhzZnJWZWdvSlBvYVJqOEJ4SGJjNlF6YWFoRHdTaF85R0ZReDBfWndwYzJwTVZZeEpoemcxZ1FCUjRkMERJTTExQlBoWjFXT0lwb05vVTR0bVF4Qmp0SE9QVkxMRUF4TEdPOHVoUzRtTklvcG5Mam05bjRNNkJFVDZvREFETjBpaA?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-3097ff6c9fa2",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "DPR"
+      ],
+      "headline": "Komisi I DPR Soroti Teror Pinjol, Data Pribadi Korban Jangan Dijadikan Senjata - Indonesiadefense.com",
+      "headlineZh": "国会关注网贷恐吓与数据滥用",
+      "summaryZh": "国会第一委员会关注网贷催收恐吓及受害者个人数据被滥用问题，属议会监督表态。",
+      "rationale": "议会监督表态，涉及消费者受害",
+      "independentSourceCount": 1,
+      "domains": [
+        "indonesiadefense.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "aa1fbae441e8ad2d"
+      ],
+      "articles": [
+        {
+          "title": "Komisi I DPR Soroti Teror Pinjol, Data Pribadi Korban Jangan Dijadikan Senjata - Indonesiadefense.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWlsS2pyNGRfaG5MWGx1c0FOakx5T1J0Y1hQR19BWkF6bHVyckNRTF8wRWhpYXZyMEJ3NFVBVWlXNDVHNHNucEN2V1FqdzRhdFBadVBYOWFtN0gyenkyVE9aQW9CYTNOaDJzTzRxN2k1bTNzQm5LeGdDaktqQXp6bVJHNmNBSDBUaG9HcjFiSG1BSl9RejVYa193NEZMUi1YTGs1NW5QdzlPQQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-e2e66fee1fd2",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
+      "entities": [
+        "DPR",
+        "BAZNAS"
+      ],
+      "headline": "Komisi VIII DPR Dorong Dana Zakat Bisa Talangi Utang Korban Pinjol",
+      "headlineZh": "议员建议用天课资金偿还网贷债",
+      "summaryZh": "国会第八委员会及议员Marwan Dasopang建议用天课资金帮助偿还网贷受害者债务，属政策建议。",
+      "rationale": "议员政策建议表态",
+      "independentSourceCount": 2,
+      "domains": [
+        "fraksipkb.com",
+        "katadata.co.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "55fb0ab854f277a5",
+        "e043b10fed669ff6"
+      ],
+      "articles": [
+        {
+          "title": "Komisi VIII DPR Dorong Dana Zakat Bisa Talangi Utang Korban Pinjol",
+          "link": "https://katadata.co.id/berita/nasional/6b0fee00918b1/komisi-viii-dpr-dorong-dana-zakat-bisa-talangi-utang-korban-pinjol"
+        },
+        {
+          "title": "Marwan Dasopang Minta BAZNAS Atasi Kemiskinan dan Korban Pinjol - FPKB DPR RI",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3Z4ZWQyNEltV1lxSkM1OUZGRzVoZ1NaTDNTdjJYUk9oYUtfZ1dneXY4OXBvcU8yNFlfY29pNGJfUWl5VjNXNHEzTjlQQUFCQ1pqX2tNelRsNGxOdlNDQkhTVTZSMjN5Vm5WdHMtOEdIbzNpUHVUT1MyZ1F5RjZENlpaM1pCM2tvSHdyZWFYOFZCRzhHY1ZlVHZEbjJ1XzhUN19V?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-680a611b5d22",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Lubuklinggau"
+      ],
+      "headline": "Lubuklinggau Catat 2.500 Aduan Pinjol Sepanjang 2026 - detikcom",
+      "headlineZh": "Lubuklinggau全年2500起网贷投诉",
+      "summaryZh": "Lubuklinggau市2026年全年记录2500起网贷相关投诉，反映地方消费者受害规模。",
+      "rationale": "官方投诉数据，消费者受害",
+      "independentSourceCount": 1,
+      "domains": [
+        "detik.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "c8d9a9b9c6fd1f34"
+      ],
+      "articles": [
+        {
+          "title": "Lubuklinggau Catat 2.500 Aduan Pinjol Sepanjang 2026 - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1gyRjBiSzlOLTB3SG5iYzlqTnFvaGVzdEIxUzl0SFd2bzN0NUhZVWFPRm15RG1mVjQxN2lIRDZRc2xCRDdEcVVuZEYyVWJib2JsSWJ4eUdSSmtjbHFybDVIWU1CQzFiRGtLYVAyQ0xTbFFPaE5KamU0emt1dXRZa3gyTHo3Q1JmLWF6T1FWdlIzRjVQUmF2LXphVjlxaWVQbDlj0gGoAUFVX3lxTFBMZFZwRVJtcUROeGdfcmFtN1BHYTE5dUVYRjg5QlFlWHlwcFd1ajFDLWdiTDVReEszMVdQa1RNNnE0eFVsNVFJeDh2MFVHa0xGdWhMd2RWclVZUHhlVmJlQXJ2MnNybDVSRklaSTJ4NGxoVHNoNXF0c2d0bm1Nc01Sb1owZVcwY09MQTk5cDhFSlpwOGV4V3lrSkwzQzlRaENSUlpYTVBUcw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-958b96a9dfd9",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Kemensos"
+      ],
+      "headline": "Mensos Akui Masih Ada Warga Pakai Bansos Buat Bayar Pinjol-Main Judol - kumparan.com - kumparan",
+      "headlineZh": "社会部长承认救助金被用于还网贷",
+      "summaryZh": "社会部长承认仍有民众用社会救助金偿还网贷和赌博，反映消费者受害与资金滥用。",
+      "rationale": "部长确认的消费者受害现象",
+      "independentSourceCount": 1,
+      "domains": [
+        "kumparan.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "cc2915b513980de1"
+      ],
+      "articles": [
+        {
+          "title": "Mensos Akui Masih Ada Warga Pakai Bansos Buat Bayar Pinjol-Main Judol - kumparan.com - kumparan",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYzJRU0xVXzZFNWRCMGdEV3hheldXdF91enQ3bDR4YTlLSHd0V1gxUWJlT0ZQa2pjXzZzNFAxMlFacEFyQmt0VlpRRV9aR296YWswN0VXbEhCWU5uVGh0T1VKTUsybWxiZlptZ0pBQ2wwMUg2ZklzT0hsM1F6NDMwZ3FUdWxOVDEzYTdZRUxXWkxGWHY3akpmdXYtckZ3ay1ERTR4QW1oSDRDTDRLdXRQUDVZQk9BQdIBvgFBVV95cUxOQnFYRmVLOXctYmRfLWhITHZWdnpwaEpXNk4yRUJfZDVsdkc4TTlUTVhyRTUtMlRwVURUQXl1SHM4SW15bFQ4bUExOFl2MW9jSG01elRxaDE3QzRvcGpveWdROXlhMlJZQzA0d3dnc3ZIRURGdmlzdmlkeDlBeG5hbWJsZzRDdXlnQ0E2N3dlbjJsd3dOOUpVMUNIZWFYOTE4WU5aUDRLUzBQc0xFSkJ2OERYakR2THYyZ1JSaFlB?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-9500bc044f6b",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Ida Fauziyah",
+        "Kemnaker"
+      ],
+      "headline": "Minta Pemerintah Stop Pinjol Bermasalah, Ida Fauziyah: Rakyat Sudah Sulit, Jangan Tambah Dipersulit - Telusur.co.id",
+      "headlineZh": "部长要求政府叫停问题网贷",
+      "summaryZh": "部长Ida Fauziyah公开要求政府停止问题网贷平台，称民众已很困难，属官员施压表态。",
+      "rationale": "官员公开呼吁监管行动",
+      "independentSourceCount": 1,
+      "domains": [
+        "telusur.co.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "f48abdd2942ac606"
+      ],
+      "articles": [
+        {
+          "title": "Minta Pemerintah Stop Pinjol Bermasalah, Ida Fauziyah: Rakyat Sudah Sulit, Jangan Tambah Dipersulit - Telusur.co.id",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVBnX1YtbENqUWhPRzZwck1JTXBsNXhzdFM3a2JIVWxxS3BPQ05nZWxfVmYxTE45YjVKTDFrZU5CVHdHUFRVNUFta0NBd0tBM3RKb2FyaHh0dzVoVExwMk5aa3RUWG5uUDhjRVJGdGNWck5pTHlMakdoekZySnp4Z1RiQTFFSE5pTjNELVIxckxVcWx5WXl5QjgzMnZqeG9MOFdKZUQ3bTBKbFVtZ0o0WW5WR0lBNHQ5LU1NYVVkOERFSlNxeHc?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
@@ -928,30 +966,30 @@
     "successfulChannels": [
       "google_news",
       "media_rss",
+      "google_trends",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
       "gdelt": "HTTP Error 429: Too Many Requests",
-      "google_trends": "The request failed: Google returned a response with code 429",
       "kaskus": "Collector ran successfully but found no relevant records.",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 82,
-    "socialItemCount48h": 31
+    "articleCount48h": 121,
+    "socialItemCount48h": 56
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 509,
-    "classifiedCount": 159,
-    "irrelevantDropped": 81,
+    "inputCount": 524,
+    "classifiedCount": 165,
+    "irrelevantDropped": 75,
     "model": "deepseek-chat",
-    "fallbackCount": 269,
+    "fallbackCount": 284,
     "labelCounts": {
-      "NEG": 70,
-      "MIX": 71,
-      "POS": 18
+      "NEG": 79,
+      "MIX": 38,
+      "POS": 48
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
