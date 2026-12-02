@@ -103,6 +103,7 @@ GitHub 私有仓 `The-Wage-Slaves/indonesia-credit-and-social-tracker`（仓库�
 - **`acknowledged-events.json`**：人工登记已处置的事件 id，不再重复推送。事件只要还在采集窗口内就会天天重新聚类出来、级别也不变，没有这张表就会天天重推同一条。**脚本只读不写，确认动作由人做。**
 - **降级契约**：裁定层跑不起来（缺 key/调用失败）时 `level=degraded`，卡片明写「今天的无事件是**没判出来**、不是没有风险」。**不得把「没判出来」呈现为「没有风险」。**
 - **成本旋钮**：`MAX_CANDIDATES`（40）与 `MAX_BODY_CHARS`（1200）在模块顶部。满负荷 prompt 约 5.5 万字符 ≈ 2.2 万 token，**每天只调 1 次**（全部候选合并进同一 prompt）。
+- **集体赖账号召与辟谣（2026-12 起，Manang Soebeti / PinjamanGo 复盘）**：新增 `collective_action` 事件类型——有影响力人物/组织公开号召或威胁集体不还款，即使只是号召也算事件；严重度≥0.55 且（≥2 来源或出自 `WATCHED_ENTITIES` 观察名单）即进 high_pending，不必等社媒印证。每个事件组判 `veracity`，`debunked` 一律降为线索；明确辟谣词（hoaks/tidak benar 等）按规则兜底改判（模型会把协会澄清当成「已证实的行业动态」）。被≥3 来源报道的辟谣会单独推送「已辟谣、已降级」。周度指数对 collective_action 挂「未撤回威胁」28 天，通知至少 amber。回测：号召 11-21 即被推送（旧链路从未推送），死亡传闻红色提前到 11-22。
 - **待校准**：红色要求的「社媒 ≥3 条提及」是拍的。若真事件长期卡在 `high_pending` 上不去红，先怀疑这个阈值或社媒覆盖率。
 
 **周更流程**：⓪ **先清观察时点表**——`python scripts/apply_week.py watch` 列出 `data.js` 的 `watchlist` 里已过期未复核与 30 天内到期的项；已到期的先核对结果写进 `outcome`、改 `status`（resolved/lapsed），再决定是否改 driver；新出现的**有日期**的期限/议息/复审日补进表（open 项过期 14 天仍未复核 → `validate_repo` 报错）。看板「后续观察时点」区块与周二飞书卡都读这张表。⓪′ **再取当周日频事件**——单一真源是云端 `bot/daily-risk-alerts` 分支：

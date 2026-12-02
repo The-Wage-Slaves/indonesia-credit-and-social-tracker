@@ -392,6 +392,45 @@ class ReviewLinkTests(unittest.TestCase):
                 self.assertIn(url_const, block, f"{cadence} 用错了链接常量")
 
 
+class CreditCorrectionCardTests(unittest.TestCase):
+    def test_widely_debunked_story_is_pushed_and_named(self):
+        """2026-11-23 按红色推过的 PinjamanGo 传闻 11-25 被 AFPI 澄清，卡片必须点名更正。"""
+        today = MODULE.dt.date.today().isoformat()
+        credit = {"date": today, "level": "normal", "lowEvidenceLeads": [
+            {"id": "x", "headlineZh": "辟谣：网贷催收致死传闻不实", "demotedReason": "debunked",
+             "independentSourceCount": 8},
+        ]}
+
+        def fake_read(path, default=None):
+            return credit if path.endswith("daily-credit-alert-pending.json") else default
+
+        with mock.patch.object(MODULE, "read_json", side_effect=fake_read):
+            with mock.patch.object(MODULE, "latest_stability_daily_event", return_value=None):
+                summary = MODULE.daily_summary()
+        text = "\n".join(summary["lines"])
+        self.assertTrue(summary["risk"])
+        self.assertIn("已辟谣、已降级", text)
+        self.assertIn("网贷催收致死传闻不实", text)
+
+    def test_collective_action_event_is_labelled(self):
+        today = MODULE.dt.date.today().isoformat()
+        credit = {"date": today, "level": "high_pending", "highRiskPendingEvents": [
+            {"id": "y", "eventType": "collective_action", "headlineZh": "名人号召全国集体拒还网贷",
+             "summaryZh": "说明", "independentSourceCount": 2, "veracity": "unverified"},
+        ]}
+
+        def fake_read(path, default=None):
+            return credit if path.endswith("daily-credit-alert-pending.json") else default
+
+        with mock.patch.object(MODULE, "read_json", side_effect=fake_read):
+            with mock.patch.object(MODULE, "latest_stability_daily_event", return_value=None):
+                with mock.patch.object(MODULE, "enrich_zh"):
+                    summary = MODULE.daily_summary()
+        text = "\n".join(summary["lines"])
+        self.assertIn("【集体赖账号召】名人号召全国集体拒还网贷", text)
+        self.assertIn("真实性：未证实", text)
+
+
 class AutopilotWatchdogTests(unittest.TestCase):
     SRC = (
         'const DATA = {\n  weekly: [\n'

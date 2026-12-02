@@ -112,6 +112,7 @@ def score_change(current: Any, previous: Any) -> str:
 
 EVENT_TYPE_ZH = {
     "consumer_harm": "消费者受害",
+    "collective_action": "借款人集体行动（集体赖账号召）",
     "regulatory_action": "监管介入",
     "fraud_or_illegal_practice": "欺诈/违规经营",
     "platform_failure": "平台故障",
@@ -337,8 +338,9 @@ def weekly_summary() -> dict[str, Any]:
         (street.get("opposition") or {}).get("rate") is not None
         and float(street["opposition"]["rate"]) >= 60
     )
+    standing = list(alert.get("standingThreats") or [])[:3]
     credit_risk = notification_level in {"red", "amber"} and (
-        notification_level == "red" or active or candidates
+        notification_level == "red" or active or candidates or standing
     )
     latest_engines = latest.get("engines") or {}
     previous_engines = previous.get("engines") or {}
@@ -379,6 +381,15 @@ def weekly_summary() -> dict[str, Any]:
         headline, explanation = event_explanation(event)
         lines.append(
             f"**风险事件 {index}｜{headline}**\n{explanation}\n证据：{evidence}。"
+        )
+    if standing:
+        names = "；".join(
+            f"{t.get('headline') or t.get('id')}（{t.get('firstSeenWeek')} 周首次出现）"
+            for t in standing
+        )
+        lines.append(
+            "**未撤回的集体赖账号召**\n"
+            f"{names}。新闻量回落不等于威胁解除；28 天内或人工确认处置前持续提示。"
         )
     if street_status and street_status != "success":
         last_record = (
@@ -466,11 +477,18 @@ def daily_summary() -> dict[str, Any]:
     # degraded = 裁定层没跑起来。**必须当成风险推送**，否则卡片会把「没判出来」写成「正常」——
     # 2026-10-07/08 DeepSeek 402 时就连推了两天假的「正常」。
     stability_degraded = bool(stability_fresh and stability.get("degraded"))
+    # 被多家报道的辟谣也要推：此前可能已按红色推过原传闻，只更正不推送等于没更正。
+    widely_debunked = any(
+        isinstance(e, dict) and e.get("demotedReason") == "debunked"
+        and int(e.get("independentSourceCount") or 0) >= 3
+        for e in (credit.get("lowEvidenceLeads") or [])
+    )
     risk = (
         credit_level not in {"normal", "none"}
         or stability_level in {"red", "amber", "orange", "high_pending", "degraded"}
         or stability_operational_issue
         or stability_degraded
+        or widely_debunked
     )
     lines = [
         "**为什么收到**\n"
@@ -545,7 +563,14 @@ def daily_summary() -> dict[str, Any]:
             headline, explanation = event_explanation(event)
             srcs = event.get("reviewedSourceCount") or event.get("independentSourceCount") or 0
             primary = "，含原始来源" if event.get("hasPrimarySource") else ""
-            blocks.append(f"**{headline}**\n{explanation}\n证据：{srcs}个独立来源{primary}。")
+            tag = "【集体赖账号召】" if event.get("eventType") == "collective_action" else ""
+            veracity = {
+                "unverified": "真实性：未证实。",
+                "disputed": "真实性：当事方否认/有争议。",
+            }.get(str(event.get("veracity") or ""), "")
+            blocks.append(
+                f"**{tag}{headline}**\n{explanation}\n证据：{srcs}个独立来源{primary}。{veracity}"
+            )
         lines.append("\n\n".join(blocks))
 
     adjudication = credit.get("eventAdjudication") or {}
@@ -558,8 +583,19 @@ def daily_summary() -> dict[str, Any]:
             "请检查 DEEPSEEK_API_KEY 与工作流后重跑。"
         )
 
-    # 证据不足的线索不逐条打扰，但也不假装不存在——只报数量和查阅位置。
+    # 已被辟谣的事件要点名说出来：前几天可能已经按红色推过（2026-11-23 PinjamanGo 一例，
+    # 推送当天发帖人就承认不实），只把它悄悄折叠会让人以为风险还在。
     leads = [e for e in (credit.get("lowEvidenceLeads") or []) if isinstance(e, dict)]
+    debunked = [e for e in leads if e.get("demotedReason") == "debunked"][:3]
+    if debunked:
+        names = "；".join(event_explanation(e)[0] for e in debunked)
+        lines.append(
+            "**已辟谣、已降级**\n"
+            f"{names}。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；"
+            "若此前推送过，请以此为准。"
+        )
+        leads = [e for e in leads if e not in debunked]
+    # 证据不足的线索不逐条打扰，但也不假装不存在——只报数量和查阅位置。
     if leads:
         lines.append(
             "**已折叠的低证据线索**\n"
