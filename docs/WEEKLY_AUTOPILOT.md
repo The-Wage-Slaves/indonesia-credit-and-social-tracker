@@ -1,7 +1,7 @@
 # 每周二自动周更（无人工确认）· 运行手册
 
 > 2026-11-17 所有者决定：稳定性周评、国家宏观数据、P2P 竞对数据改为**每周二自动写入 `main`，不再等人审**。
-> 执行者是 claude.ai 上的云端定时代理（routine「印尼周更 autopilot」，cron `0 21 * * 2` = 每周三 05:00 吉隆坡/北京时间；周快照日期记为当周周二，即运行时的 UTC 日期）。
+> 执行者是 claude.ai 上的云端定时代理（routine「印尼周更 autopilot」。**主触发**：周二采集工作流把街头热度推到 `bot/weekly-monitoring`（`street_heat_history.json` 有变动）时由 GitHub 推送事件触发；**兜底**：cron `0 1 * * 3` = 每周三 09:00 吉隆坡/北京时间。周快照日期 WEEK 一律记为不晚于运行日的最近一个周二——GitHub 定时任务常延迟数小时，采集可能在周三凌晨（UTC）才完成）。
 > 本文件是该代理的工作说明，也是人类事后复查的依据。代理启动时先读完本文件、`PROJECT_MEMORY.md`、`CLAUDE.md` 与 `AUTOMATIONS.md`。
 
 ## 0. 不变的纪律（取消的只是「等人点头」，不是证据标准）
@@ -21,7 +21,7 @@
 | 日频事件池 | `origin/bot/daily-risk-alerts:stability-monitor/data/daily-events/YYYY-MM.jsonl` | 每日 |
 | 宏观候选 | `origin/bot/monthly-credit-data:credit-tracker/macro-monitor/output/macro-pending.json` | 每月 1 日与每周二 `monthly-credit-data.yml` |
 | P2P 抓取 | `origin/bot/monthly-credit-data:credit-tracker/p2p-scraper/results/scrape_<date>.json` | 同上 |
-| 市场相对读数 | `origin/bot/weekly-monitoring:stability-monitor/data/market-relative/<WEEK>.json`（由周二 `weekly-credit-sentiment.yml` 在 GitHub 侧采集）。用 `git checkout origin/bot/weekly-monitoring -- <该路径>` 取到工作分支一并提交。**不要在沙箱里跑 `market_relative.py`**：沙箱代理拦截 `app2.msci.com`（2026-11-24 实测） | 与街头热度同一次运行 |
+| 市场相对读数 | `origin/bot/weekly-monitoring:stability-monitor/data/market-relative/<WEEK 或 WEEK 次日>.json`（文件名是采集实际运行的 UTC 日期）（由周二 `weekly-credit-sentiment.yml` 在 GitHub 侧采集）。用 `git checkout origin/bot/weekly-monitoring -- <该路径>` 取到工作分支一并提交。**不要在沙箱里跑 `market_relative.py`**：沙箱代理拦截 `app2.msci.com`（2026-11-24 实测） | 与街头热度同一次运行 |
 
 **同日有两条街头热度时**（计划任务延迟 + 手动触发）：历史文件只留最后一次。用 `git log origin/bot/weekly-monitoring -- stability-monitor/scripts/street_heat_history.json` 找当天各次提交，取**成功源更多**的那次；两次落同一反对率档就取源更全的，并在 changeReason 记下两次读数。
 **当天没有街头热度**：网络政治情绪维持原分，写明「云端读数未就绪」，不得本地跑 `street_heat.py` 入分。
