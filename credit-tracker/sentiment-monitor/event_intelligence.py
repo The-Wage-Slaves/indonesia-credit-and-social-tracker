@@ -42,10 +42,21 @@ CANDIDATE_TERMS = (
     "bunga", "kredit", "pembiayaan", "data pribadi", "kebocoran",
     # 2026-11 Manang Soebeti「全国性赖账」事件后补：集体行动与辟谣的召回词
     "boikot", "hoaks", "hoax", "klarifikasi",
+    # 2026-12「总统要叫停网贷」政治攻势后补：标题常不出现 pinjol 字样
+    "lintah udara", "lintah darat", "rentenir", "arahan presiden", "instruksi presiden",
 )
 # 有号召力、过去推动过网贷舆情的账号/人物。命中即优先送审并在事件上留标记——
 # 这类人物的「号召」本身就是信贷风险事件，不能等媒体把它写成「新闻事件」。
-WATCHED_ENTITIES = ("manang soebeti", "pak bray")
+# Cak Imin（Muhaimin Iskandar，统筹部长兼 PKB 主席）2026-12-01 起以「总统指示」
+# 为名主推「叫停网贷」，是政策压力的主要发声者。
+WATCHED_ENTITIES = ("manang soebeti", "pak bray", "cak imin", "muhaimin")
+# 总统本人/总统府/正式政策工具的信号。不打观察名单标记（不改变裁定门槛），
+# 只在送审排序上排在观察名单之后、常规稿件之前——用来分辨「政党借题发挥」
+# 与「总统真的拍板」，后者才会落成监管动作。
+POLICY_SIGNAL_TERMS = (
+    "prabowo", "istana", "arahan presiden", "instruksi presiden", "inpres",
+    "ratas", "darurat pinjol",
+)
 MAX_CANDIDATES = 40          # 单日送审上限，控成本
 MAX_BODY_CHARS = 1200        # 每篇正文送进提示词的长度上限
 FETCH_TIMEOUT = 12
@@ -68,14 +79,24 @@ def select_candidates(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
         blob = f"{article.get('title', '')} {article.get('summary', '')}".lower()
         if any(term in blob for term in CANDIDATE_TERMS) or watched_hit(blob):
             picked.append(article)
-    # 观察名单命中的排在最前，避免被当天的常规稿件挤出 MAX_CANDIDATES。
+    # 观察名单命中的排在最前、政策信号其次，避免被当天的常规稿件挤出 MAX_CANDIDATES。
     picked.sort(key=lambda a: str(a.get("date", "")), reverse=True)
-    picked.sort(key=lambda a: not watched_hit(f"{a.get('title', '')} {a.get('summary', '')}".lower()))
+    picked.sort(key=lambda a: _priority(f"{a.get('title', '')} {a.get('summary', '')}".lower()))
     return picked[:MAX_CANDIDATES]
 
 
 def watched_hit(blob: str) -> bool:
     return any(name in blob for name in WATCHED_ENTITIES)
+
+
+def policy_signal_hit(blob: str) -> bool:
+    return any(term in blob for term in POLICY_SIGNAL_TERMS)
+
+
+def _priority(blob: str) -> int:
+    if watched_hit(blob):
+        return 0
+    return 1 if policy_signal_hit(blob) else 2
 
 
 # ---- 2. 取正文 -------------------------------------------------------------
@@ -136,6 +157,7 @@ PROMPT_HEAD = """你在为印尼线上信贷（pinjol/pindar）风险监测做�
    - 个人转述与轶事（例如「我姐被催收恐吓，可她从没借过」），除非有机构介入或已立案
    - 营销稿、产品推广、财报常规披露
    **例外**：有影响力的人物、组织或社群**公开号召或威胁发起集体不还款、抵制还款、集体投诉**，即使只是号召或威胁、尚未发生，也算事件，类型用 collective_action。
+   **例外**：总统、总统府、部长、国会领导或委员会**公开表态要叫停、关停、限制网贷，或宣称「总统指示/arahan Presiden」要处置网贷**，不算普通评论，作为事件记录，类型用 regulatory_action，严重度按下方「政策信号」分级。
 2. **把同一事件的多篇报道归成一组**。判断依据是涉及的机构/公司/地点/当事人是否同一件事，不要按标题措辞。
 3. 对每个事件组给出结构化判定。
 
@@ -147,6 +169,7 @@ PROMPT_HEAD = """你在为印尼线上信贷（pinjol/pindar）风险监测做�
 - 0.55：值得记录但影响局部
 - 0.3 以下：常规动态
 - collective_action：有影响力的人物或组织公开号召/威胁 = 0.75；已有人响应、话题扩散或监管回应 = 0.9；无名个人的气话 = 0.3
+- 政策信号（regulatory_action）：总统本人公开表态、总统府/国务秘书确认、内阁会议决定、总统指令（Inpres）、OJK 或通信部宣布具体限制措施 = 0.75；措施已生效或涉及持牌平台停业 = 0.9；仅部长、议员或党魁喊话或转述「总统指示」而总统府未确认 = 0.55，且 veracity 用 unverified；研讨会、座谈会上的一般性表态 = 0.3
 
 另判断每个事件组的真实性 veracity，只能用：confirmed（有机构或官方证实）、unverified（尚无证实也无否认）、disputed（当事方否认或有争议）、debunked（报道显示当事人承认不实、被证实为谣言或已撤回）。**如果候选里有辟谣、当事人认错、协会或官方澄清的报道，把它与原事件归为同一组并标 debunked。即使被辟谣的原始报道不在本批候选里，辟谣报道本身也要作为一个事件组输出：isEvent 为 true，eventType 沿用被辟谣事件的类型，veracity 为 debunked，headlineZh 写明「辟谣：……」——这类澄清不是科普，必须让读者知道此前的传闻不实。**
 
