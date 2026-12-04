@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-02T23:24:26.675871+00:00",
+  "generatedAt": "2026-12-04T02:34:27.279058+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-02",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-04",
     "risk": true,
     "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：RED。",
-      "**制度/政治骤变**\n\n🔴 **军警冲突/安全事件｜巴布亚多地爆发骚乱与军警行动，出现人员死亡**\n严重度 0.90｜3个独立来源（antaranews.com、bbc.com）｜影响支柱：coercive\n\n🔺 **市场失序(汇股债)｜印尼盾跌至历史最弱水平，IHSG同步走弱**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🔴 **关键官员更替/清洗｜前警察总长Listyo Sigit被开除出警队，涉窃听与叛国案**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：institutions\n\n🔴 **大规模抗议/镇压｜肯达里学生示威演变为冲突，波及巴布亚多地局势**\n严重度 0.75｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：social",
-      "**Pinjol/Pindar 舆情事件**\n\n**OJK取缔1512家非法金融实体**\nOJK/Satgas Pasti截至10月已停止1512家非法金融实体活动，多数为非法网贷，属监管执法事件。\n证据：2个独立来源。",
-      "**已折叠的低证据线索**\n另有 10 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
+      "**制度/政治骤变**\n\n🔴 **军警冲突/安全事件｜巴布亚及肯达里等地爆发大规模骚乱，造成数十人死亡、数千人撤离，军警车辆遭枪击**\n严重度 0.90｜3个独立来源（antaranews.com、bbc.com）｜影响支柱：coercive\n\n🔺 **大规模抗议/镇压｜肯达里巴布亚学生宿舍遭袭引发冲突，251人被疏散，2人死亡**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：social\n\n🔴 **关键官员更替/清洗｜前警察总长Listyo Sigit被开除警籍后从拘留所发出公开信**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜印尼股市与汇市承压，IHSG跌至5413点、333只股票下跌，印尼盾贬至18433**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency",
+      "**已折叠的低证据线索**\n另有 5 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-02:high_pending:red:success"
+    "decisionId": "daily:2026-12-04:normal:red:success"
   },
   "feishu": "sent"
 }
