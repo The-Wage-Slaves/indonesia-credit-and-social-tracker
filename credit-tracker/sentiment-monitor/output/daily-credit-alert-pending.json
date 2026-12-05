@@ -1,234 +1,130 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "level": "normal",
   "signals": {
-    "newsDailyVolumeRisk": 25.4,
-    "socialDailyVolumeRisk": 22.5,
-    "negativeSocialShare": 48.4,
+    "newsDailyVolumeRisk": 42.8,
+    "socialDailyVolumeRisk": 13.6,
+    "negativeSocialShare": 23.9,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=10; prior-7d median=44.0; robust z=-1.64",
-    "socialVolume": "today=3; prior-7d median=22.0; robust z=-1.83"
+    "newsVolume": "today=21; prior-7d median=31.0; robust z=-0.48",
+    "socialVolume": "today=11; prior-7d median=29.0; robust z=-2.43"
   },
   "verifiedRedEvents": [],
   "highRiskPendingEvents": [],
   "lowEvidenceLeads": [
     {
-      "id": "llm-62d0c7acf35a",
+      "id": "llm-01f41caf8ae1",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "DPR",
-        "Cucun Syamsurijal",
-        "OJK"
+        "Cak Imin",
+        "CELIOS"
       ],
-      "headline": "Cucun Syamsurijal Usulkan Seluruh Pinjol Ditutup, Termasuk yang Berizin OJK - CYBER88",
-      "headlineZh": "印尼国会副议长呼吁全面关停网贷",
-      "summaryZh": "国会副议长Cucun Syamsurijal公开呼吁关停全部网贷行业（含持牌），多篇报道跟进，属政策倡议留痕。",
-      "rationale": "有影响力官员公开政策呼吁",
-      "independentSourceCount": 9,
+      "headline": "DPR Usul Seluruh Pinjol Dihentikan, Cak Imin Singgung Instruksi Prabowo",
+      "headlineZh": "DPR提议全面停止网贷",
+      "summaryZh": "DPR议员提议停止全部网贷运营，CELIOS批评该提议，属立法层面动议。",
+      "rationale": "立法机构正式提议属事件",
+      "independentSourceCount": 3,
       "domains": [
-        "bloombergtechnoz.com",
-        "cyber88.co.id",
-        "ekonomi.republika.co.id",
-        "ekonomi.tvrinews.com",
-        "katadata.co.id",
-        "mediakompeten.co.id"
+        "cwibc.co.id",
+        "infobanknews.com",
+        "katadata.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "a86816966f910245",
-        "8e233bc8cd06dc2f",
-        "c4be5bfc87759749",
-        "4e56656fc344fd4f",
-        "6e674e55f53747da",
-        "cf825bffde4f465f",
-        "69eacb2206501803",
-        "90343a176bf9735e",
-        "20263ae884559836"
+        "15e32756c2224848",
+        "a2f56e41ce8ad9c6",
+        "2b62cabf7fa8e3ce"
       ],
       "articles": [
         {
-          "title": "Cucun Syamsurijal Usulkan Seluruh Pinjol Ditutup, Termasuk yang Berizin OJK - CYBER88",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUgwSXRVN05YZ0pEY09VOF84d0lfLUVwTkVKUDBIN2txMUhRSHFqa3dEd3FqVER3MFRDSXRYWFF0OWZ6ZW5sc2I1QTBsWDR0NnNfMVc3WHBrdVZCU0VvbHBDMHlIbU43Z1VHLUFoMjdGYXBZWFN3NGo4VVVpcW56T1VGWXFraEpHclVFQ0ZZbzNpdDB3eUNTUWRuc3A0WU9ER0JJZmZHWEUzRXBtQnF2UHVnbEpwSER0NGc?oc=5"
+          "title": "DPR Usul Seluruh Pinjol Dihentikan, Cak Imin Singgung Instruksi Prabowo",
+          "link": "https://katadata.co.id/digital/fintech/6b1365f11d274/dpr-usul-seluruh-pinjol-dihentikan-cak-imin-singgung-instruksi-prabowo"
         },
         {
-          "title": "Cucun Usulkan Seluruh Operasional Industri Pinjol Dihentikan",
-          "link": "https://katadata.co.id/digital/fintech/6b121349952d1/cucun-usulkan-seluruh-operasional-industri-pinjol-dihentikan"
+          "title": "CELIOS Kritik Usulan DPR Tutup Seluruh Operasional Pinjol, Ini Alasannya - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnhpUTk2cVVPOUtSZUpqdnpnejZTbWV4Q1hxcHZtNFVNX0FTWlU5UTAxeDBVVlJ6Sm43Uy00SlNsSTZLNUxrX2FGeEpfUEpIQkVodmp1aUlQaVA5dDM1R1h0YzBnOEtnVEhINlp3VkJKUWRBaFFSTEJxRmdZSVNJRjlYY25QazRnMko5RnQ0ZGVfTFRIWHMzcEczVnU?oc=5"
         },
         {
-          "title": "Cucun Usulkan Seluruh Pinjol Dihentikan, Termasuk yang Legal - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR29IUWk0QnhhYlBkajNpb3ViWmtrQnJtbzkwWFpoaHR0cGViYk5Db3JpajJ6ak9hQ1k1Yl9uS3Z5NF9KbmFtMHJKd2ZfSnRuaEdEdUVLUUMxaE41UHdtN29xbGFOWUN3WEhSeWZFb3lmWHV1LTdZR0JZTzlhWHRfeFo4RXpqalhCdjBPb05mb2RwdXdVdmZFbmM5bHZTdVlFLXlKd2xsZ3NYaGp4aWpmbmp3?oc=5"
-        },
-        {
-          "title": "Tak Pandang Legal atau Ilegal, Cucun Ahmad Syamsurijal Minta Pinjol Disetop Total - Sudutpandang.id",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzRMdVlFTEpzTHdpNE1kc3o4dW5Scmo3b0l3Z19EZ01zcTVPaENwWDBtUkVmT1NCbU52cFJjc2FjMDhmalJjQjhBcVZJYVJfcWhDemhqTlNheUxLTEROWWxzb0ZsNVp5QjhIY2RnRTVLaG56Z24tbW9RZEZaZG1vY2lWQ1g3UGhxMVJINnlta0dVUzlpbUJzWl9zb2lrdmFOakFGLUJKY3U?oc=5"
-        },
-        {
-          "title": "Wakil Ketua DPR Cucun Ahmad Minta Semua Pinjol Disetop - republika.co.id",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHdDNl95cmtlZUVlSDctU19QSFpWMElaVWExMm83aUZxUEpSMDhyTTEtaG82Q0REOW0tdVVGNUtVVl9kTHFiZVJ2aVY3YVZ5T2JjY0tPeVVTVnc4RHJCdnp0VUJFdlk0RHA2MGtxTVlpT0s0X0l1c1BfQ2J0QlY2TmIyMGI3UFlnN2ZaVzhSNnJkTmdQUTJqMlJBVmpSMENIb1czRnZR?oc=5"
+          "title": "Cucun Desak Penghentian Pinjol Muhaimin Dorong Pembiayaan Alternatif - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SekZDQzVEZ2VkT3VVbkFhWUNSN01xNjNrY0Y1aHB3Q1hFb3IyQUlDQk5qX0hiVGFYXy01NUpxY21FRGtfeGN3RTItZS1oSThVTzdwQlRfNWY4anBZeGtzaGNNd01wejFKZlAyaA?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 9,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-d4e2763b2432",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Satgas PASTI",
-        "OJK"
-      ],
-      "headline": "Perkuat Pelindungan Konsumen, Satgas PASTI Hentikan 1.199 Pinjol dan 250 Investasi Ilegal di 2026 - portaljepe.id",
-      "headlineZh": "PASTI工作组2026年关停1199家网贷",
-      "summaryZh": "Satgas PASTI在2026年关停1199家非法网贷及250个非法投资，属监管执法行动。",
-      "rationale": "监管执法行动",
-      "independentSourceCount": 1,
-      "domains": [
-        "portaljepe.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "833e83e21874d0f9"
-      ],
-      "articles": [
-        {
-          "title": "Perkuat Pelindungan Konsumen, Satgas PASTI Hentikan 1.199 Pinjol dan 250 Investasi Ilegal di 2026 - portaljepe.id",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3ZVZDJseldzck80OElpb0lkX1BIUTB3el9tazNKTkZ5VlM5YWZ2UlFZOTgyTFFDbXM1Vk56dVNadGZjQjNoSlBkM1ZSNXhOWHNidTgtUW9RSldrekJFZ25NRnRzMUQ4dGJmRGFqTjlJM1hzR05wUUdzRnRBYjdmTHJzckU4OWdYdWNQUU5DbmtjaVYwY05TVDNPQzZfM3N5VGs2dlFqck44VGJ4eWxKMTJCQkhzV0dRcXZmSXB2dG03Ym9wM0dVbzln?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-685bc8e25618",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "KoinWorks"
-      ],
-      "headline": "Jaksa: Terdakwa Pinjol Modal Usaha KoinWorks Rugikan Negara Rp 185,2 M - Kompas.com",
-      "headlineZh": "KoinWorks网贷案被告致国家损失1852亿盾",
-      "summaryZh": "检方称KoinWorks网贷案被告造成国家损失1852亿盾，属已进入司法程序的违规经营案。",
-      "rationale": "司法立案的违规经营案",
-      "independentSourceCount": 1,
-      "domains": [
-        "nasional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "314970f173ab528d"
-      ],
-      "articles": [
-        {
-          "title": "Jaksa: Terdakwa Pinjol Modal Usaha KoinWorks Rugikan Negara Rp 185,2 M - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFV1SlViNVFyNHhfV1M2QU1jemNiN0tJTnJ2QWk0NmR3VzIzVkM4RmE0aEtlWnhQMHdfd0NfY3hySkZUNDNsSEFBOXlkT0FHdGVfTFpRZzczSFBremJjOGZKdjk0Vkh0ZThtekNUaGRFbHlfMHhmX3l4SkZIMGFvTE15c20tODhVMktOamplNlZHSkpNaHJqMExPM2hRbjdyeW5jaEtkanlCeFVNU3JnOTdRWW1jeWxKYzlvdS1B?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-c3a50b06dfc7",
-      "eventType": "consumer_harm",
-      "severity": 0.75,
-      "entities": [
-        "KDEI",
-        "PMI Taiwan"
-      ],
-      "headline": "KDEI soroti tren bunuh diri PMI Taiwan akibat pinjol hingga kematian bayi ditelantarkan pengasuh ilegal - Focus Taiwan",
-      "headlineZh": "驻台机构关注移工因网贷自杀趋势",
-      "summaryZh": "驻台印尼机构（KDEI）关注在台移工因网贷自杀及婴儿被弃等趋势，属消费者受害事件。",
-      "rationale": "机构介入的受害事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "indonesia.focustaiwan.tw"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7836533178a6ace7"
-      ],
-      "articles": [
-        {
-          "title": "KDEI soroti tren bunuh diri PMI Taiwan akibat pinjol hingga kematian bayi ditelantarkan pengasuh ilegal - Focus Taiwan",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5N0g3M0RfbUJRSVItWC0wMHBDOVZ3UjBfUEM0NHpqT1MyaWxEb1JTQldzc3Z0SGY5RUFWVEc5d2lLcXgzU3NYYktTNFVsb0JyanhRQm0tVzd5UEN6NHY3MnRNOA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 2,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-aa63b77a8570",
-      "eventType": "credit_quality_stress",
+      "id": "llm-d8fff568b47a",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
-        "Pindar"
+        "DPR",
+        "Kemendikdasmen"
       ],
-      "headline": "Kredit Macet Jadi Biang Kerok Laba Pindar Tertekan 14,14% YoY - Bisnis.com",
-      "headlineZh": "Pindar不良贷款率5.36%利润下滑",
-      "summaryZh": "Pindar网贷平台不良贷款率达5.36%，利润同比下滑14.14%，反映资产质量承压。",
-      "rationale": "平台资产质量承压",
-      "independentSourceCount": 2,
+      "headline": "42 Persen Korban Pinjol Berprofesi Guru, DPR Usul Koperasi Sekolah Dihidupkan Kembali - TVRI News",
+      "headlineZh": "42%网贷受害者为教师",
+      "summaryZh": "报道称42%网贷受害者为教师，DPR要求政府寻求解决方案并关注教师福利。",
+      "rationale": "群体受害数据引发立法关注",
+      "independentSourceCount": 6,
       "domains": [
-        "ekbis.harianjogja.com",
-        "finansial.bisnis.com"
+        "beritasatu.com",
+        "infobanknews.com",
+        "kumparan.com",
+        "nasional.kompas.com",
+        "nasional.tvrinews.com",
+        "news.harianjogja.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "cfa21e72b00b00b7",
-        "c20c312f336e3912"
+        "c707b436954f046e",
+        "8095614bd5598970",
+        "89098a01622f76f2",
+        "d22d4686bf6fc671",
+        "0edcecb01f05cbe1",
+        "0632f52fff373517"
       ],
       "articles": [
         {
-          "title": "Kredit Macet Jadi Biang Kerok Laba Pindar Tertekan 14,14% YoY - Bisnis.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlZtajRyZ3U4SXJYTG5UTDhPb1NiZnhwRkpFdUVlREFESFRKUDh5bmYxLXMtVHdOQ0VHcnZVa09SVnRYV0I3TjQ3X185V1Uyb1MwRkFCZDUxRHhicWtyRU9aSFlrU3FwbXl1WVVlMHpvQldLMjY2ZzlPOGw3eXVLZlcwNlMzQUI3NUoxRHZPMXY0RWZhaVhCVlRzaXEtRVpfb3RpSW5CamVhZ1JHWmxGejVURDY?oc=5"
+          "title": "42 Persen Korban Pinjol Berprofesi Guru, DPR Usul Koperasi Sekolah Dihidupkan Kembali - TVRI News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVFHQzlHUE83dHFWS09RVG03SlQybFNwZHFHd1RKY3FWblFOWFlIN3RFcUFicmxFVnowTGtKY1dUZjd4ZnVGcmw2T2ZicDQ4WS15Nk5NWEdfWVU0dHBweU45bHFKaUtLb25WSEFPV0FIclZPRzhJeExLenZ3QkVpb3JwQURaWXU2NzBMVWRCc1BsZm12bTM4LWVfYkhxeXZIZGJ1bEEyeGF1YW9jTnd0SEJhY2xWeW9mMjVHb2tLQ2Y3OTR3RU9GYQ?oc=5"
         },
         {
-          "title": "Kredit Macet Tembus 5,36 Persen, Laba Pindar Tertekan - Harian Jogja",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWZTQ0tGQkhsT2pNRjVPeGlXUHhCMTR6R083N3RZRWxDWUktRVFHRExVWG5LZjAzT2ItQS1uOEJzaUhreWY2ZDhrd1hVQ0tXY2R0S0hhd05JQWdsY1BIQmNrMXpvN2s4Nzc4OU0xNE9kdERjMnRSWVo0VDBZWFBqZHJfMzhQd25zdFZVUkRPM0lVNTM0Ymc?oc=5"
+          "title": "42 Persen Masyarakat Terjerat Pinjol Berprofesi Guru, DPR Minta Solusi - Harian Jogja",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJxMGFDc2hqcmVHbXFGV3BfakR6enhia0lxUXdLdThCMDNPaTE4YWFXejVuUm51NXNyUDVYM1ZFY2dXbXJIbGd3U3g3ODlHMnFjYXpGUEM5WnFVdXJoYzRwbDJ3ZWoxanMtczlDajJzcWM4M0MtY0dyeEtOdFNRQm9kdDhrM253akF5cWtjbDR4bWpMVTgtcFFGQWNmY3RJTW1JZGRpcDhhZTE1?oc=5"
+        },
+        {
+          "title": "42 Persen Masyarakat Terjerat Pinjol Berprofesi Guru, DPR Soroti Kesejahteraan - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzE0bHRWejBwd0s3dkJGczcxZFlPeXFCNFQ0UFd4MWl6ckVONk0yOFRNYnhLSHZORU43MEJ2eGR3ekdPRXhBWUY5QnpUc1kxakc4WFBvY251S28wTzZDdDJ4Y0hXQ1RTNDFaNGM2aUhrOVEtVEZuWVhqNDA1Z0tVNjExVHUzeUR2RVR5cjlKWE9vMXJfWkRKd3owZEJFTy1iZTlVVQ?oc=5"
+        },
+        {
+          "title": "Banyak Guru Terjerat Pinjol, DPR Soroti Soal Kesejahteraan - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjdVUkp5bndBMHlmREhaWTNCYUNKM2JaSTZGYmJ6R3dIVFNQdUJDYUw3NFZTU3l4TDIyUm1CcUVjUU50bjZlUk9oMHI3WW9GSVlMTnRjUVVNdDJCWTB5QTAxdXFHLTlGZ1NPZV9jQlZuOWgyN25BVmdXQ0paSzBQT1NiZWNiNjY2dnpMY0Z3dHdZY2xRaFFhOENRU0w3TGlhVFNj?oc=5"
+        },
+        {
+          "title": "Banyak Guru Terjerat Pinjol, Pemerintah Diminta Segera Cari Solusi - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDUxbmhUeU5QUFVyYy0zckZoMlIzZDFXb29nbjZQcEdsZlRTTHpnTGx1a2ZLbXE0TlhYb3R2UlRNU0dDQWtFSlVCRjdiUXdYVVFEaVZTTFk1R1FCX2I5UXl6YWtZZjFFOWpUNWxKQ2hsV3NQeEQwUlFKR0Jkd2JFdExaWDBUSFU0cnhocnBwa3NNcUN0UTN6YmlnWGpkWEZQRW9abkluak96Si0wY1FURTIzUVZ2MklBeVE?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 6,
+      "veracity": "debunked",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -236,7 +132,46 @@
         "mentionCount": 0,
         "negativeShare": 0.0,
         "platforms": []
-      }
+      },
+      "demotedReason": "debunked"
+    },
+    {
+      "id": "llm-def0eb40f02d",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Anggia Erma Rini",
+        "PKB"
+      ],
+      "headline": "Anggia Erma Rini PKB Turun Tangan Bantu Guru di Blitar Terjerat Pinjol - FPKB DPR RI",
+      "headlineZh": "议员介入救助勿里达教师",
+      "summaryZh": "议员Anggia Erma Rini介入帮助勿里达陷入网贷的教师，属个案介入。",
+      "rationale": "议员介入个案属事件",
+      "independentSourceCount": 1,
+      "domains": [
+        "fraksipkb.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "514964a1ec107320"
+      ],
+      "articles": [
+        {
+          "title": "Anggia Erma Rini PKB Turun Tangan Bantu Guru di Blitar Terjerat Pinjol - FPKB DPR RI",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEFVMHNGa1hYenlLZURud2FQN3JZZWp2dGFQUll3bWZObFFZS0RqWlM2XzZTZk11TkhBdUkxMy0tVThrbk9EMjJXcXlmb2pndmQwY2tYZ1pranRubGRHdlFUd2NHdjFVY1hpT0JEY2M4YVZ5V0o1aUlpS0tINnVpdjlJS0V5UHd0Y1JGVWxKeUU2R1BHZlhJSFBmcUFiR0pvM0FjQTc2S0lxdWZN?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "debunked",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      },
+      "demotedReason": "debunked"
     }
   ],
   "acknowledgedSuppressedCount": 1,
@@ -244,8 +179,8 @@
     "method": "deepseek_credit_event_v1",
     "status": "ok",
     "candidateCount": 40,
-    "eventGroupCount": 5,
-    "rejectedNonEvents": 16,
+    "eventGroupCount": 3,
+    "rejectedNonEvents": 19,
     "unassignedCount": 0,
     "articleBodyStatus": {
       "ok": 40
@@ -254,215 +189,111 @@
   },
   "events": [
     {
-      "id": "llm-62d0c7acf35a",
+      "id": "llm-01f41caf8ae1",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "DPR",
-        "Cucun Syamsurijal",
-        "OJK"
+        "Cak Imin",
+        "CELIOS"
       ],
-      "headline": "Cucun Syamsurijal Usulkan Seluruh Pinjol Ditutup, Termasuk yang Berizin OJK - CYBER88",
-      "headlineZh": "印尼国会副议长呼吁全面关停网贷",
-      "summaryZh": "国会副议长Cucun Syamsurijal公开呼吁关停全部网贷行业（含持牌），多篇报道跟进，属政策倡议留痕。",
-      "rationale": "有影响力官员公开政策呼吁",
-      "independentSourceCount": 9,
+      "headline": "DPR Usul Seluruh Pinjol Dihentikan, Cak Imin Singgung Instruksi Prabowo",
+      "headlineZh": "DPR提议全面停止网贷",
+      "summaryZh": "DPR议员提议停止全部网贷运营，CELIOS批评该提议，属立法层面动议。",
+      "rationale": "立法机构正式提议属事件",
+      "independentSourceCount": 3,
       "domains": [
-        "bloombergtechnoz.com",
-        "cyber88.co.id",
-        "ekonomi.republika.co.id",
-        "ekonomi.tvrinews.com",
-        "katadata.co.id",
-        "mediakompeten.co.id"
+        "cwibc.co.id",
+        "infobanknews.com",
+        "katadata.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "a86816966f910245",
-        "8e233bc8cd06dc2f",
-        "c4be5bfc87759749",
-        "4e56656fc344fd4f",
-        "6e674e55f53747da",
-        "cf825bffde4f465f",
-        "69eacb2206501803",
-        "90343a176bf9735e",
-        "20263ae884559836"
+        "15e32756c2224848",
+        "a2f56e41ce8ad9c6",
+        "2b62cabf7fa8e3ce"
       ],
       "articles": [
         {
-          "title": "Cucun Syamsurijal Usulkan Seluruh Pinjol Ditutup, Termasuk yang Berizin OJK - CYBER88",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUgwSXRVN05YZ0pEY09VOF84d0lfLUVwTkVKUDBIN2txMUhRSHFqa3dEd3FqVER3MFRDSXRYWFF0OWZ6ZW5sc2I1QTBsWDR0NnNfMVc3WHBrdVZCU0VvbHBDMHlIbU43Z1VHLUFoMjdGYXBZWFN3NGo4VVVpcW56T1VGWXFraEpHclVFQ0ZZbzNpdDB3eUNTUWRuc3A0WU9ER0JJZmZHWEUzRXBtQnF2UHVnbEpwSER0NGc?oc=5"
+          "title": "DPR Usul Seluruh Pinjol Dihentikan, Cak Imin Singgung Instruksi Prabowo",
+          "link": "https://katadata.co.id/digital/fintech/6b1365f11d274/dpr-usul-seluruh-pinjol-dihentikan-cak-imin-singgung-instruksi-prabowo"
         },
         {
-          "title": "Cucun Usulkan Seluruh Operasional Industri Pinjol Dihentikan",
-          "link": "https://katadata.co.id/digital/fintech/6b121349952d1/cucun-usulkan-seluruh-operasional-industri-pinjol-dihentikan"
+          "title": "CELIOS Kritik Usulan DPR Tutup Seluruh Operasional Pinjol, Ini Alasannya - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnhpUTk2cVVPOUtSZUpqdnpnejZTbWV4Q1hxcHZtNFVNX0FTWlU5UTAxeDBVVlJ6Sm43Uy00SlNsSTZLNUxrX2FGeEpfUEpIQkVodmp1aUlQaVA5dDM1R1h0YzBnOEtnVEhINlp3VkJKUWRBaFFSTEJxRmdZSVNJRjlYY25QazRnMko5RnQ0ZGVfTFRIWHMzcEczVnU?oc=5"
         },
         {
-          "title": "Cucun Usulkan Seluruh Pinjol Dihentikan, Termasuk yang Legal - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR29IUWk0QnhhYlBkajNpb3ViWmtrQnJtbzkwWFpoaHR0cGViYk5Db3JpajJ6ak9hQ1k1Yl9uS3Z5NF9KbmFtMHJKd2ZfSnRuaEdEdUVLUUMxaE41UHdtN29xbGFOWUN3WEhSeWZFb3lmWHV1LTdZR0JZTzlhWHRfeFo4RXpqalhCdjBPb05mb2RwdXdVdmZFbmM5bHZTdVlFLXlKd2xsZ3NYaGp4aWpmbmp3?oc=5"
-        },
-        {
-          "title": "Tak Pandang Legal atau Ilegal, Cucun Ahmad Syamsurijal Minta Pinjol Disetop Total - Sudutpandang.id",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzRMdVlFTEpzTHdpNE1kc3o4dW5Scmo3b0l3Z19EZ01zcTVPaENwWDBtUkVmT1NCbU52cFJjc2FjMDhmalJjQjhBcVZJYVJfcWhDemhqTlNheUxLTEROWWxzb0ZsNVp5QjhIY2RnRTVLaG56Z24tbW9RZEZaZG1vY2lWQ1g3UGhxMVJINnlta0dVUzlpbUJzWl9zb2lrdmFOakFGLUJKY3U?oc=5"
-        },
-        {
-          "title": "Wakil Ketua DPR Cucun Ahmad Minta Semua Pinjol Disetop - republika.co.id",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHdDNl95cmtlZUVlSDctU19QSFpWMElaVWExMm83aUZxUEpSMDhyTTEtaG82Q0REOW0tdVVGNUtVVl9kTHFiZVJ2aVY3YVZ5T2JjY0tPeVVTVnc4RHJCdnp0VUJFdlk0RHA2MGtxTVlpT0s0X0l1c1BfQ2J0QlY2TmIyMGI3UFlnN2ZaVzhSNnJkTmdQUTJqMlJBVmpSMENIb1czRnZR?oc=5"
+          "title": "Cucun Desak Penghentian Pinjol Muhaimin Dorong Pembiayaan Alternatif - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SekZDQzVEZ2VkT3VVbkFhWUNSN01xNjNrY0Y1aHB3Q1hFb3IyQUlDQk5qX0hiVGFYXy01NUpxY21FRGtfeGN3RTItZS1oSThVTzdwQlRfNWY4anBZeGtzaGNNd01wejFKZlAyaA?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 9,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-d4e2763b2432",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Satgas PASTI",
-        "OJK"
-      ],
-      "headline": "Perkuat Pelindungan Konsumen, Satgas PASTI Hentikan 1.199 Pinjol dan 250 Investasi Ilegal di 2026 - portaljepe.id",
-      "headlineZh": "PASTI工作组2026年关停1199家网贷",
-      "summaryZh": "Satgas PASTI在2026年关停1199家非法网贷及250个非法投资，属监管执法行动。",
-      "rationale": "监管执法行动",
-      "independentSourceCount": 1,
-      "domains": [
-        "portaljepe.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "833e83e21874d0f9"
-      ],
-      "articles": [
-        {
-          "title": "Perkuat Pelindungan Konsumen, Satgas PASTI Hentikan 1.199 Pinjol dan 250 Investasi Ilegal di 2026 - portaljepe.id",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3ZVZDJseldzck80OElpb0lkX1BIUTB3el9tazNKTkZ5VlM5YWZ2UlFZOTgyTFFDbXM1Vk56dVNadGZjQjNoSlBkM1ZSNXhOWHNidTgtUW9RSldrekJFZ25NRnRzMUQ4dGJmRGFqTjlJM1hzR05wUUdzRnRBYjdmTHJzckU4OWdYdWNQUU5DbmtjaVYwY05TVDNPQzZfM3N5VGs2dlFqck44VGJ4eWxKMTJCQkhzV0dRcXZmSXB2dG03Ym9wM0dVbzln?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-685bc8e25618",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "KoinWorks"
-      ],
-      "headline": "Jaksa: Terdakwa Pinjol Modal Usaha KoinWorks Rugikan Negara Rp 185,2 M - Kompas.com",
-      "headlineZh": "KoinWorks网贷案被告致国家损失1852亿盾",
-      "summaryZh": "检方称KoinWorks网贷案被告造成国家损失1852亿盾，属已进入司法程序的违规经营案。",
-      "rationale": "司法立案的违规经营案",
-      "independentSourceCount": 1,
-      "domains": [
-        "nasional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "314970f173ab528d"
-      ],
-      "articles": [
-        {
-          "title": "Jaksa: Terdakwa Pinjol Modal Usaha KoinWorks Rugikan Negara Rp 185,2 M - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFV1SlViNVFyNHhfV1M2QU1jemNiN0tJTnJ2QWk0NmR3VzIzVkM4RmE0aEtlWnhQMHdfd0NfY3hySkZUNDNsSEFBOXlkT0FHdGVfTFpRZzczSFBremJjOGZKdjk0Vkh0ZThtekNUaGRFbHlfMHhmX3l4SkZIMGFvTE15c20tODhVMktOamplNlZHSkpNaHJqMExPM2hRbjdyeW5jaEtkanlCeFVNU3JnOTdRWW1jeWxKYzlvdS1B?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-c3a50b06dfc7",
-      "eventType": "consumer_harm",
-      "severity": 0.75,
-      "entities": [
-        "KDEI",
-        "PMI Taiwan"
-      ],
-      "headline": "KDEI soroti tren bunuh diri PMI Taiwan akibat pinjol hingga kematian bayi ditelantarkan pengasuh ilegal - Focus Taiwan",
-      "headlineZh": "驻台机构关注移工因网贷自杀趋势",
-      "summaryZh": "驻台印尼机构（KDEI）关注在台移工因网贷自杀及婴儿被弃等趋势，属消费者受害事件。",
-      "rationale": "机构介入的受害事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "indonesia.focustaiwan.tw"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7836533178a6ace7"
-      ],
-      "articles": [
-        {
-          "title": "KDEI soroti tren bunuh diri PMI Taiwan akibat pinjol hingga kematian bayi ditelantarkan pengasuh ilegal - Focus Taiwan",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5N0g3M0RfbUJRSVItWC0wMHBDOVZ3UjBfUEM0NHpqT1MyaWxEb1JTQldzc3Z0SGY5RUFWVEc5d2lLcXgzU3NYYktTNFVsb0JyanhRQm0tVzd5UEN6NHY3MnRNOA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 2,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-aa63b77a8570",
-      "eventType": "credit_quality_stress",
+      "id": "llm-d8fff568b47a",
+      "eventType": "consumer_harm",
       "severity": 0.55,
       "entities": [
-        "Pindar"
+        "DPR",
+        "Kemendikdasmen"
       ],
-      "headline": "Kredit Macet Jadi Biang Kerok Laba Pindar Tertekan 14,14% YoY - Bisnis.com",
-      "headlineZh": "Pindar不良贷款率5.36%利润下滑",
-      "summaryZh": "Pindar网贷平台不良贷款率达5.36%，利润同比下滑14.14%，反映资产质量承压。",
-      "rationale": "平台资产质量承压",
-      "independentSourceCount": 2,
+      "headline": "42 Persen Korban Pinjol Berprofesi Guru, DPR Usul Koperasi Sekolah Dihidupkan Kembali - TVRI News",
+      "headlineZh": "42%网贷受害者为教师",
+      "summaryZh": "报道称42%网贷受害者为教师，DPR要求政府寻求解决方案并关注教师福利。",
+      "rationale": "群体受害数据引发立法关注",
+      "independentSourceCount": 6,
       "domains": [
-        "ekbis.harianjogja.com",
-        "finansial.bisnis.com"
+        "beritasatu.com",
+        "infobanknews.com",
+        "kumparan.com",
+        "nasional.kompas.com",
+        "nasional.tvrinews.com",
+        "news.harianjogja.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "cfa21e72b00b00b7",
-        "c20c312f336e3912"
+        "c707b436954f046e",
+        "8095614bd5598970",
+        "89098a01622f76f2",
+        "d22d4686bf6fc671",
+        "0edcecb01f05cbe1",
+        "0632f52fff373517"
       ],
       "articles": [
         {
-          "title": "Kredit Macet Jadi Biang Kerok Laba Pindar Tertekan 14,14% YoY - Bisnis.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlZtajRyZ3U4SXJYTG5UTDhPb1NiZnhwRkpFdUVlREFESFRKUDh5bmYxLXMtVHdOQ0VHcnZVa09SVnRYV0I3TjQ3X185V1Uyb1MwRkFCZDUxRHhicWtyRU9aSFlrU3FwbXl1WVVlMHpvQldLMjY2ZzlPOGw3eXVLZlcwNlMzQUI3NUoxRHZPMXY0RWZhaVhCVlRzaXEtRVpfb3RpSW5CamVhZ1JHWmxGejVURDY?oc=5"
+          "title": "42 Persen Korban Pinjol Berprofesi Guru, DPR Usul Koperasi Sekolah Dihidupkan Kembali - TVRI News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVFHQzlHUE83dHFWS09RVG03SlQybFNwZHFHd1RKY3FWblFOWFlIN3RFcUFicmxFVnowTGtKY1dUZjd4ZnVGcmw2T2ZicDQ4WS15Nk5NWEdfWVU0dHBweU45bHFKaUtLb25WSEFPV0FIclZPRzhJeExLenZ3QkVpb3JwQURaWXU2NzBMVWRCc1BsZm12bTM4LWVfYkhxeXZIZGJ1bEEyeGF1YW9jTnd0SEJhY2xWeW9mMjVHb2tLQ2Y3OTR3RU9GYQ?oc=5"
         },
         {
-          "title": "Kredit Macet Tembus 5,36 Persen, Laba Pindar Tertekan - Harian Jogja",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWZTQ0tGQkhsT2pNRjVPeGlXUHhCMTR6R083N3RZRWxDWUktRVFHRExVWG5LZjAzT2ItQS1uOEJzaUhreWY2ZDhrd1hVQ0tXY2R0S0hhd05JQWdsY1BIQmNrMXpvN2s4Nzc4OU0xNE9kdERjMnRSWVo0VDBZWFBqZHJfMzhQd25zdFZVUkRPM0lVNTM0Ymc?oc=5"
+          "title": "42 Persen Masyarakat Terjerat Pinjol Berprofesi Guru, DPR Minta Solusi - Harian Jogja",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJxMGFDc2hqcmVHbXFGV3BfakR6enhia0lxUXdLdThCMDNPaTE4YWFXejVuUm51NXNyUDVYM1ZFY2dXbXJIbGd3U3g3ODlHMnFjYXpGUEM5WnFVdXJoYzRwbDJ3ZWoxanMtczlDajJzcWM4M0MtY0dyeEtOdFNRQm9kdDhrM253akF5cWtjbDR4bWpMVTgtcFFGQWNmY3RJTW1JZGRpcDhhZTE1?oc=5"
+        },
+        {
+          "title": "42 Persen Masyarakat Terjerat Pinjol Berprofesi Guru, DPR Soroti Kesejahteraan - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzE0bHRWejBwd0s3dkJGczcxZFlPeXFCNFQ0UFd4MWl6ckVONk0yOFRNYnhLSHZORU43MEJ2eGR3ekdPRXhBWUY5QnpUc1kxakc4WFBvY251S28wTzZDdDJ4Y0hXQ1RTNDFaNGM2aUhrOVEtVEZuWVhqNDA1Z0tVNjExVHUzeUR2RVR5cjlKWE9vMXJfWkRKd3owZEJFTy1iZTlVVQ?oc=5"
+        },
+        {
+          "title": "Banyak Guru Terjerat Pinjol, DPR Soroti Soal Kesejahteraan - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjdVUkp5bndBMHlmREhaWTNCYUNKM2JaSTZGYmJ6R3dIVFNQdUJDYUw3NFZTU3l4TDIyUm1CcUVjUU50bjZlUk9oMHI3WW9GSVlMTnRjUVVNdDJCWTB5QTAxdXFHLTlGZ1NPZV9jQlZuOWgyN25BVmdXQ0paSzBQT1NiZWNiNjY2dnpMY0Z3dHdZY2xRaFFhOENRU0w3TGlhVFNj?oc=5"
+        },
+        {
+          "title": "Banyak Guru Terjerat Pinjol, Pemerintah Diminta Segera Cari Solusi - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDUxbmhUeU5QUFVyYy0zckZoMlIzZDFXb29nbjZQcEdsZlRTTHpnTGx1a2ZLbXE0TlhYb3R2UlRNU0dDQWtFSlVCRjdiUXdYVVFEaVZTTFk1R1FCX2I5UXl6YWtZZjFFOWpUNWxKQ2hsV3NQeEQwUlFKR0Jkd2JFdExaWDBUSFU0cnhocnBwa3NNcUN0UTN6YmlnWGpkWEZQRW9abkluak96Si0wY1FURTIzUVZ2MklBeVE?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 6,
+      "veracity": "debunked",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -470,37 +301,76 @@
         "mentionCount": 0,
         "negativeShare": 0.0,
         "platforms": []
-      }
+      },
+      "demotedReason": "debunked"
+    },
+    {
+      "id": "llm-def0eb40f02d",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Anggia Erma Rini",
+        "PKB"
+      ],
+      "headline": "Anggia Erma Rini PKB Turun Tangan Bantu Guru di Blitar Terjerat Pinjol - FPKB DPR RI",
+      "headlineZh": "议员介入救助勿里达教师",
+      "summaryZh": "议员Anggia Erma Rini介入帮助勿里达陷入网贷的教师，属个案介入。",
+      "rationale": "议员介入个案属事件",
+      "independentSourceCount": 1,
+      "domains": [
+        "fraksipkb.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "514964a1ec107320"
+      ],
+      "articles": [
+        {
+          "title": "Anggia Erma Rini PKB Turun Tangan Bantu Guru di Blitar Terjerat Pinjol - FPKB DPR RI",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEFVMHNGa1hYenlLZURud2FQN3JZZWp2dGFQUll3bWZObFFZS0RqWlM2XzZTZk11TkhBdUkxMy0tVThrbk9EMjJXcXlmb2pndmQwY2tYZ1pranRubGRHdlFUd2NHdjFVY1hpT0JEY2M4YVZ5V0o1aUlpS0tINnVpdjlJS0V5UHd0Y1JGVWxKeUU2R1BHZlhJSFBmcUFiR0pvM0FjQTc2S0lxdWZN?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "debunked",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      },
+      "demotedReason": "debunked"
     }
   ],
   "coverage": {
     "successfulChannels": [
       "google_news",
       "media_rss",
+      "google_trends",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "gdelt": "HTTP Error 429: Too Many Requests",
-      "google_trends": "The request failed: Google returned a response with code 429",
+      "gdelt": "'timeline'",
       "kaskus": "Collector ran successfully but found no relevant records.",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 68,
-    "socialItemCount48h": 22
+    "articleCount48h": 114,
+    "socialItemCount48h": 54
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 525,
-    "classifiedCount": 149,
-    "irrelevantDropped": 91,
+    "inputCount": 513,
+    "classifiedCount": 177,
+    "irrelevantDropped": 63,
     "model": "deepseek-chat",
-    "fallbackCount": 285,
+    "fallbackCount": 273,
     "labelCounts": {
-      "NEG": 86,
-      "MIX": 36,
-      "POS": 27
+      "NEG": 84,
+      "MIX": 55,
+      "POS": 38
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
