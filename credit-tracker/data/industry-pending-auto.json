@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "preparedAt": "2026-12-01",
+ "preparedAt": "2026-12-08",
  "status": "pending-owner-review",
  "generatedBy": "credit-tracker/build_industry_pending.py（云端月度）",
  "dashboardLastPeriod": "2026.09",
@@ -9,7 +9,7 @@
   "seki": {
    "source": "BI SEKI I.4",
    "sourceUrl": "https://www.bi.go.id/SEKI/tabel/TABEL1_4.xls",
-   "latest": "2026.09",
+   "latest": "2026.10",
    "calibratedAgainst": {
     "period": "2026.05",
     "bankVeh": 128846,
@@ -18,8 +18,8 @@
   },
   "rdkb": {
    "source": "OJK RDKB 月度新闻稿",
-   "sourceUrl": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx",
-   "dataMonth": "2026.09"
+   "sourceUrl": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+   "dataMonth": "2026.10"
   }
  },
  "fieldProvenance": {
@@ -31,5 +31,17 @@
   "mfBNPL": "OJK RDKB · pembiayaan BNPL oleh Perusahaan Pembiayaan (SLIK)",
   "mf2W/mf4W/mfMP": "RDKB 不拆，留 null 待补（OJK SLP Excel 冻结于 2025.12）"
  },
- "rows": {}
+ "rows": {
+  "2026.10": {
+   "bankVeh": 123532,
+   "bankOth": 1444719,
+   "bankMP": null,
+   "p2p": 106160,
+   "bankBNPL": 32130,
+   "mfBNPL": 13640,
+   "_lpbbtiTWP90": 5.93,
+   "_mfBnplNPF": 3.23,
+   "_ojkSource": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx"
+  }
+ }
 }
