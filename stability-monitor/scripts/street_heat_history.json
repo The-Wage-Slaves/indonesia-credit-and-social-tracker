@@ -1507,5 +1507,93 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "version": 3,
+    "heat": 42.6,
+    "suggested_score": 59,
+    "opposition": {
+      "status": "ok",
+      "rate": 28.6,
+      "detail": "250条中政治条目196条(浓度78%)，反对56/中性111/支持29 → 总反对率 28.6%（分侧: 民间YouTube 28% · 论坛Kaskus 58% · 媒体RSS 24%）"
+    },
+    "sources": {
+      "trends": {
+        "status": "ok",
+        "heat": 50.0,
+        "raw": {
+          "ratio_street": 0.7608695652173911,
+          "ratio_anger": 1.237861326279993,
+          "per_kw": {
+            "demo hari ini": 5,
+            "demonstrasi": 3,
+            "unjuk rasa": 2,
+            "BBM naik": 0,
+            "aksi massa": 0,
+            "korupsi": 37,
+            "kejaksaan": 24,
+            "Indonesia gelap": 1,
+            "turunkan presiden": 0,
+            "krisis": 10
+          }
+        }
+      },
+      "kaskus": {
+        "status": "ok",
+        "heat": 55.2,
+        "raw": {
+          "n_threads": 25,
+          "n_hits": 7,
+          "share": 27.605179059730506,
+          "examples": [
+            "Baby Boomers Makin Nggak Laku di Politik, Gibran Berpeluang Besar di 2029",
+            "Sosiologi Kekerasan: Demo Berujung Kerusuhan Mahasiswa Papua di Kendari",
+            "Mencengangkan! Prabowo ungkap Temuan Cadangan SDA Tambang senilai Rp 9.205,9 tri",
+            "Kasus MBG: Kena Prank, SPPG di Cirebon Dapat Pasokan 90 Kg Daging Babi",
+            "Ekonomi Tumbuh, Kemiskinan Naik: Ini Sorotan Prabowo!"
+          ]
+        }
+      },
+      "youtube": {
+        "status": "ok",
+        "heat": 45.0,
+        "raw": {
+          "n_searched": 141,
+          "n_big": 18
+        }
+      },
+      "gdelt_vol": {
+        "status": "fail",
+        "heat": null,
+        "raw": {}
+      },
+      "gdelt_tone": {
+        "status": "ok",
+        "heat": 32.3,
+        "raw": {
+          "avg_tone7": -1.2333142857142858
+        }
+      },
+      "rss": {
+        "status": "ok",
+        "heat": 24.9,
+        "raw": {
+          "total": 442,
+          "matched": 11,
+          "share": 2.48868778280543,
+          "examples": [
+            "[BBC Indonesia] Menelisik pemantik kerusuhan setelah kematian siswi SMA di Malang - 'Ada luka ko",
+            "[CNN Indonesia Nasional] 25 Warga Sulsel Tewas dalam Kerusuhan di Papua, 1.000 Orang Dievakuasi",
+            "[CNN Indonesia Nasional] 3.489 Warga Tinggalkan Wamena Usai Kerusuhan Awal Desember",
+            "[CNN Indonesia Nasional] Polisi Tetapkan 17 Tersangka Terkait Kerusuhan di Kendari dan Papua",
+            "[CNN Indonesia Nasional] Polisi Usut Aktor Intelektual dan Kaitan Makar di Ricuh 10 November DIY"
+          ],
+          "dead_feeds": [
+            "Fintech News Singapore"
+          ]
+        }
+      }
+    }
   }
 ]
