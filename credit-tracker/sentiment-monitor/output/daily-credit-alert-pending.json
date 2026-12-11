@@ -1,74 +1,87 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-10",
-  "level": "high_pending",
+  "date": "2026-12-11",
+  "level": "normal",
   "signals": {
-    "newsDailyVolumeRisk": 73.3,
-    "socialDailyVolumeRisk": 29.8,
-    "negativeSocialShare": 27.0,
+    "newsDailyVolumeRisk": 53.5,
+    "socialDailyVolumeRisk": 33.8,
+    "negativeSocialShare": 35.8,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=41; prior-7d median=18.0; robust z=1.55",
-    "socialVolume": "today=15; prior-7d median=39.0; robust z=-1.35"
+    "newsVolume": "today=33; prior-7d median=25.0; robust z=0.23",
+    "socialVolume": "today=18; prior-7d median=34.0; robust z=-1.08"
   },
   "verifiedRedEvents": [],
-  "highRiskPendingEvents": [
+  "highRiskPendingEvents": [],
+  "lowEvidenceLeads": [
     {
-      "id": "llm-f44d9a92b742",
+      "id": "llm-4fde9bf05eb3",
       "eventType": "regulatory_action",
-      "severity": 0.75,
+      "severity": 0.55,
       "entities": [
-        "Menko PM Muhaimin Iskandar",
-        "Pemerintah Indonesia"
+        "DPR RI",
+        "PKB",
+        "Cak Imin",
+        "OJK"
       ],
-      "headline": "Cak Imin Ungkap Langkah Konkret Setop Pinjol: Legal dan Ilegal Sangat Menyiksa - Konteks.co.id - Konteks.co.id",
-      "headlineZh": "印尼政府称将出台具体措施叫停网贷",
-      "summaryZh": "经济统筹部长Muhaimin Iskandar公开表示政府正筹备具体步骤叫停线上借贷（合法与非法均被指折磨民众），属内阁级政策信号，值得留痕。",
-      "rationale": "部长级公开表态要叫停网贷，属政策信号事件",
-      "independentSourceCount": 4,
+      "headline": "Cak Imin Ajak Dudung sampai OJK Rapatkan Wacana Setop Pinjol - CNN Indonesia",
+      "headlineZh": "PKB推动叫停网贷讨论",
+      "summaryZh": "副议长Cak Imin及PKB议员在多个场合呼吁叫停合法与非法网贷，并推动OJK等跨部门讨论，属政治喊话，总统府未确认具体措施。",
+      "rationale": "议员公开表态推动叫停网贷，非总统府确认",
+      "independentSourceCount": 11,
       "domains": [
+        "ayobandung.com",
+        "berita.liputan6.com",
         "cnnindonesia.com",
-        "kakinews.id",
-        "konteks.co.id",
-        "temanews.id"
+        "fraksipkb.com",
+        "integritasnews.com",
+        "kakinews.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "068262305e99b270",
+        "84064c4a91861ef0",
         "76c4d50955152302",
-        "99b272c33295cdeb",
-        "b9f1d6a38da8a00e",
-        "ceb6c1c9fabfb869",
-        "4e827390479d692c"
+        "136cd2d77fb95ffa",
+        "622d89d2047e253e",
+        "941e3f1ece170462",
+        "a302054976ba2913",
+        "dfd5dcd51a266acc",
+        "8dcd1f4845d666de",
+        "79ea90ac26785ada",
+        "286d9b61229fa039",
+        "6362225be5152411",
+        "091dfe5a42f29731"
       ],
       "articles": [
+        {
+          "title": "Cak Imin Ajak Dudung sampai OJK Rapatkan Wacana Setop Pinjol - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDg0MHFNbEhSRzljT0ZmV1hlVThvWWNrS0dSRG9JZzUzQjBZN0VSbllMSV9Sb2wxdkVJS2RrMWNRYWhxT1k1MlJGMXhrOW1ibWNZV3JESnBhakNUWHllNldHZWhQUlNnajRRM2E4M1pfTENVV1FnTUVsT3hwbE1wRGJkdmExMlhVQ2FMeUhWUjdrUXY1bEtIcVFhMndlMTFraUFfcUdvOHdkdEE5TmN0WDFsRjZYZld1dW80ajRLU3dxZ9IBxwFBVV95cUxQNm1yVnFJUEJxWjhwS21iYm9kR05NLTlqd3RSWDBkaDBDNDhnblJqU2p3SklrejZySEEyR3lsYVNRckVUNVZ4cGVCZlNGdlROQzd3RTBpSTRvWFAySXVoeV9Zd09NemdfN0VHTVI3Mm9nMkxqQ0tMUGJvOXBoNVVRN2RxYkg4ay1Ub2dmcHRyeExvQzctQjFEQUJSTXY5ek5IRmJxdDRybU5TNFM0Z2VIT3psMTg2ZUp3dW9lMFQ2Q2tKTFN5UFZj?oc=5"
+        },
+        {
+          "title": "Cak Imin Desak Pinjol Legal dan Ilegal Dihentikan, Utang Tembus Rp106 Triliun - Radar Surabaya Bisnis",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmFPbDFGSFhFMjZKVlhCZEE3d2gxOVEwS3pkLXV3MkhkRlZDV19ybzVPcTJmdU5ZWktGTVZHWlJxb1ZNOERBUU1LRkYwMmVSOTdCTk9MOVloWWhBMmNrMmJrZ1I3Um1SWjdOSFY2dnlxM3loZHRkbU1LQ0pSRlN3bnlFLUQxcUFJTDVzWkVpRGFhVVdPYzQ5X0xWWXl5M3ptVWNkRHRZUkI4QnJFcHhFVEVicW5zQ2VKTlFUNWtYblVLdU5DM1NhVzRuWTZHMjRpaEJSRFlHZXFHaTduNFdBekpROTnSAeQBQVVfeXFMTUphT2wxRkhYRTI2SlZYQmRBN3doMTlRMEt6ZC11dzJIZEZWQ1dfcm81T3EyZnVOWVpLRk1WR1pScW9WTThEQVFNS0ZGMDJlUjk3Qk5PTDlZaFloQTJjazJia2dSN1JtUlo3TkhWNnZ5cTN5aGR0ZG1NS0NKUkZTd255RS1EMXFBSUw1c1pFaURhYVVXT2M0OV9MVll5eTN6bVVjZER0WVJCOEJyRXB4RVRFYnFuc0NlSk5RVDVrWG5VS3VOQzNTYVc0blk2RzI0aWhCUkRZR2VxR2k3bjRXQXpKUTk5?oc=5"
+        },
         {
           "title": "Cak Imin Ungkap Langkah Konkret Setop Pinjol: Legal dan Ilegal Sangat Menyiksa - Konteks.co.id - Konteks.co.id",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy1veG1PTTNNalJkdnMzX2E0SEFWWXdrS0tFNmF2a0RJWWtjU2JyV2p0MjFrSG5ZQnlUODF0ZzcwRXM1NFJvSW91SnBxQnQ3amdEdE81MFdsdERRNndHY09QbmJtdU9MU21VUV85c1A4ajdIdFppcnFITFpHWXhaQWFtZ0tUMGVNd2dTVzFqWFZpcjJUMy0zRlZpNHBidGY4VkNjZlVqMm5WcndxbTdZUGNpaEFkQmxhakl2dUExTdIBxAFBVV95cUxQN1ZsQjU5WWlKc3M3UDBxY2RhdGdXeU84ak53Tk1DdkpITGNsQ0hyMlVLcHpvNXgxdVoxclRONDA5RWFiYnJNTzh4U2E0bkFjdHBteHZuOURpbl9LY1NRaVVDYVk2MXQxZEE2UThXY19kbEx1S2lGTnRSNldLbVo3WlAxYmROZ0t2ZGF4SWpWQVI2M1ptZjF3MmxzdTRhZGlCTHVCSW94NXhUejJaNHRDWDBodG9kTnRrWUl3SmxQeE9feFh6?oc=5"
         },
         {
-          "title": "Menko Imin: Pemerintah Siapkan Langkah Konkret Setop Pinjol",
-          "link": "https://www.cnnindonesia.com/nasional/20261210103413-20-1437105/menko-imin-pemerintah-siapkan-langkah-konkret-setop-pinjol"
-        },
-        {
-          "title": "Menko PM Muhaimin Iskandar Dorong Penanganan Pinjol Lewat Sinergi Lintas Sektor – Kalimantan Kita - kakinews.id",
+          "title": "Menko PM Muhaimin Iskandar Dorong Penanganan Pinjol Lewat Sinergi Lintas Sektor – Kalimantan Kita - Kaki News",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFlWVZvNmZ6dGRHSWJnT3JuUEl5LXlXZHp4Z3BaYWRKVmh4ekVobER4QmZyUzZWeVhobU9idmlGRC10RTg4bzJtMW9EZ1c2cWJ1cmtvVzZDX3I0VjNWd25rQWlYMUlKczV0OTRCeTVHYVRWWkhsaDF5Sk01Rkk5R0xjMTF6QWxJYmN3YjhWeEJ4MWdxWmxvSXhWU3hBR3g0Tmc?oc=5"
         },
         {
-          "title": "H. Tarya Witarsa Dukung Gus Muhaimin: Penataan Pinjol Harus Berpihak kepada Masyarakat, Jangan Biarkan Rakyat Terjerat Utang - TemaNews",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa2hpdkF2eUlRVGJIS3lFSnY2MTdBRzFHLXRNcVN0NEZYTEh6VjNMdERuUHhVXzdPdkdzMXZXbEU5NXRySGZhdmtwS1g0cHFaSTVKQkt4V1UwSTVjSFE0UEMtWlZNUjFhb3Y2cFB1SGZqTjY4c0VqVTh6OFI3b0RvSXhPd3RtZnVtbnZTS3FnOUhZelZUTE5HZENjWENWVmo2TTJqTDlkZzJQelJ3a09FMDFrVnpNOU9PUm5VdThxUEJyRnljZFJqSXRURXpTUU1YQk01clBiSl9rU09Nemc?oc=5"
-        },
-        {
-          "title": "Menko Imin: Pemerintah Siapkan Langkah Konkret Setop Pinjol - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDZ4dTNDVHdkdk5nazk2MXdrTmR5WG1lamExcGctTFlUeVVHWEJmTGxxVm5mNkl0TzlPdXRiV1VLZ2UxclBldW0tUDFnVFpRVXB3SkVyTjM4OTdjTnIydEQ4QUV0bE9UVC12UUJrUkVYR21pU090VzlxdWttMWVpRHJXQnZwTjBvX21jeHhzUTc2VXI0dlUtX3dQZTdONnM0cmlTdFVmdmNLbTlOU2hBR3lBN2VocEFtellRQXhsQdIBxAFBVV95cUxNaFBUUTVfdE1mVnQza2hMWXBCX0FLaXduNlRYWkNVd0hNMHdvNTNxT0RYMVNfRTNQZktIcERXMThtX1VzbkxuUjhkRFN4dTZ4U0U1eXRNMW5mdEhHbXVYYnlGZG1wbXBvYVRPYVl5a2V6U3J0MU9oMTVQTXB0cVJrYmJmM0lMcXdRZmVJSW5YdFpFTlNHLXJMOU9tRWNwTzI5STNsVzktVnFzQ3hhUFpIV2JrZDhycnpqdVNpSUhPVFdidGI5?oc=5"
+          "title": "Legislator PKB Bawa Pesan Hapus Pinjol dalam Pemilihan Wapres - Liputan6.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkoxMFdmbVdIZmxJZHVvOXlJeGJiRVZDWkNEV3NNM0F1ZFZnZmdfaWZsYkg2MjA5TENHTU1BUmpwejZNYTduNFdGalZXV3hBT0tobHdEb1ZwNzhTOXh3cjk5eWliNlJxaTlhTnIxVEtHQ1I0Snh4eEFOMmhZM3NEbmtNZmc4eGU1dEZJTVJnaEV4RXI1ejZ1cmhidW1hbDZqMkZtbTN0OGJHTzkzZjM3cUJ30gGjAUFVX3lxTFBoN3JUUGtqSndPZEVyVW1HQk02OTFuSlA5M1hXcmtraktETjlDOVZrTi1KbUJUcHY0Y19RRjVHUFUtM25LNnJnWUhPSjM0aWdLVGs1RExkZWpoaXNScDZ1VW9ucVYwQ3pqTWlRODd2NExjYlFHS0VITG83VVY0MmRzT0F5amNHUlFPTUlOaEs0WUxVZVozNExkcF9Xc3JhaHB3X0U?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 5,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 13,
+      "veracity": "unverified",
       "watchedEntity": true,
       "machineClassified": true,
       "social": {
@@ -79,34 +92,35 @@
       }
     },
     {
-      "id": "llm-f740b24bf996",
+      "id": "llm-cab9df899cf3",
       "eventType": "regulatory_action",
-      "severity": 0.75,
+      "severity": 0.3,
       "entities": [
-        "OJK"
+        "FPKB DPRD Jatim",
+        "DPRD Jawa Timur"
       ],
-      "headline": "Kredit Macet Pinjol Tembus 5,93 Persen, OJK Batasi Kegiatan Usaha - Media Fakta",
-      "headlineZh": "OJK限制3家网贷平台业务并处罚",
-      "summaryZh": "因不良率达5.93%，OJK对三家网贷平台采取限制业务活动措施并要求提交整改计划，属监管处罚介入。",
-      "rationale": "监管对持牌平台限制业务，属监管事件",
+      "headline": "5.173 Aduan Pinjol Ilegal di Jatim, FPKB DPRD Gelar Forum Kebijakan - Liputan Jatim",
+      "headlineZh": "东爪哇议会论坛议网贷投诉",
+      "summaryZh": "东爪哇记录5173起非法网贷投诉，FPKB DPRD Jatim召开政策论坛并推动地方银行提供替代融资。",
+      "rationale": "地方议会召开政策论坛，属常规政策讨论",
       "independentSourceCount": 2,
       "domains": [
-        "mediafakta.id",
-        "money.kompas.com"
+        "jatim.antaranews.com",
+        "liputanjatim.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "d4810a7d37b9a8e7",
-        "ac3a0be72ff9b31e"
+        "6e71e441208ee892",
+        "5be73c985486164e"
       ],
       "articles": [
         {
-          "title": "Kredit Macet Pinjol Tembus 5,93 Persen, OJK Batasi Kegiatan Usaha - Media Fakta",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczdMcXhmZ2FDWVV5aWpKR1JYdHdaeXE2Ukg5MjlaZG9sYWw2Nkd2YmRqSnU0VEZfTHVCR01sWjdwUFB4dzdMUVlORkh5RGwzc1Z3Qk9hd05pa2FLVjY4ejlFdThERTBBSXpyQ0lZbUwwaDlBTlVuVnNSd0ZCUUFHUTJEZ2h1U0lnS1M1bEJoRjJPWE5j?oc=5"
+          "title": "5.173 Aduan Pinjol Ilegal di Jatim, FPKB DPRD Gelar Forum Kebijakan - Liputan Jatim",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSy1fLTRwM1FSS051Z2s4R0tSMWZINTdTT3NGazVGSjZQQTRkckJhano5TlNoWEsxLXF1MkJ0WG9TYWpFa1JSQm5qU1JuWk1aTlF1cjZKS2hOZFNxU3VneWpoa3Zqb1dIdkJrNGxmVUdOT1hyMDJNRWhSeDNCSGNicHNiQUlLLXlZN1h1dEFYdzNGY0pTWWEycjFfT2VTZw?oc=5"
         },
         {
-          "title": "Foto : Kredit Macet Pinjol Naik Jadi 5,93 Persen, OJK Beri Sanksi 3 Penyelenggara Halaman 1 - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3o2dThzdGh1U0JDZGxuZnhvVV9WYkd4aWdycERHM1ZwUFFVdGhWQTNUVVhxRmpROGNLVU1SeHNQM2pFN3FidExYaGxqaFN3TkVGVUVVVGcwVFl0NGlWMEwxVWNCMlFIQ1BUeWNwNFozRXFON0tVUlNnZW1HcVJFQVh0eElQUWtUeVl2cHV6Y1lleWVWMHRnUV9ZT0RWcDljUGVJN1c5LVpoQnlKVmlrWVRiQk92ZWdEZzJITXJhRjEyYXAzdGVhX2ViUQ?oc=5"
+          "title": "FPKB DPRD Jatim dorong bank daerah tangkal jeratan pinjol - Antara News jatim",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelYtOFYtYzJvT3ZQb3p2X001Sm5RNnAwVGU1Ym04ZlhIQTJfTldoX1RpV2xjNWlrRUptMlI3Q05ObWYzYllMdUo2bjVFX000OFlZR2hpaTRydzBHTndpbmxWVFAtVWltQ2VWOFhsSWRQTHBuZ1JndWU4RnRrLVlfMHE5VTdFLWxqRDc2WFNBRTVPM0VNY25OQk9uSnhEb3JhWDdN0gGoAUFVX3lxTE9Mai02cDRPUFBIWW5ua0ZOYmsxZlhjTGFKV2RlcURaRDhyeGtWQWZ1T05wSk9ETVpvTnlNZmktWm8zMjY1eFhoMk83MkFnbHNZX2xzWXhkb0NoR3huMkoySVNYOURtd1A5NzRmSzV5czc0NlIteFJISlRob19XZ3RSNkxVZnV3SE5WYk5PV2F4TkVRRWpfVjNCUW1WZ3RfNXpweldkaFdWbQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 2,
@@ -119,36 +133,36 @@
         "negativeShare": 0.0,
         "platforms": []
       }
-    }
-  ],
-  "lowEvidenceLeads": [
+    },
     {
-      "id": "llm-0e6f0ca1bbcb",
+      "id": "llm-bdbe8808411a",
       "eventType": "credit_quality_stress",
       "severity": 0.55,
       "entities": [
         "OJK",
         "Pindar industry"
       ],
-      "headline": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat, TWP90 Sentuh 5,93 Persen - Inforiau",
-      "headlineZh": "网贷不良率升至5.93%，逾期翻倍",
-      "summaryZh": "OJK数据显示网贷TWP90不良率升至5.93%，逾期规模翻倍、行业未偿余额达106万亿盾，反映资产质量承压。",
-      "rationale": "官方数据确认的资产质量恶化，属事件",
-      "independentSourceCount": 4,
+      "headline": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat ke 5,93 Persen, Utang Tembus Rp106,16 Triliun - Stabilitas.id",
+      "headlineZh": "网贷不良率翻倍至5.93%",
+      "summaryZh": "线上借贷TWP90不良率翻倍至5.93%，行业未偿余额达106.16万亿盾，资产质量明显承压。",
+      "rationale": "官方不良率数据，资产质量承压",
+      "independentSourceCount": 3,
       "domains": [
         "id.mashable.com",
-        "idnfinancials.com",
         "inforiau.co",
-        "pluang.com"
+        "stabilitas.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "3ce85745c1288836",
         "112b493c6077e7c3",
-        "c06ece2ed387b268",
-        "e7a4b710070c968e",
-        "2d29e3bf789e44a3"
+        "c06ece2ed387b268"
       ],
       "articles": [
+        {
+          "title": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat ke 5,93 Persen, Utang Tembus Rp106,16 Triliun - Stabilitas.id",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTh0ZjU1b0s0QnpSZVRtM1IzcFRZRDFNYklhbHU4UHJrOHpEMThFZ21lbmJZYTE0TW1KYmZJYmRsYW4xN0dqWlJ6NHMwaHlKRmZGbm93aThBMWZ5ZWdUX1c0RFJ4bTlUV2p1UFhFdTlVVUEwSEdxNm1NRzRESFNWcVpZVVRSLWhnN1V6M09DaHRwc05wU09ZS2FDRkVNVFRiME5UempBR0l0c2o2NU1qaHpB?oc=5"
+        },
         {
           "title": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat, TWP90 Sentuh 5,93 Persen - Inforiau",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDlhblhBZDc4UWdJWl9qbTcybmRpTXg3V2ZIcnRSSm81VDdZajhlNzducUV1R2l3SHl2b2tPZ00yZlIwZmFaZlB6R3pueVkyZmZVRDFha1lIQUpfNjFNZ013T0c0emMtZGdEaVJ6aG9mQXNsZkdtQVZ1ZS1MZFBSN3Y0b3o2ZERBb08zSEt1Wm04cFZXVVcyRXZHeHc?oc=5"
@@ -156,17 +170,9 @@
         {
           "title": "Gagal Bayar Pinjol Tembus Rp106 Triliun, Sudah Saatnya Indonesia Menutup Industri Pinjaman Online? - Mashable Indonesia",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVRVUlNySTRNc1BRazZ2cUhJeFNmVVlwUFlqc2hjdy1PcVNzZlRNd3ZUd0dvd09ISW15RXQ2SDdidk40YjNpMFo3SFExRUIyMktoX3UxQ21JamhyZ2MxSWQwU041dFM0U1E1OFd5MDJQbzZWRGRfczV4RHBBRlhRcFBiamhzRlhjQ05JTUhDSE5JOWtJUHNfVTVpT2diQ3NZZl9KYlRUSGtzdnVJMHNPZjJLc3o1Y1dZQ0JyamF0SDBFcWk2VWhBWlJhaw?oc=5"
-        },
-        {
-          "title": "Gagal bayar pinjol naik 2 kali lipat, utang tembus Rp106,16 triliun - IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0FGSkw0ZGVIcVFTb3hXZDhJdnlSRzlGdURJWEVoUi1rTkFKU1NXRmRHQVVhRE9hak8xZzEyZWpjRmhiYVBIRWIyTTFxbVZNLWlCeXp4Z2dsLWhwSDI4bkdPQ2FvdUt0Uk96Q3RUUDdsQXljSTdmdWM5UE8zSFhMTHd0N2FhNWxDNzc4NEFmODZpaFdkV0hoSHhfNURaR0lob2g3UGk0TTBBcG5xQ3M0?oc=5"
-        },
-        {
-          "title": "Rasio gagal bayar pinjol naik ke 5,93% pada Okt... - Pluang",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc19DdlFqaUxlcUJMNEtsd3U0RGNxejlHcWRHQkFLcXU5akFFUXA5NmEtdE5pMEoyVGF5TElVY2J6eW1lSnRiWXE5ZGZBTUJKYjFmUHpLdkxYbDZzcGFKeTBBU0d2N3d4WnJxZWpqd0NyVVMtQUM3d1ZwNTdmdWk4SkswSFdpU3VhZXc?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 4,
+      "bodyBackedSourceCount": 3,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -178,66 +184,28 @@
       }
     },
     {
-      "id": "llm-3f090f798e11",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
+      "id": "llm-5e5536c04877",
+      "eventType": "industry_update",
+      "severity": 0.3,
       "entities": [
-        "OJK",
-        "Satgas PASTI"
+        "AFPI"
       ],
-      "headline": "OJK Blokir 1.529 Entitas Keuangan Ilegal sampai November 2026, Pinjol Terbanyak - Databoks",
-      "headlineZh": "OJK封堵1529个非法金融实体",
-      "summaryZh": "OJK截至2026年11月封堵1529个非法金融实体，其中网贷最多，属监管执法行动，影响局部。",
-      "rationale": "监管封堵非法实体，属监管事件",
+      "headline": "AFPI Catat 35.917 Debt Collector Tersertifikasi, Penagihan Pindar Tetap Disorot - Katadata.co.id",
+      "headlineZh": "AFPI认证3.5万催收员",
+      "summaryZh": "AFPI称已有35917名催收员获认证，但Pindar催收行为仍受关注，属行业常规披露。",
+      "rationale": "行业协会常规数据披露",
       "independentSourceCount": 1,
       "domains": [
-        "databoks.katadata.co.id"
+        "katadata.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "87b29bd724e5ebd9"
+        "bcda69cf77dcea3c"
       ],
       "articles": [
         {
-          "title": "OJK Blokir 1.529 Entitas Keuangan Ilegal sampai November 2026, Pinjol Terbanyak - Databoks",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb1lGaGdhaWdLajdEVEh6b2FUdmdzRDAwbEJHSmVHRWtYRndienRkTkZta2NZRlVSeVZkVFVyVGlYck93TWN6akdmSzR4WktBNkg1bzllbGEwQm5IWlM4RTlCWXpCUEVuTklrUWpfdUkyRHQ5aDFYcm01YVVCX3c2UDEyRV9CeE5aTzQ4LWd1b3REZElDU2o1dzN1RE1rMmJTREcwYUt1U0VVOGJMLXB0R2M5NDYtb1Q2UFIxZG9yME44MmtNT0xEXzZvRDdqTzNnWXFkcVhkRUdRQQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9839a5ff3a84",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [
-        "Polri",
-        "Kominfo"
-      ],
-      "headline": "Polri dan Kominfo Jalin Kerjasama Telusuri Ilegal Akses Sindikat Pinjol - Tribratanews",
-      "headlineZh": "警方与通信部合作追查非法网贷集团",
-      "summaryZh": "印尼国家警察与通信部建立合作，追查非法网贷辛迪加的非法访问渠道，属执法行动，影响局部。",
-      "rationale": "执法机构联合追查非法网贷，属事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "b68187e5c45a0775"
-      ],
-      "articles": [
-        {
-          "title": "Polri dan Kominfo Jalin Kerjasama Telusuri Ilegal Akses Sindikat Pinjol - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVF9ocGFvZ2VLWkxXN0JzV2lOQm5zSENRXzIteHd0NVFmdUVDa1hVaWU2VEl1Y0hFTU9EaEF2ZWlKSHJVV0JsNFJoQUNrUVYtaHd2VmkzLTYzT2JFSUl1dWJNcWU2UU1kUGw5OGZFZnFBOERIM0pVTjhfRENHeUwyS3dwZXNVMG9pNUJSUHFqMmZzMTQ3bk5STTFjM2hoZHJORE5mTW1aeldvLXlrQ1BaM1l3?oc=5"
+          "title": "AFPI Catat 35.917 Debt Collector Tersertifikasi, Penagihan Pindar Tetap Disorot - Katadata.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYll0S2RESVFZai1MVnVVWm1Namw3RU5kNUcyWF9EZEh4T3Z5dWRLVkpvMWNRSGk4WDVwRVBkR1NvWnYzbkZMS0xtWVcyUUdrbGRqVmczdlVTRXY0alJNa1dLNUhTTlRIbG5aNkhpNjRTNHZSUENpcHdLRUdUcHQxQTJXQk5od0NDQUlWYm1KUzNlRjNwTG1QM0lDM3FveW5veVhhMlhyZDNQSWxDSlZkdHZPaEFIZE9qWGVrYUVyb0RnenhocEZNQjh30gHPAUFVX3lxTE5tVjhzdVU1WHRScDhfOVFqWFVmQVFKZlV5Y3NYM1FJal9kNDhYM0ZMOFpLNXhManlHeXhvWXdxNUdkYTl2QllacVlETXhDdGt2eGQweWxUVTlNY0FxS3dyeGVveVF0N3NrQUFvd05pNFF0YkRWb0ZVZDU3c0hKc3pFNlZXMzFITF9LZkp2U3Y5aS1NSGVJeXJSeGhkcERTRmN6OWxmMGZwX21EQVVaaUM2YzU1bU14LWpQZk9CWmdMZ0xETUlHSnljZjNRazVOcw?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -257,8 +225,8 @@
     "method": "deepseek_credit_event_v1",
     "status": "ok",
     "candidateCount": 40,
-    "eventGroupCount": 5,
-    "rejectedNonEvents": 13,
+    "eventGroupCount": 4,
+    "rejectedNonEvents": 10,
     "unassignedCount": 0,
     "articleBodyStatus": {
       "ok": 40
@@ -267,56 +235,68 @@
   },
   "events": [
     {
-      "id": "llm-f44d9a92b742",
+      "id": "llm-4fde9bf05eb3",
       "eventType": "regulatory_action",
-      "severity": 0.75,
+      "severity": 0.55,
       "entities": [
-        "Menko PM Muhaimin Iskandar",
-        "Pemerintah Indonesia"
+        "DPR RI",
+        "PKB",
+        "Cak Imin",
+        "OJK"
       ],
-      "headline": "Cak Imin Ungkap Langkah Konkret Setop Pinjol: Legal dan Ilegal Sangat Menyiksa - Konteks.co.id - Konteks.co.id",
-      "headlineZh": "印尼政府称将出台具体措施叫停网贷",
-      "summaryZh": "经济统筹部长Muhaimin Iskandar公开表示政府正筹备具体步骤叫停线上借贷（合法与非法均被指折磨民众），属内阁级政策信号，值得留痕。",
-      "rationale": "部长级公开表态要叫停网贷，属政策信号事件",
-      "independentSourceCount": 4,
+      "headline": "Cak Imin Ajak Dudung sampai OJK Rapatkan Wacana Setop Pinjol - CNN Indonesia",
+      "headlineZh": "PKB推动叫停网贷讨论",
+      "summaryZh": "副议长Cak Imin及PKB议员在多个场合呼吁叫停合法与非法网贷，并推动OJK等跨部门讨论，属政治喊话，总统府未确认具体措施。",
+      "rationale": "议员公开表态推动叫停网贷，非总统府确认",
+      "independentSourceCount": 11,
       "domains": [
+        "ayobandung.com",
+        "berita.liputan6.com",
         "cnnindonesia.com",
-        "kakinews.id",
-        "konteks.co.id",
-        "temanews.id"
+        "fraksipkb.com",
+        "integritasnews.com",
+        "kakinews.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "068262305e99b270",
+        "84064c4a91861ef0",
         "76c4d50955152302",
-        "99b272c33295cdeb",
-        "b9f1d6a38da8a00e",
-        "ceb6c1c9fabfb869",
-        "4e827390479d692c"
+        "136cd2d77fb95ffa",
+        "622d89d2047e253e",
+        "941e3f1ece170462",
+        "a302054976ba2913",
+        "dfd5dcd51a266acc",
+        "8dcd1f4845d666de",
+        "79ea90ac26785ada",
+        "286d9b61229fa039",
+        "6362225be5152411",
+        "091dfe5a42f29731"
       ],
       "articles": [
+        {
+          "title": "Cak Imin Ajak Dudung sampai OJK Rapatkan Wacana Setop Pinjol - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDg0MHFNbEhSRzljT0ZmV1hlVThvWWNrS0dSRG9JZzUzQjBZN0VSbllMSV9Sb2wxdkVJS2RrMWNRYWhxT1k1MlJGMXhrOW1ibWNZV3JESnBhakNUWHllNldHZWhQUlNnajRRM2E4M1pfTENVV1FnTUVsT3hwbE1wRGJkdmExMlhVQ2FMeUhWUjdrUXY1bEtIcVFhMndlMTFraUFfcUdvOHdkdEE5TmN0WDFsRjZYZld1dW80ajRLU3dxZ9IBxwFBVV95cUxQNm1yVnFJUEJxWjhwS21iYm9kR05NLTlqd3RSWDBkaDBDNDhnblJqU2p3SklrejZySEEyR3lsYVNRckVUNVZ4cGVCZlNGdlROQzd3RTBpSTRvWFAySXVoeV9Zd09NemdfN0VHTVI3Mm9nMkxqQ0tMUGJvOXBoNVVRN2RxYkg4ay1Ub2dmcHRyeExvQzctQjFEQUJSTXY5ek5IRmJxdDRybU5TNFM0Z2VIT3psMTg2ZUp3dW9lMFQ2Q2tKTFN5UFZj?oc=5"
+        },
+        {
+          "title": "Cak Imin Desak Pinjol Legal dan Ilegal Dihentikan, Utang Tembus Rp106 Triliun - Radar Surabaya Bisnis",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmFPbDFGSFhFMjZKVlhCZEE3d2gxOVEwS3pkLXV3MkhkRlZDV19ybzVPcTJmdU5ZWktGTVZHWlJxb1ZNOERBUU1LRkYwMmVSOTdCTk9MOVloWWhBMmNrMmJrZ1I3Um1SWjdOSFY2dnlxM3loZHRkbU1LQ0pSRlN3bnlFLUQxcUFJTDVzWkVpRGFhVVdPYzQ5X0xWWXl5M3ptVWNkRHRZUkI4QnJFcHhFVEVicW5zQ2VKTlFUNWtYblVLdU5DM1NhVzRuWTZHMjRpaEJSRFlHZXFHaTduNFdBekpROTnSAeQBQVVfeXFMTUphT2wxRkhYRTI2SlZYQmRBN3doMTlRMEt6ZC11dzJIZEZWQ1dfcm81T3EyZnVOWVpLRk1WR1pScW9WTThEQVFNS0ZGMDJlUjk3Qk5PTDlZaFloQTJjazJia2dSN1JtUlo3TkhWNnZ5cTN5aGR0ZG1NS0NKUkZTd255RS1EMXFBSUw1c1pFaURhYVVXT2M0OV9MVll5eTN6bVVjZER0WVJCOEJyRXB4RVRFYnFuc0NlSk5RVDVrWG5VS3VOQzNTYVc0blk2RzI0aWhCUkRZR2VxR2k3bjRXQXpKUTk5?oc=5"
+        },
         {
           "title": "Cak Imin Ungkap Langkah Konkret Setop Pinjol: Legal dan Ilegal Sangat Menyiksa - Konteks.co.id - Konteks.co.id",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy1veG1PTTNNalJkdnMzX2E0SEFWWXdrS0tFNmF2a0RJWWtjU2JyV2p0MjFrSG5ZQnlUODF0ZzcwRXM1NFJvSW91SnBxQnQ3amdEdE81MFdsdERRNndHY09QbmJtdU9MU21VUV85c1A4ajdIdFppcnFITFpHWXhaQWFtZ0tUMGVNd2dTVzFqWFZpcjJUMy0zRlZpNHBidGY4VkNjZlVqMm5WcndxbTdZUGNpaEFkQmxhakl2dUExTdIBxAFBVV95cUxQN1ZsQjU5WWlKc3M3UDBxY2RhdGdXeU84ak53Tk1DdkpITGNsQ0hyMlVLcHpvNXgxdVoxclRONDA5RWFiYnJNTzh4U2E0bkFjdHBteHZuOURpbl9LY1NRaVVDYVk2MXQxZEE2UThXY19kbEx1S2lGTnRSNldLbVo3WlAxYmROZ0t2ZGF4SWpWQVI2M1ptZjF3MmxzdTRhZGlCTHVCSW94NXhUejJaNHRDWDBodG9kTnRrWUl3SmxQeE9feFh6?oc=5"
         },
         {
-          "title": "Menko Imin: Pemerintah Siapkan Langkah Konkret Setop Pinjol",
-          "link": "https://www.cnnindonesia.com/nasional/20261210103413-20-1437105/menko-imin-pemerintah-siapkan-langkah-konkret-setop-pinjol"
-        },
-        {
-          "title": "Menko PM Muhaimin Iskandar Dorong Penanganan Pinjol Lewat Sinergi Lintas Sektor – Kalimantan Kita - kakinews.id",
+          "title": "Menko PM Muhaimin Iskandar Dorong Penanganan Pinjol Lewat Sinergi Lintas Sektor – Kalimantan Kita - Kaki News",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFlWVZvNmZ6dGRHSWJnT3JuUEl5LXlXZHp4Z3BaYWRKVmh4ekVobER4QmZyUzZWeVhobU9idmlGRC10RTg4bzJtMW9EZ1c2cWJ1cmtvVzZDX3I0VjNWd25rQWlYMUlKczV0OTRCeTVHYVRWWkhsaDF5Sk01Rkk5R0xjMTF6QWxJYmN3YjhWeEJ4MWdxWmxvSXhWU3hBR3g0Tmc?oc=5"
         },
         {
-          "title": "H. Tarya Witarsa Dukung Gus Muhaimin: Penataan Pinjol Harus Berpihak kepada Masyarakat, Jangan Biarkan Rakyat Terjerat Utang - TemaNews",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa2hpdkF2eUlRVGJIS3lFSnY2MTdBRzFHLXRNcVN0NEZYTEh6VjNMdERuUHhVXzdPdkdzMXZXbEU5NXRySGZhdmtwS1g0cHFaSTVKQkt4V1UwSTVjSFE0UEMtWlZNUjFhb3Y2cFB1SGZqTjY4c0VqVTh6OFI3b0RvSXhPd3RtZnVtbnZTS3FnOUhZelZUTE5HZENjWENWVmo2TTJqTDlkZzJQelJ3a09FMDFrVnpNOU9PUm5VdThxUEJyRnljZFJqSXRURXpTUU1YQk01clBiSl9rU09Nemc?oc=5"
-        },
-        {
-          "title": "Menko Imin: Pemerintah Siapkan Langkah Konkret Setop Pinjol - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDZ4dTNDVHdkdk5nazk2MXdrTmR5WG1lamExcGctTFlUeVVHWEJmTGxxVm5mNkl0TzlPdXRiV1VLZ2UxclBldW0tUDFnVFpRVXB3SkVyTjM4OTdjTnIydEQ4QUV0bE9UVC12UUJrUkVYR21pU090VzlxdWttMWVpRHJXQnZwTjBvX21jeHhzUTc2VXI0dlUtX3dQZTdONnM0cmlTdFVmdmNLbTlOU2hBR3lBN2VocEFtellRQXhsQdIBxAFBVV95cUxNaFBUUTVfdE1mVnQza2hMWXBCX0FLaXduNlRYWkNVd0hNMHdvNTNxT0RYMVNfRTNQZktIcERXMThtX1VzbkxuUjhkRFN4dTZ4U0U1eXRNMW5mdEhHbXVYYnlGZG1wbXBvYVRPYVl5a2V6U3J0MU9oMTVQTXB0cVJrYmJmM0lMcXdRZmVJSW5YdFpFTlNHLXJMOU9tRWNwTzI5STNsVzktVnFzQ3hhUFpIV2JrZDhycnpqdVNpSUhPVFdidGI5?oc=5"
+          "title": "Legislator PKB Bawa Pesan Hapus Pinjol dalam Pemilihan Wapres - Liputan6.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkoxMFdmbVdIZmxJZHVvOXlJeGJiRVZDWkNEV3NNM0F1ZFZnZmdfaWZsYkg2MjA5TENHTU1BUmpwejZNYTduNFdGalZXV3hBT0tobHdEb1ZwNzhTOXh3cjk5eWliNlJxaTlhTnIxVEtHQ1I0Snh4eEFOMmhZM3NEbmtNZmc4eGU1dEZJTVJnaEV4RXI1ejZ1cmhidW1hbDZqMkZtbTN0OGJHTzkzZjM3cUJ30gGjAUFVX3lxTFBoN3JUUGtqSndPZEVyVW1HQk02OTFuSlA5M1hXcmtraktETjlDOVZrTi1KbUJUcHY0Y19RRjVHUFUtM25LNnJnWUhPSjM0aWdLVGs1RExkZWpoaXNScDZ1VW9ucVYwQ3pqTWlRODd2NExjYlFHS0VITG83VVY0MmRzT0F5amNHUlFPTUlOaEs0WUxVZVozNExkcF9Xc3JhaHB3X0U?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 5,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 13,
+      "veracity": "unverified",
       "watchedEntity": true,
       "machineClassified": true,
       "social": {
@@ -327,89 +307,35 @@
       }
     },
     {
-      "id": "llm-0e6f0ca1bbcb",
-      "eventType": "credit_quality_stress",
-      "severity": 0.55,
-      "entities": [
-        "OJK",
-        "Pindar industry"
-      ],
-      "headline": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat, TWP90 Sentuh 5,93 Persen - Inforiau",
-      "headlineZh": "网贷不良率升至5.93%，逾期翻倍",
-      "summaryZh": "OJK数据显示网贷TWP90不良率升至5.93%，逾期规模翻倍、行业未偿余额达106万亿盾，反映资产质量承压。",
-      "rationale": "官方数据确认的资产质量恶化，属事件",
-      "independentSourceCount": 4,
-      "domains": [
-        "id.mashable.com",
-        "idnfinancials.com",
-        "inforiau.co",
-        "pluang.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "112b493c6077e7c3",
-        "c06ece2ed387b268",
-        "e7a4b710070c968e",
-        "2d29e3bf789e44a3"
-      ],
-      "articles": [
-        {
-          "title": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat, TWP90 Sentuh 5,93 Persen - Inforiau",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDlhblhBZDc4UWdJWl9qbTcybmRpTXg3V2ZIcnRSSm81VDdZajhlNzducUV1R2l3SHl2b2tPZ00yZlIwZmFaZlB6R3pueVkyZmZVRDFha1lIQUpfNjFNZ013T0c0emMtZGdEaVJ6aG9mQXNsZkdtQVZ1ZS1MZFBSN3Y0b3o2ZERBb08zSEt1Wm04cFZXVVcyRXZHeHc?oc=5"
-        },
-        {
-          "title": "Gagal Bayar Pinjol Tembus Rp106 Triliun, Sudah Saatnya Indonesia Menutup Industri Pinjaman Online? - Mashable Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVRVUlNySTRNc1BRazZ2cUhJeFNmVVlwUFlqc2hjdy1PcVNzZlRNd3ZUd0dvd09ISW15RXQ2SDdidk40YjNpMFo3SFExRUIyMktoX3UxQ21JamhyZ2MxSWQwU041dFM0U1E1OFd5MDJQbzZWRGRfczV4RHBBRlhRcFBiamhzRlhjQ05JTUhDSE5JOWtJUHNfVTVpT2diQ3NZZl9KYlRUSGtzdnVJMHNPZjJLc3o1Y1dZQ0JyamF0SDBFcWk2VWhBWlJhaw?oc=5"
-        },
-        {
-          "title": "Gagal bayar pinjol naik 2 kali lipat, utang tembus Rp106,16 triliun - IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0FGSkw0ZGVIcVFTb3hXZDhJdnlSRzlGdURJWEVoUi1rTkFKU1NXRmRHQVVhRE9hak8xZzEyZWpjRmhiYVBIRWIyTTFxbVZNLWlCeXp4Z2dsLWhwSDI4bkdPQ2FvdUt0Uk96Q3RUUDdsQXljSTdmdWM5UE8zSFhMTHd0N2FhNWxDNzc4NEFmODZpaFdkV0hoSHhfNURaR0lob2g3UGk0TTBBcG5xQ3M0?oc=5"
-        },
-        {
-          "title": "Rasio gagal bayar pinjol naik ke 5,93% pada Okt... - Pluang",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc19DdlFqaUxlcUJMNEtsd3U0RGNxejlHcWRHQkFLcXU5akFFUXA5NmEtdE5pMEoyVGF5TElVY2J6eW1lSnRiWXE5ZGZBTUJKYjFmUHpLdkxYbDZzcGFKeTBBU0d2N3d4WnJxZWpqd0NyVVMtQUM3d1ZwNTdmdWk4SkswSFdpU3VhZXc?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 4,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-f740b24bf996",
+      "id": "llm-cab9df899cf3",
       "eventType": "regulatory_action",
-      "severity": 0.75,
+      "severity": 0.3,
       "entities": [
-        "OJK"
+        "FPKB DPRD Jatim",
+        "DPRD Jawa Timur"
       ],
-      "headline": "Kredit Macet Pinjol Tembus 5,93 Persen, OJK Batasi Kegiatan Usaha - Media Fakta",
-      "headlineZh": "OJK限制3家网贷平台业务并处罚",
-      "summaryZh": "因不良率达5.93%，OJK对三家网贷平台采取限制业务活动措施并要求提交整改计划，属监管处罚介入。",
-      "rationale": "监管对持牌平台限制业务，属监管事件",
+      "headline": "5.173 Aduan Pinjol Ilegal di Jatim, FPKB DPRD Gelar Forum Kebijakan - Liputan Jatim",
+      "headlineZh": "东爪哇议会论坛议网贷投诉",
+      "summaryZh": "东爪哇记录5173起非法网贷投诉，FPKB DPRD Jatim召开政策论坛并推动地方银行提供替代融资。",
+      "rationale": "地方议会召开政策论坛，属常规政策讨论",
       "independentSourceCount": 2,
       "domains": [
-        "mediafakta.id",
-        "money.kompas.com"
+        "jatim.antaranews.com",
+        "liputanjatim.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "d4810a7d37b9a8e7",
-        "ac3a0be72ff9b31e"
+        "6e71e441208ee892",
+        "5be73c985486164e"
       ],
       "articles": [
         {
-          "title": "Kredit Macet Pinjol Tembus 5,93 Persen, OJK Batasi Kegiatan Usaha - Media Fakta",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczdMcXhmZ2FDWVV5aWpKR1JYdHdaeXE2Ukg5MjlaZG9sYWw2Nkd2YmRqSnU0VEZfTHVCR01sWjdwUFB4dzdMUVlORkh5RGwzc1Z3Qk9hd05pa2FLVjY4ejlFdThERTBBSXpyQ0lZbUwwaDlBTlVuVnNSd0ZCUUFHUTJEZ2h1U0lnS1M1bEJoRjJPWE5j?oc=5"
+          "title": "5.173 Aduan Pinjol Ilegal di Jatim, FPKB DPRD Gelar Forum Kebijakan - Liputan Jatim",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSy1fLTRwM1FSS051Z2s4R0tSMWZINTdTT3NGazVGSjZQQTRkckJhano5TlNoWEsxLXF1MkJ0WG9TYWpFa1JSQm5qU1JuWk1aTlF1cjZKS2hOZFNxU3VneWpoa3Zqb1dIdkJrNGxmVUdOT1hyMDJNRWhSeDNCSGNicHNiQUlLLXlZN1h1dEFYdzNGY0pTWWEycjFfT2VTZw?oc=5"
         },
         {
-          "title": "Foto : Kredit Macet Pinjol Naik Jadi 5,93 Persen, OJK Beri Sanksi 3 Penyelenggara Halaman 1 - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3o2dThzdGh1U0JDZGxuZnhvVV9WYkd4aWdycERHM1ZwUFFVdGhWQTNUVVhxRmpROGNLVU1SeHNQM2pFN3FidExYaGxqaFN3TkVGVUVVVGcwVFl0NGlWMEwxVWNCMlFIQ1BUeWNwNFozRXFON0tVUlNnZW1HcVJFQVh0eElQUWtUeVl2cHV6Y1lleWVWMHRnUV9ZT0RWcDljUGVJN1c5LVpoQnlKVmlrWVRiQk92ZWdEZzJITXJhRjEyYXAzdGVhX2ViUQ?oc=5"
+          "title": "FPKB DPRD Jatim dorong bank daerah tangkal jeratan pinjol - Antara News jatim",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelYtOFYtYzJvT3ZQb3p2X001Sm5RNnAwVGU1Ym04ZlhIQTJfTldoX1RpV2xjNWlrRUptMlI3Q05ObWYzYllMdUo2bjVFX000OFlZR2hpaTRydzBHTndpbmxWVFAtVWltQ2VWOFhsSWRQTHBuZ1JndWU4RnRrLVlfMHE5VTdFLWxqRDc2WFNBRTVPM0VNY25OQk9uSnhEb3JhWDdN0gGoAUFVX3lxTE9Mai02cDRPUFBIWW5ua0ZOYmsxZlhjTGFKV2RlcURaRDhyeGtWQWZ1T05wSk9ETVpvTnlNZmktWm8zMjY1eFhoMk83MkFnbHNZX2xzWXhkb0NoR3huMkoySVNYOURtd1A5NzRmSzV5czc0NlIteFJISlRob19XZ3RSNkxVZnV3SE5WYk5PV2F4TkVRRWpfVjNCUW1WZ3RfNXpweldkaFdWbQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 2,
@@ -424,32 +350,44 @@
       }
     },
     {
-      "id": "llm-3f090f798e11",
-      "eventType": "regulatory_action",
+      "id": "llm-bdbe8808411a",
+      "eventType": "credit_quality_stress",
       "severity": 0.55,
       "entities": [
         "OJK",
-        "Satgas PASTI"
+        "Pindar industry"
       ],
-      "headline": "OJK Blokir 1.529 Entitas Keuangan Ilegal sampai November 2026, Pinjol Terbanyak - Databoks",
-      "headlineZh": "OJK封堵1529个非法金融实体",
-      "summaryZh": "OJK截至2026年11月封堵1529个非法金融实体，其中网贷最多，属监管执法行动，影响局部。",
-      "rationale": "监管封堵非法实体，属监管事件",
-      "independentSourceCount": 1,
+      "headline": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat ke 5,93 Persen, Utang Tembus Rp106,16 Triliun - Stabilitas.id",
+      "headlineZh": "网贷不良率翻倍至5.93%",
+      "summaryZh": "线上借贷TWP90不良率翻倍至5.93%，行业未偿余额达106.16万亿盾，资产质量明显承压。",
+      "rationale": "官方不良率数据，资产质量承压",
+      "independentSourceCount": 3,
       "domains": [
-        "databoks.katadata.co.id"
+        "id.mashable.com",
+        "inforiau.co",
+        "stabilitas.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "87b29bd724e5ebd9"
+        "3ce85745c1288836",
+        "112b493c6077e7c3",
+        "c06ece2ed387b268"
       ],
       "articles": [
         {
-          "title": "OJK Blokir 1.529 Entitas Keuangan Ilegal sampai November 2026, Pinjol Terbanyak - Databoks",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb1lGaGdhaWdLajdEVEh6b2FUdmdzRDAwbEJHSmVHRWtYRndienRkTkZta2NZRlVSeVZkVFVyVGlYck93TWN6akdmSzR4WktBNkg1bzllbGEwQm5IWlM4RTlCWXpCUEVuTklrUWpfdUkyRHQ5aDFYcm01YVVCX3c2UDEyRV9CeE5aTzQ4LWd1b3REZElDU2o1dzN1RE1rMmJTREcwYUt1U0VVOGJMLXB0R2M5NDYtb1Q2UFIxZG9yME44MmtNT0xEXzZvRDdqTzNnWXFkcVhkRUdRQQ?oc=5"
+          "title": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat ke 5,93 Persen, Utang Tembus Rp106,16 Triliun - Stabilitas.id",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTh0ZjU1b0s0QnpSZVRtM1IzcFRZRDFNYklhbHU4UHJrOHpEMThFZ21lbmJZYTE0TW1KYmZJYmRsYW4xN0dqWlJ6NHMwaHlKRmZGbm93aThBMWZ5ZWdUX1c0RFJ4bTlUV2p1UFhFdTlVVUEwSEdxNm1NRzRESFNWcVpZVVRSLWhnN1V6M09DaHRwc05wU09ZS2FDRkVNVFRiME5UempBR0l0c2o2NU1qaHpB?oc=5"
+        },
+        {
+          "title": "Gagal Bayar Pinjol Melonjak Dua Kali Lipat, TWP90 Sentuh 5,93 Persen - Inforiau",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDlhblhBZDc4UWdJWl9qbTcybmRpTXg3V2ZIcnRSSm81VDdZajhlNzducUV1R2l3SHl2b2tPZ00yZlIwZmFaZlB6R3pueVkyZmZVRDFha1lIQUpfNjFNZ013T0c0emMtZGdEaVJ6aG9mQXNsZkdtQVZ1ZS1MZFBSN3Y0b3o2ZERBb08zSEt1Wm04cFZXVVcyRXZHeHc?oc=5"
+        },
+        {
+          "title": "Gagal Bayar Pinjol Tembus Rp106 Triliun, Sudah Saatnya Indonesia Menutup Industri Pinjaman Online? - Mashable Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVRVUlNySTRNc1BRazZ2cUhJeFNmVVlwUFlqc2hjdy1PcVNzZlRNd3ZUd0dvd09ISW15RXQ2SDdidk40YjNpMFo3SFExRUIyMktoX3UxQ21JamhyZ2MxSWQwU041dFM0U1E1OFd5MDJQbzZWRGRfczV4RHBBRlhRcFBiamhzRlhjQ05JTUhDSE5JOWtJUHNfVTVpT2diQ3NZZl9KYlRUSGtzdnVJMHNPZjJLc3o1Y1dZQ0JyamF0SDBFcWk2VWhBWlJhaw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -461,29 +399,28 @@
       }
     },
     {
-      "id": "llm-9839a5ff3a84",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
+      "id": "llm-5e5536c04877",
+      "eventType": "industry_update",
+      "severity": 0.3,
       "entities": [
-        "Polri",
-        "Kominfo"
+        "AFPI"
       ],
-      "headline": "Polri dan Kominfo Jalin Kerjasama Telusuri Ilegal Akses Sindikat Pinjol - Tribratanews",
-      "headlineZh": "警方与通信部合作追查非法网贷集团",
-      "summaryZh": "印尼国家警察与通信部建立合作，追查非法网贷辛迪加的非法访问渠道，属执法行动，影响局部。",
-      "rationale": "执法机构联合追查非法网贷，属事件",
+      "headline": "AFPI Catat 35.917 Debt Collector Tersertifikasi, Penagihan Pindar Tetap Disorot - Katadata.co.id",
+      "headlineZh": "AFPI认证3.5万催收员",
+      "summaryZh": "AFPI称已有35917名催收员获认证，但Pindar催收行为仍受关注，属行业常规披露。",
+      "rationale": "行业协会常规数据披露",
       "independentSourceCount": 1,
       "domains": [
-        "tribratanews.polri.go.id"
+        "katadata.co.id"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "b68187e5c45a0775"
+        "bcda69cf77dcea3c"
       ],
       "articles": [
         {
-          "title": "Polri dan Kominfo Jalin Kerjasama Telusuri Ilegal Akses Sindikat Pinjol - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVF9ocGFvZ2VLWkxXN0JzV2lOQm5zSENRXzIteHd0NVFmdUVDa1hVaWU2VEl1Y0hFTU9EaEF2ZWlKSHJVV0JsNFJoQUNrUVYtaHd2VmkzLTYzT2JFSUl1dWJNcWU2UU1kUGw5OGZFZnFBOERIM0pVTjhfRENHeUwyS3dwZXNVMG9pNUJSUHFqMmZzMTQ3bk5STTFjM2hoZHJORE5mTW1aeldvLXlrQ1BaM1l3?oc=5"
+          "title": "AFPI Catat 35.917 Debt Collector Tersertifikasi, Penagihan Pindar Tetap Disorot - Katadata.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYll0S2RESVFZai1MVnVVWm1Namw3RU5kNUcyWF9EZEh4T3Z5dWRLVkpvMWNRSGk4WDVwRVBkR1NvWnYzbkZMS0xtWVcyUUdrbGRqVmczdlVTRXY0alJNa1dLNUhTTlRIbG5aNkhpNjRTNHZSUENpcHdLRUdUcHQxQTJXQk5od0NDQUlWYm1KUzNlRjNwTG1QM0lDM3FveW5veVhhMlhyZDNQSWxDSlZkdHZPaEFIZE9qWGVrYUVyb0RnenhocEZNQjh30gHPAUFVX3lxTE5tVjhzdVU1WHRScDhfOVFqWFVmQVFKZlV5Y3NYM1FJal9kNDhYM0ZMOFpLNXhManlHeXhvWXdxNUdkYTl2QllacVlETXhDdGt2eGQweWxUVTlNY0FxS3dyeGVveVF0N3NrQUFvd05pNFF0YkRWb0ZVZDU3c0hKc3pFNlZXMzFITF9LZkp2U3Y5aS1NSGVJeXJSeGhkcERTRmN6OWxmMGZwX21EQVVaaUM2YzU1bU14LWpQZk9CWmdMZ0xETUlHSnljZjNRazVOcw?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -503,29 +440,29 @@
       "google_news",
       "media_rss",
       "google_trends",
+      "kaskus",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
       "gdelt": "HTTP Error 429: Too Many Requests",
-      "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 110,
-    "socialItemCount48h": 33
+    "articleCount48h": 80,
+    "socialItemCount48h": 47
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 539,
-    "classifiedCount": 163,
-    "irrelevantDropped": 77,
+    "inputCount": 511,
+    "classifiedCount": 158,
+    "irrelevantDropped": 82,
     "model": "deepseek-chat",
-    "fallbackCount": 299,
+    "fallbackCount": 271,
     "labelCounts": {
-      "NEG": 70,
-      "MIX": 40,
-      "POS": 53
+      "NEG": 85,
+      "MIX": 33,
+      "POS": 40
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
