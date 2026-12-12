@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T17:10:05.949790+00:00",
+  "generatedAt": "2026-12-12T16:05:57.326650+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-11",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-12",
     "risk": true,
     "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
       "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
-      "**制度/政治骤变**\n\n🔴 **关键官员更替/清洗｜安迪·阿姆兰·苏莱曼经MPR协商一致当选并宣誓就任副总统，接替吉布兰**\n严重度 0.75｜3个独立来源（antaranews.com、bbc.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜副总统更替之际IHSG大跌2.22%至5194点、印尼盾贬至18408，554只股票下跌**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency",
-      "**已折叠的低证据线索**\n另有 4 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**制度/政治骤变**\n\n🔴 **关键官员更替/清洗｜Amran Sulaiman 就任印尼副总统，接替其农业部长职务的安排引发关注**\n严重度 0.75｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions",
+      "**已折叠的低证据线索**\n另有 9 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-11:normal:red:success"
+    "decisionId": "daily:2026-12-12:normal:red:success"
   },
   "feishu": "sent"
 }
