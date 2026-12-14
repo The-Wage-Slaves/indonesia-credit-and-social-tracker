@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-13T15:03:31.376564+00:00",
+  "generatedAt": "2026-12-14T16:22:36.446479+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-13",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-14",
     "risk": true,
     "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **军警冲突/安全事件｜印尼陆军直升机在西爪哇芝维代坠毁，6名军人死亡**\n严重度 0.55｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：coercive\n\n🟠 **关键官员更替/清洗｜阿姆兰就任副总统后首次受命赴巴布亚，并获KPK表态背书**\n严重度 0.55｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **大规模抗议/镇压｜巴布亚瓦梅纳骚乱伤者被送回北苏门答腊，警方对巴布亚集会采取劝导方针**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：social\n\n🟠 **仓促立法/政策骤变｜印尼国会立法机构通过《图书法》草案协调化，将成DPR倡议法案**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**已辟谣、已降级**\n国会副议长促OJK评估网贷业。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
-      "**已折叠的低证据线索**\n另有 9 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：AMBER。",
+      "**制度/政治骤变**\n\n🟠 **仓促立法/政策骤变｜DPR通过《亚齐政府法案》，2028年起特别自治基金提高至2.25%**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜DPR通过《死刑执行程序法案》，表决日程被更正推迟至周四**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜印尼股市与卢比同步走弱，IHSG跌至5170点、卢比贬至18433**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🟠 **表外/或有负债扩张｜财政压力显现：补贴超支至106.3%、税收缺口342.8万亿、赤字464.7万亿**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：fiscal",
+      "**Pinjol/Pindar 舆情事件**\n\n**Komdigi称已处理7万条非法网贷内容**\n通信与数字部称已处理约7万条非法网贷内容，可一天内封禁违规催收号码，并加快对非法网贷的处置。\n证据：2个独立来源。",
+      "**已折叠的低证据线索**\n另有 6 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-13:normal:amber:success"
+    "decisionId": "daily:2026-12-14:high_pending:amber:success"
   },
   "feishu": "sent"
 }
