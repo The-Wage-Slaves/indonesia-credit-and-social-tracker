@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T16:22:36.446479+00:00",
+  "generatedAt": "2026-12-15T20:55:22.532744+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-14",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-15",
     "risk": true,
-    "level": "orange",
+    "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **仓促立法/政策骤变｜DPR通过《亚齐政府法案》，2028年起特别自治基金提高至2.25%**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜DPR通过《死刑执行程序法案》，表决日程被更正推迟至周四**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜印尼股市与卢比同步走弱，IHSG跌至5170点、卢比贬至18433**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🟠 **表外/或有负债扩张｜财政压力显现：补贴超支至106.3%、税收缺口342.8万亿、赤字464.7万亿**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：fiscal",
-      "**Pinjol/Pindar 舆情事件**\n\n**Komdigi称已处理7万条非法网贷内容**\n通信与数字部称已处理约7万条非法网贷内容，可一天内封禁违规催收号码，并加快对非法网贷的处置。\n证据：2个独立来源。",
-      "**已折叠的低证据线索**\n另有 6 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：RED。",
+      "**制度/政治骤变**\n\n🔺 **关键官员更替/清洗｜农业部长Amran Sulaiman卸任，向农业部员工告别并致歉**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🔴 **司法/执法工具化｜警方将3名高级警官列为叛国（makar）案新嫌疑人，并查扣554亿盾**\n严重度 0.75｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🔺 **仓促立法/政策骤变｜政府同意将亚齐治理法案（RUU Pemerintahan Aceh）提交全体会议表决**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **表外/或有负债扩张｜政府追加灾害应对预算63.56万亿盾，并计划2027年初节省516万亿盾开支**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：fiscal",
+      "**Pinjol/Pindar 舆情事件**\n\n**通信部加速处置非法网贷内容**\nKemkomdigi称已处置70,394条非法网贷内容，可停用违法催收号码，OJK收到43,229起投诉。\n证据：4个独立来源。",
+      "**已折叠的低证据线索**\n另有 10 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-14:high_pending:amber:success"
+    "decisionId": "daily:2026-12-15:high_pending:red:success"
   },
   "feishu": "sent"
 }
