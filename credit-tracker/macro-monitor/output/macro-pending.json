@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-15",
   "reviewRequired": true,
   "methodology": {
     "cadence": "monthly",
@@ -57,12 +57,12 @@
       "indicator": "usd_idr",
       "label": "USD/IDR（JISDOR）",
       "period": "2026.12",
-      "value": 18380.0,
+      "value": 18438.0,
       "unit": "IDR/USD",
       "source": "Bank Indonesia JISDOR",
       "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-      "released": "2026-12-08",
-      "note": "2026-12-08 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
+      "released": "2026-12-15",
+      "note": "2026-12-15 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
     },
     "cpi": {
       "indicator": "cpi",
@@ -71,7 +71,7 @@
       "value": 3.01,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADEB36wO4_dWaxfUfuTzZd_xZDZPbkblcvrqnbQ7qzsCDbK-8AqU5YIYnEDvSzsFQCguH7FmMcWEc8ORDdm3hE13lS8BItiL-zidfy3tsJiWko0m-hOWK_Vk9RNNw_atZ8vuIqvw2zk_VmxidUaMp2plK2eHD6CMfi1FGn0TVhRH-QPzazBTSGjScunv7gWUiGlfwXm1Cf9YsCFtaXSxIb1icpxa_dGO_WKT-l6-QHugbrNVbP1RekxXFi-op_wrv0Bn_qWFx86gKoG_z-d3L_LchdJW8ziphi1w",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADSHxMcs3VRa8emJhm7QbanXGDJ4ZjuDjapQtjdCLwNh_YaIsi7LQWKkDA4ZfazOjNAGc5xTRpT5VGGOMr-iw2f7CyClpSAXLukv_Vck9SCWoLV5l8-sjbYFsJVMuS6u5Mau7NYiuAnLbMMQW3mQcq39pH18QIkXXmHDTCZjs1sOXp7MrXFX_RawnBk36YSNthOsTMMOpJt6ovjWfu4I5cjqg8nXI6zuzxaacLPfwR8ajtLzWENTtY-8wyjM7cT-BcFjtxcTIc2U_MhOBB0jJ27iCUtQBI2nYPzQ",
       "released": "2026-12-01",
       "note": "全国 CPI 同比（year-on-year）。"
     },
@@ -82,7 +82,7 @@
       "value": 5.47,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADwlsh7wYrDPJbQkpjUyjomF76C2Wy5RSTofWQKn8HS5CTNKjVBtMzx2oUBMLn365K5xtMCdKtD0q4kT8kT-WdTzkW6QW4mq7VhM4ZXehb08wwNAdKEAeFq0sN1Kx3sDG6Wjk5V2bMhJ31E3Eu_PD1Y-erVQdAxV9kjoeUbYgIFw8MO3M7dtzEzlzAfj1okckRd6pO73EDFXRdtLOY5V2VYOdUAqdlFJ0_CpB_h4EFB11TBYByLlPDIkwaXn-2r-A9-BZnxOYcrjk",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADpJn8r71omrKcPbPFMyCsyAN_6J2MIgyXT183AL6dvzVvPEGeSNjQzmKv6B6JIUgEVerg0R_rktPXgsx1n40BhE7MPCtWgyx5hCh2aYbssb_LJBreKHmAF_YMsynTjT2xOP0o6dP4fxL2VGbNY8CD1hF7IEvBxLIXQdIqW089ZqvPOMhSfzcSKXzZ5p11apOxYkPbLEmizYaaCAH_2wtt0KQjY_4oOHE8TB37q8jjgnB9YKdLla6WNrwl39p_jpGuZotuBULkgXY",
       "released": "2026-11-05",
       "note": "全国实际 GDP 同比增速。"
     },
@@ -93,7 +93,7 @@
       "value": 4.75,
       "unit": "%",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADuNxZKLN4JFKJRJx83baXyO06-4ZiBlfdPpnKScolc1mkpBHKrRxMqVxCilDx5zVlg6c-K2GtAIHQGvXxWKSlSVgykywqP2OtRrdxGLzNJT6_DDVuRuoe5LYaZQNYHyXFAFtNPt6e0FuWiBNNygDaHLrRH7G1z_Dg_9PLywWATwm4DRDzHcpcHuBNmYSK13_oUc_RhiEkWQSUn9vAKl1Hj2M-XM-WX9NAWv86iQtCDEzj6y4qxYdYNRdyGX-pATZCY7pRxTJ78pC7A6KnqDXfnTI",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQAD6ytBWYKRF7jzkeTxVOdFlrIvJXVMR-ODLGuU6Mq5qzyNGom-xi9wcblY0FrDzP6rTnql_IQAFo8oB6xjPTSqSgz6M-stJAJTxlzyTzPBtG_zlttAbMmX8MQUhr1JpfKREg0cU4obP0JkK4yFfaamIU31iqcTCnLuHKjCrrNyv6c_5dIoLkSS_211OwHqGnwVQ5HVxW4ljkmcmh2n6S1hGjBG6pScmlXAPHD2co0xR8Tl71FEBquLef03OlzTW-SEUzaggwBdUU8Q8qC7gB63nos",
       "released": "2026-11-05",
       "note": "Sakernas 全国公开失业率。"
     }
@@ -130,12 +130,12 @@
         "indicator": "usd_idr",
         "label": "USD/IDR（JISDOR）",
         "period": "2026.12",
-        "value": 18380.0,
+        "value": 18438.0,
         "unit": "IDR/USD",
         "source": "Bank Indonesia JISDOR",
         "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-        "released": "2026-12-08",
-        "note": "2026-12-08 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
+        "released": "2026-12-15",
+        "note": "2026-12-15 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
       },
       "reason": "new_period"
     },
@@ -153,7 +153,7 @@
         "value": 3.01,
         "unit": "% YoY",
         "source": "BPS",
-        "source_url": "https://webapi.bps.go.id/download.php?f=AQADEB36wO4_dWaxfUfuTzZd_xZDZPbkblcvrqnbQ7qzsCDbK-8AqU5YIYnEDvSzsFQCguH7FmMcWEc8ORDdm3hE13lS8BItiL-zidfy3tsJiWko0m-hOWK_Vk9RNNw_atZ8vuIqvw2zk_VmxidUaMp2plK2eHD6CMfi1FGn0TVhRH-QPzazBTSGjScunv7gWUiGlfwXm1Cf9YsCFtaXSxIb1icpxa_dGO_WKT-l6-QHugbrNVbP1RekxXFi-op_wrv0Bn_qWFx86gKoG_z-d3L_LchdJW8ziphi1w",
+        "source_url": "https://webapi.bps.go.id/download.php?f=AQADSHxMcs3VRa8emJhm7QbanXGDJ4ZjuDjapQtjdCLwNh_YaIsi7LQWKkDA4ZfazOjNAGc5xTRpT5VGGOMr-iw2f7CyClpSAXLukv_Vck9SCWoLV5l8-sjbYFsJVMuS6u5Mau7NYiuAnLbMMQW3mQcq39pH18QIkXXmHDTCZjs1sOXp7MrXFX_RawnBk36YSNthOsTMMOpJt6ovjWfu4I5cjqg8nXI6zuzxaacLPfwR8ajtLzWENTtY-8wyjM7cT-BcFjtxcTIc2U_MhOBB0jJ27iCUtQBI2nYPzQ",
         "released": "2026-12-01",
         "note": "全国 CPI 同比（year-on-year）。"
       },
