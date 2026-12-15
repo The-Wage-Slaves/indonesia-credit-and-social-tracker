@@ -1595,5 +1595,89 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "version": 3,
+    "heat": 29.3,
+    "suggested_score": 67,
+    "opposition": {
+      "status": "ok",
+      "rate": 35.7,
+      "detail": "250条中政治条目199条(浓度80%)，反对71/中性100/支持28 → 总反对率 35.7%（分侧: 民间YouTube 42% · 论坛Kaskus 33% · 媒体RSS 22%）"
+    },
+    "sources": {
+      "trends": {
+        "status": "ok",
+        "heat": 38.8,
+        "raw": {
+          "ratio_street": 0.8164763458401305,
+          "ratio_anger": 0.7335958005249344,
+          "per_kw": {
+            "demo hari ini": 8,
+            "demonstrasi": 1,
+            "unjuk rasa": 1,
+            "BBM naik": 1,
+            "aksi massa": 0,
+            "korupsi": 19,
+            "kejaksaan": 19,
+            "Indonesia gelap": 0,
+            "turunkan presiden": 0,
+            "krisis": 5
+          }
+        }
+      },
+      "kaskus": {
+        "status": "ok",
+        "heat": 17.5,
+        "raw": {
+          "n_threads": 25,
+          "n_hits": 1,
+          "share": 8.764836987508422,
+          "examples": [
+            "No Debat! Kalau Nggak Ada Gibran, Prabowo & Amran Kasian Deh"
+          ]
+        }
+      },
+      "youtube": {
+        "status": "ok",
+        "heat": 27.5,
+        "raw": {
+          "n_searched": 140,
+          "n_big": 11
+        }
+      },
+      "gdelt_vol": {
+        "status": "fail",
+        "heat": null,
+        "raw": {}
+      },
+      "gdelt_tone": {
+        "status": "ok",
+        "heat": 39.5,
+        "raw": {
+          "avg_tone7": -1.9485142857142856
+        }
+      },
+      "rss": {
+        "status": "ok",
+        "heat": 24.9,
+        "raw": {
+          "total": 442,
+          "matched": 11,
+          "share": 2.48868778280543,
+          "examples": [
+            "[ANTARA Top News] Kemenkes salurkan obat untuk korban kerusuhan di Wamena",
+            "[ANTARA Top News] Wapres Amran minta penyebar hoaks kerusuhan Wamena dihukum berat",
+            "[BBC Indonesia] Suara putus asa dari para perempuan yang menanti hukuman mati setelah gelombang ",
+            "[BBC Indonesia] Ketika produsen tahu-tempe mogok produksi – Mengapa harga kedelai naik dan apa d",
+            "[BBC Indonesia] Demo Hari HAM di Jakarta hingga Papua – 'Kami bukan piknik, kami mau didengar'"
+          ],
+          "dead_feeds": [
+            "Fintech News Singapore"
+          ]
+        }
+      }
+    }
   }
 ]
