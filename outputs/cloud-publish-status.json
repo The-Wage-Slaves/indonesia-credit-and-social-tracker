@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-15T20:55:22.532744+00:00",
+  "generatedAt": "2026-12-16T12:56:39.516877+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-15",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-16",
     "risk": true,
     "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
       "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：RED。",
-      "**制度/政治骤变**\n\n🔺 **关键官员更替/清洗｜农业部长Amran Sulaiman卸任，向农业部员工告别并致歉**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🔴 **司法/执法工具化｜警方将3名高级警官列为叛国（makar）案新嫌疑人，并查扣554亿盾**\n严重度 0.75｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🔺 **仓促立法/政策骤变｜政府同意将亚齐治理法案（RUU Pemerintahan Aceh）提交全体会议表决**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **表外/或有负债扩张｜政府追加灾害应对预算63.56万亿盾，并计划2027年初节省516万亿盾开支**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：fiscal",
-      "**Pinjol/Pindar 舆情事件**\n\n**通信部加速处置非法网贷内容**\nKemkomdigi称已处置70,394条非法网贷内容，可停用违法催收号码，OJK收到43,229起投诉。\n证据：4个独立来源。",
-      "**已折叠的低证据线索**\n另有 10 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**制度/政治骤变**\n\n🔴 **司法/执法工具化｜印尼警方以涉嫌叛国罪调查并拘捕多名警官，包括前总统私人幕僚**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **央行独立性｜印尼央行12月议息会议加息25个基点至6.25%，为防范美联储2027年收紧**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜印尼股市走弱，IHSG跌至5076点，501只股票下跌**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🟠 **军警冲突/安全事件｜印尼警方侦破利用军用飞机走私毒品的DBU贩毒集团**\n严重度 0.55｜1个独立来源（antaranews.com）｜影响支柱：coercive",
+      "**Pinjol/Pindar 舆情事件**\n\n**Komdigi处置7万条非法网贷内容**\nKomdigi宣布已处置70,394条非法网贷内容、可停用违规催收号码，OJK收到43,229件投诉，属具体监管行动。\n证据：3个独立来源。",
+      "**已折叠的低证据线索**\n另有 7 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-15:high_pending:red:success"
+    "decisionId": "daily:2026-12-16:high_pending:red:success"
   },
   "feishu": "sent"
 }

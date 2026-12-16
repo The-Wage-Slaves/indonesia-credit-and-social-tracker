@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "level": "high_pending",
   "signals": {
-    "newsDailyVolumeRisk": 71.5,
-    "socialDailyVolumeRisk": 31.5,
-    "negativeSocialShare": 0.0,
-    "negativeSocialPlatforms": [],
+    "newsDailyVolumeRisk": 45.5,
+    "socialDailyVolumeRisk": 31.2,
+    "negativeSocialShare": 67.4,
+    "negativeSocialPlatforms": [
+      "youtube"
+    ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=43; prior-7d median=26.0; robust z=1.43",
-    "socialVolume": "today=7; prior-7d median=29.0; robust z=-1.24"
+    "newsVolume": "today=17; prior-7d median=21.0; robust z=-0.30",
+    "socialVolume": "today=15; prior-7d median=28.0; robust z=-1.25"
   },
   "verifiedRedEvents": [],
   "highRiskPendingEvents": [
     {
-      "id": "llm-10b064ef387a",
+      "id": "llm-7a4ea0f6495e",
       "eventType": "regulatory_action",
       "severity": 0.75,
       "entities": [
-        "Kemkomdigi",
+        "Komdigi",
         "OJK"
       ],
       "headline": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
-      "headlineZh": "通信部加速处置非法网贷内容",
-      "summaryZh": "Kemkomdigi称已处置70,394条非法网贷内容，可停用违法催收号码，OJK收到43,229起投诉。",
-      "rationale": "官方宣布具体处置措施",
-      "independentSourceCount": 4,
+      "headlineZh": "Komdigi处置7万条非法网贷内容",
+      "summaryZh": "Komdigi宣布已处置70,394条非法网贷内容、可停用违规催收号码，OJK收到43,229件投诉，属具体监管行动。",
+      "rationale": "监管机构宣布具体处置措施",
+      "independentSourceCount": 3,
       "domains": [
         "infopublik.id",
-        "kominfo.babelprov.go.id",
         "ngopibareng.id",
         "vibizmedia.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
         "f3f4be3695bb255e",
-        "77a8302f7109300d",
         "6126188e890f0efa",
         "f9d08fe4b4db12df"
       ],
@@ -46,10 +46,6 @@
         {
           "title": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MVh2ekROTkc1V05OMmlxYkJvVld2S1RLOFctaGRYd3hydVNVcno0STdIOXo5SDJCU2NEb3lXel9ySDdEcjBpR2I4Wkc1YjVjQUE?oc=5"
-        },
-        {
-          "title": "Kemkomdigi Percepat Penanganan Pinjaman Online Ilegal - Pemerintah Provinsi Kepulauan Bangka Belitung",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEZpSzM4WG0yazVuZGNNRThVRlV2VnRCek95OTdObURZNWgwUXlpc05oMnBfaUtXeEhMNEZEa3BSN3dUbDdYQ0hpNzA1X1JFRzhPVUxtNXFlTDg1bWpvWUFwQm50b2NIRmFlZmdvQXV1T3IxRGJmS0d2QlY5TWFhZXphRnQyMXVZWTQ1cXFFdV8wQ0tzUUtWTFIzQ2hLZw?oc=5"
         },
         {
           "title": "Kemkomdigi Tangani 70.394 Konten Pinjol Ilegal, Nomor Penagih Melanggar Hukum Bisa Dinonaktifkan - Vibizmedia.com",
@@ -60,7 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOam05Rmdaa0FoSEtDVGpDNjQwOW1na0pFZlVEd3JHRGhNcU52NnMySFlZckxvMUJzRTdUOE9KNUxFLUVUMWVXVWdMQ2xValBJSF9Bam9PSEpDNDNCVWtvMVU1UXVKcVhtRlJCNVRJX1BldHR6YVZQTTM4YWw0amhZOC1PNzhHMUNoZHlYZkV2VGV1WW5CU2ZHcUo3UUlYWTlXZV9sa01KNHZSZw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 4,
+      "bodyBackedSourceCount": 3,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -74,39 +70,38 @@
   ],
   "lowEvidenceLeads": [
     {
-      "id": "llm-938d9bff2a64",
+      "id": "llm-505fa03991b3",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Cak Imin",
         "DPR",
+        "Cak Imin",
         "OJK",
         "Polri"
       ],
-      "headline": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
-      "headlineZh": "Cak Imin要求停止发放新网贷牌照",
-      "summaryZh": "国会副议长Cak Imin公开要求不再发放新网贷牌照，并呼吁OJK与警方介入整治网贷对中小微企业的伤害。",
-      "rationale": "议员公开喊话，非总统府确认",
-      "independentSourceCount": 3,
+      "headline": "Cak Imin Minta Izin Baru Pinjol Disetop, Soroti Bunga hingga 110 Persen - Jawa Pos",
+      "headlineZh": "Cak Imin要求停发新网贷牌照",
+      "summaryZh": "国会副议长Cak Imin公开要求停止发放新网贷牌照，并点名利率高达110%、要求OJK与警方介入；属议员喊话，非总统府确认。",
+      "rationale": "议员公开表态要求限制网贷，属政策信号",
+      "independentSourceCount": 2,
       "domains": [
         "batampos.jawapos.com",
-        "investortrust.id",
         "regional.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "94f667f2a4162afa",
         "89a960d46596e7cb",
-        "7e82e3445360bc6e",
         "726b2b68db229afc"
       ],
       "articles": [
         {
-          "title": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWRtT0dSd3dCeE5HdzUzbmF1ME1XbFhCekg1c242QnJBNF9TR0d0WEtfV3lhVmtRdjdRY3Jjc2VBeEtSNjhZeHRtbFo2dHA1MWhRSkdNRzA4c1U5XzBUWk5PTkNqZ0tpaE9JQkd4Nlk5a0ZlS09RYTg0VjFSbGF1US16V25Pb1BmcFRXN2ptQTB6U3Z5SF9YSlRLU1dxZkxCWGlQbkVn0gGrAUFVX3lxTE5ZRzVfZkNlQ1Z0aC1iREQ2Z2VkMmdUNFlLS2tIQlNLZERlNmo0WmszY1FaM3loLVZrc3FzZTlJWGViU2l0dFhXRHN3WXNzUF80YzRFeHM4Z1U1M3NPV1NYclZwWkZkTkZpNzVYTUpUb0lMOWVGUkMzWFFTZVpLdHJWLVpBcGY1S3R4Ml9SM3FlYW0wUTh4b2tPU2dQMVQzRkhWdVBPR3FRaUx3MA?oc=5"
+          "title": "Cak Imin Minta Izin Baru Pinjol Disetop, Soroti Bunga hingga 110 Persen - Jawa Pos",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkhZcFI3bG8tZ2pxM282MDhMVW91YlI4NDJBY0UwRnRsOVNYMmVzZG9tamtGanV2aEVVdjRWd0tla1JSLVVTVXNCajlUNWlOUHprX2gyelZTZ2RDejdUV2dteTRZSWJvaGRzRWJ3anhDWTlCd1YtQ2hJTWtEZVhrNUQxZmhrcUFjc25jZGVNOFUta1ZobWhfbVdHVzhLUG50VUxXd21XeEdLTlA4TV85dXdNUlBwc2vSAbwBQVVfeXFMUGdCMzJIT3UwTDR5c3BINEExWW0tUks0RHlrNWlUNTlLX1l2bTN4UFp4b3h3d080LW50OWVtbDhuTXRGWkhCTl9FYy0yVkx3dkVoZXhKRkNnM3FQUDNfNkxhMWJvYUc5czBGcHRyRkFMX2o3LVBlVS1pVjdodnFKcjlYb213RzZjel9Hd2JnclZQV2VfOU9GdzczRGF2bHJ1OGVwTE1FX1dGRWtCOTFGc2VpX2NxM1JvRWxJRW8?oc=5"
         },
         {
-          "title": "Cak Imin Minta Stop Izin Baru Pinjol - InvestorTrust",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUy1pZUhSYmVONWl0aEM1VC1NSlV1MXczX0x6V3hrcWJGUFB0RVI4NzM1T0p5dUhXYTQtNDh6RUF5RlRnM0J5TXV2TjRXaExfNURfWVlYS3UyTVgyQTJCVHB4Z3YyT1RxbFkzdXBjRmV1MnRDWHZIRjlVdVh0bU5IdGROMA?oc=5"
+          "title": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWRtT0dSd3dCeE5HdzUzbmF1ME1XbFhCekg1c242QnJBNF9TR0d0WEtfV3lhVmtRdjdRY3Jjc2VBeEtSNjhZeHRtbFo2dHA1MWhRSkdNRzA4c1U5XzBUWk5PTkNqZ0tpaE9JQkd4Nlk5a0ZlS09RYTg0VjFSbGF1US16V25Pb1BmcFRXN2ptQTB6U3Z5SF9YSlRLU1dxZkxCWGlQbkVn0gGrAUFVX3lxTE5ZRzVfZkNlQ1Z0aC1iREQ2Z2VkMmdUNFlLS2tIQlNLZERlNmo0WmszY1FaM3loLVZrc3FzZTlJWGViU2l0dFhXRHN3WXNzUF80YzRFeHM4Z1U1M3NPV1NYclZwWkZkTkZpNzVYTUpUb0lMOWVGUkMzWFFTZVpLdHJWLVpBcGY1S3R4Ml9SM3FlYW0wUTh4b2tPU2dQMVQzRkhWdVBPR3FRaUx3MA?oc=5"
         },
         {
           "title": "Cak Imin Soroti Pinjol Jerat UMKM, Minta OJK hingga Polri Turun Tangan - Kompas.com",
@@ -114,7 +109,7 @@
         }
       ],
       "bodyBackedSourceCount": 3,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": true,
       "machineClassified": true,
       "social": {
@@ -125,33 +120,44 @@
       }
     },
     {
-      "id": "llm-4b60d40b10f4",
+      "id": "llm-98492a508f58",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Marwan Jafar",
-        "OJK"
+        "DPRD DKI Jakarta"
       ],
-      "headline": "DARURAT PINJOL! Marwan Jafar Desak OJK Bekukan Penyelenggara Bermasalah, Bukan Cuma Minta Action Plan - Teras Media",
-      "headlineZh": "议员要求OJK冻结问题网贷平台",
-      "summaryZh": "议员Marwan Jafar呼吁OJK冻结问题平台牌照，而非仅要求整改计划。",
-      "rationale": "议员喊话，无官方确认",
-      "independentSourceCount": 1,
+      "headline": "Bunga Tinggi hingga Teror Debt Collector, DPRD DKI Minta Pemerintah Bertindak Tegas soal Pinjol - Tribunjakarta.com",
+      "headlineZh": "雅加达议会要求严管网贷催收",
+      "summaryZh": "雅加达省议会公开要求政府与监管严打网贷高息及恐吓式催收，属地方议会表态，尚无具体措施落地。",
+      "rationale": "地方议会公开要求监管介入",
+      "independentSourceCount": 3,
       "domains": [
-        "terasmedia.co"
+        "dprd-dkijakartaprov.go.id",
+        "gonews.co",
+        "jakarta.tribunnews.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "9a98091ade04f0f4"
+        "500b155a3700a7b0",
+        "4947e8baabe897a2",
+        "06c66db6804a081a"
       ],
       "articles": [
         {
-          "title": "DARURAT PINJOL! Marwan Jafar Desak OJK Bekukan Penyelenggara Bermasalah, Bukan Cuma Minta Action Plan - Teras Media",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOUpoQU9Zdjd0LTVoV3NvcHRJQzRwM1JMMXBEZlBJOVN2RlpsdVhxWkl6LWN1bUFCR0V1NG9VbnJ1VGtkR0R1Ymh5Z3lzM3pUSzRBbk1OMDBCVzg4blIyelROOXp1Y1drcWZfcWJ6eTFhSV82ekVfS1ZtT1BqcEtIdl9qMDJRTjdBc1VTdFhHSDhLYm5KWkFKNkFERXRGUGNySENYX1VsWWVIZ1psOHYzT25mR096UUVDdDBXQm91MHNINXExV1JULXFFSTVXY3dhWl9SUFdpVkN5WGR1dTJXRQ?oc=5"
+          "title": "Bunga Tinggi hingga Teror Debt Collector, DPRD DKI Minta Pemerintah Bertindak Tegas soal Pinjol - Tribunjakarta.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYURRLXZDX3F6Z3dKcGpJUGJDQzJWb0tuam9TWUdaNDRkbTgzdkJGNHlEZnZBQnU4TFhOczZibk13YkJPWlBHLTRJOTVIdG9qQWF3cDF4RkN5bmVtTEVrcnlhSlBwQzlFUTlNcXgtc2Vhc3FkZEY4SnVFOFlpeHM5WU9BN0xlLVJnR1BId3hhZ2RKYnlFQk9jRWJrd3dSSm9VMFpFYWRVV1BBV0hOdDJfR1JfU1F5S3N6aUh1WnVkc3dRZXQxeHdRRG9Yc2xKUmVPWF9QOExwUQ?oc=5"
+        },
+        {
+          "title": "DPRD DKI Desak Pengawasan Pinjol Diperketat, Praktik Penagihan Intimidatif Harus Ditindak - GoNews.co",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc3NhalhnWnpvX284UWdPZV9uRUVxSzVXNjFfQllDMEpqNXk3WkJ2T25mRFlBcFoydlBsYkFCcnA2Y2MwRnhjaXlkYXJVeHRTSXRQdTVPT1Q0SWZXNlBtMlRHTldMckZMOE13T1FTNTFGUkk2VjNmS1l4UXVZQzg1NTVTR2NjZWt0S05jaFc1ellRUWVGemQwS1J0MG9IME41LV9QXzNwRFdwSGdWRTkweVJFUlV6eVFJaklxT2FHdXp5YW41SFQyMlU5bzBaZw?oc=5"
+        },
+        {
+          "title": "Tumpas Pinjol Ilegal, Praktik Penagihan Mirip Lintah Darat - DPRD Provinsi DKI Jakarta",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVJCTFFIc0x1Mlo3X0pSYjlRbWk2TDM5cDlweEk2VXdWczRELVJ3b0JMclFCUGY2WG9Rd29iemhfQk1wSDNrU3pjdmVWNTdCZjVzOE1yZERuc0M2UzAxSkpSVTFicVVNVFhudWRzNW0tMHp1eGVHam9XUDhmYTJHODF0YTk0ZE51UmVFRWp1VkN0SlFpUjI4?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -162,7 +168,50 @@
       }
     },
     {
-      "id": "llm-b148ebc26a09",
+      "id": "llm-06a621379cf9",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Kemenko PM",
+        "OJK"
+      ],
+      "headline": "Menko PM Minta Pinjol Tidak Bebani Pelaku UMKM - TVRI News",
+      "headlineZh": "统筹部长要求整改网贷系统",
+      "summaryZh": "经济统筹部长公开要求网贷不得加重UMKM负担、推动系统整改，属部长级表态，无具体措施。",
+      "rationale": "部长公开表态要求整改网贷",
+      "independentSourceCount": 2,
+      "domains": [
+        "infopublik.id",
+        "nasional.tvrinews.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "667b3d315811f4ed",
+        "7e8df9d7078cac76"
+      ],
+      "articles": [
+        {
+          "title": "Menko PM Minta Pinjol Tidak Bebani Pelaku UMKM - TVRI News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcG5zUXNsZlNaVmlQV2wxMHRzRmgzNmRiTVFaRW9wQWtwYXpFSmM2X3IwbzZBZDZGVFllaGRGSEx5MVl0YjItS2lzZGpaM2daWFhxZmFhRnNld084eVk0SDBlVElDX1gtLVRxNllXVmQybVY2M3pEVG5EOEMtSnZ1U1VqcjViRXFoOEpFQmtMdGlBdHRHTVE?oc=5"
+        },
+        {
+          "title": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVN1enFDNGxEbHJhcHBEbDk2bHBWYlBjMloyT0lCLVFVZVEwdWdXdW83bnVoNjR6bVRzUGVhSmFNTXJWanIyS0ZrdENXUF83Q0pUbllXMUpaU2F6d3owNFpCZFd2cHFfSWg1a2p2dWpZNENlQ29qTW5lb3YzdWFGWkhmMVQ0OWtaMU9SdnRtZXU4NXpvMVZnNVpkWTRhWUtRNHhQQjloeFgwUEM4cVpEY0p6Z3ludGpkbWxsY05B?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-092fcfd1e938",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
@@ -170,18 +219,22 @@
         "Komdigi"
       ],
       "headline": "DPR Minta Praktik Pinjol Diawasi, Komdigi Bisa Nonaktifkan Nomor Debt Collector - Katadata.co.id",
-      "headlineZh": "国会要求加强网贷监管并打击非法网贷",
-      "summaryZh": "国会要求Komdigi加强网贷监管、可停用违规催收号码，并追查非法网贷网络。",
-      "rationale": "国会公开施压监管",
-      "independentSourceCount": 2,
+      "headlineZh": "国会要求严打非法网贷与催收",
+      "summaryZh": "国会议员公开要求Komdigi加强监管、停投非法网贷广告并停用违规催收号码，属议员喊话。",
+      "rationale": "议员公开要求监管行动",
+      "independentSourceCount": 4,
       "domains": [
+        "fraksipkb.com",
         "katadata.co.id",
-        "medanposonline.com"
+        "medanposonline.com",
+        "validnews.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
         "8afe6eb65d45e988",
-        "13f3af6720e8f197"
+        "13f3af6720e8f197",
+        "7b05ee0ce2c5e6f5",
+        "3aed827a9c97ed06"
       ],
       "articles": [
         {
@@ -191,126 +244,17 @@
         {
           "title": "DPR RI Desak Komdigi Berantas Pinjol Ilegal Hingga ke Akar Jaringan - Medan Pos",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVdOOWJ3bUwwQlBUYi1oM2xIRnlJU3VjbXNBMVhqSnkzdWFhbERFM2VhWXlyMTB6dnVuTFlKa0REcFhmSHpYUlUyNmRXNjZ2V0czeU11WkhySHdDVU1aS0JEYTBWazMxbWVQX3NmbEpYYWFONE42U2RhYUR5blo5NGg1STJFV1l5UE5QTFZpdkhwcHlIY3VEdHF5YUtBUnhCNzZMYV9RWTlVd1hWNVhOYVBocXY?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-f37c5c5e6ff8",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Neng Eem",
-        "MPR"
-      ],
-      "headline": "Desak Pemerintah Hapus Pinjol Merugikan, Neng Eem: Buka Akses Kredit Perbankan yang Mudah Bukan Menjerat Rakyat - Jakartanews.id",
-      "headlineZh": "议员Neng Eem要求取缔有害网贷",
-      "summaryZh": "MPR议员Neng Eem公开要求政府取缔有害网贷，并开放便捷银行信贷渠道。",
-      "rationale": "议员公开表态",
-      "independentSourceCount": 2,
-      "domains": [
-        "jakartanews.id",
-        "mpr.go.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "3a73da0ecb3a4d44",
-        "95fcfa8fbb398b30"
-      ],
-      "articles": [
-        {
-          "title": "Desak Pemerintah Hapus Pinjol Merugikan, Neng Eem: Buka Akses Kredit Perbankan yang Mudah Bukan Menjerat Rakyat - Jakartanews.id",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMUNuOTdKRFRwU0tfdWkwbUMyWEpwWENkUjBkb3FFMk1PRTU3NjAzMUFjRXhLdWg5eUtHMndpWnUzSHdpc2V3eXBjT0ZvaDlyWFdnMUpDaWJSQ1RuSHZhQnpnRlR4THoza3pJZ0tROHVrT2hCTm1NTDhPU3RYT2RlMHllaTFjOW9UaU9xVVNBclNQVmRUVHNDeDVuVERhNWExSmRhVTNTa1BrQTBRNXZfblZpT2RUOGh0LUotcHNkVlBUQzI5MFFaOHdyQnN0WHl5UGJ0RE5OaDBON0IwUEdQOU5PSlN1Z0dPRlHSAeoBQVVfeXFMTTFDbjk3SkRUcFNLX3VpMG1DMlhKcFhDZFIwZG9xRTJNT0U1NzYwMzFBY0V4S3VoOXlLRzJ3aVp1M0h3aXNld3lwY09Gb2g5clhXZzFKQ2liUkNUbkh2YUJ6Z0ZUeEx6M2t6SWdLUTh1a09oQk5tTUw4T1N0WE9kZTB5ZWkxYzlvVGlPcVVTQXJTUFZkVFRzQ3g1blREYTVhMUpkYVUzU2tQa0EwUTV2X25WaU9kVDhodC1KLXBzZFZQVEMyOTBRWjh3ckJzdFh5eVBidEROTmgwTjdCMFBHUDlOT0pTdWdHT0ZR?oc=5"
         },
-        {
-          "title": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZjNSLVY0M0lGUUxQTDBzZUdGY0JIUDdQajIwaHdUQXFXYzNBQWpFb2lyR1dWc3VZYkVCZzNsSktmWDRDNjdUVURNUDkwTG5neVVFc0lwT3ZxNlU5dG5hbUMxbXNYM01lWFRoUmptUmJKclFYOVpEWXM1XzZDSDRSbm45WQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9da4004fb2bf",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Iman Sukri",
-        "FPKB",
-        "DPR"
-      ],
-      "headline": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal - FPKB DPR RI",
-      "headlineZh": "议员要求平台停止非法网贷广告",
-      "summaryZh": "PKB议员Iman Sukri要求数字平台立即停止投放非法网贷广告。",
-      "rationale": "议员公开喊话",
-      "independentSourceCount": 1,
-      "domains": [
-        "fraksipkb.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7b05ee0ce2c5e6f5"
-      ],
-      "articles": [
         {
           "title": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal - FPKB DPR RI",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQURTRmZSSE9fZloza0FCY0JMVG44bVI3UFlDN1VudXI5Zk5GY0p5M0ZTaDI2TGJWTUZZZnM0czFrc20tVFNuenpZTXlYRW50d05RN3dUWEl1NEUwSE5VRTRxRVV6eHgtUXVIU2JDaVItUkVHSlR4U0lOeWxfUU50WF9haEtYS3VVcFRicjdBbk9LVGlTcGIyMy1WS0pfTVJwclBLSlZuQ2R2WDRDZXJkMTZPMVVOZ241bmc?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9f29eff432e7",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "DPR"
-      ],
-      "headline": "Legislator Minta Penindakan Iklan Pinjol Ilegal Tak Tunggu Aduan - Validnews",
-      "headlineZh": "议员要求主动打击非法网贷广告",
-      "summaryZh": "议员要求监管方不必等投诉即主动打击非法网贷广告。",
-      "rationale": "议员公开喊话",
-      "independentSourceCount": 1,
-      "domains": [
-        "validnews.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "3aed827a9c97ed06"
-      ],
-      "articles": [
+        },
         {
           "title": "Legislator Minta Penindakan Iklan Pinjol Ilegal Tak Tunggu Aduan - Validnews",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDNXREpjYzdvYUhfTUlfZUJHSlhmb3dMeTdiM1lLRTkzbVF5QmZIMl9VOGI0ci1sVGdIX2JqVkJ6T3NvQXhCLWxNV1lPQjNrSjFsLUJKZ1VydnpncTd6YjZKZklUUjRQcmJqeWpUMGZ4RldXVHMzNVE2TXhRckZwQ0tJWDhxUjZWRjZZXzl5ZDdEY1RLU1ZQQTZSbWNUN3NZQm5jNjh3NkFUbVI5RWtJN1k0aUVhQQ?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 4,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -322,28 +266,28 @@
       }
     },
     {
-      "id": "llm-8c69cd8bc9e6",
+      "id": "llm-2e092e42bbc8",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Menko PM"
+        "MPR"
       ],
-      "headline": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
-      "headlineZh": "统筹部长要求整顿网贷系统",
-      "summaryZh": "人类发展与文化统筹部长要求整顿网贷系统以保护民众。",
-      "rationale": "部长公开表态",
+      "headline": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
+      "headlineZh": "MPR议员要求取缔网贷",
+      "summaryZh": "MPR议员Neng Eem公开要求政府取缔网贷、开放银行信贷渠道，属议员喊话。",
+      "rationale": "议员公开要求取缔网贷",
       "independentSourceCount": 1,
       "domains": [
-        "infopublik.id"
+        "mpr.go.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "7e8df9d7078cac76"
+        "95fcfa8fbb398b30"
       ],
       "articles": [
         {
-          "title": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVN1enFDNGxEbHJhcHBEbDk2bHBWYlBjMloyT0lCLVFVZVEwdWdXdW83bnVoNjR6bVRzUGVhSmFNTXJWanIyS0ZrdENXUF83Q0pUbllXMUpaU2F6d3owNFpCZFd2cHFfSWg1a2p2dWpZNENlQ29qTW5lb3YzdWFGWkhmMVQ0OWtaMU9SdnRtZXU4NXpvMVZnNVpkWTRhWUtRNHhQQjloeFgwUEM4cVpEY0p6Z3ludGpkbWxsY05B?oc=5"
+          "title": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZjNSLVY0M0lGUUxQTDBzZUdGY0JIUDdQajIwaHdUQXFXYzNBQWpFb2lyR1dWc3VZYkVCZzNsSktmWDRDNjdUVURNUDkwTG5neVVFc0lwT3ZxNlU5dG5hbUMxbXNYM01lWFRoUmptUmJKclFYOVpEWXM1XzZDSDRSbm45WQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -366,8 +310,8 @@
       ],
       "headline": "OJK Bekukan 1.529 Entitas Keuangan Ilegal hingga November 2026, Pinjol & Investasi Ilegal Tertinggi - Data Indonesia.id",
       "headlineZh": "OJK冻结1529家非法金融实体",
-      "summaryZh": "OJK截至11月冻结1,529家非法金融实体，网贷与非法投资最多。",
-      "rationale": "监管执法行动",
+      "summaryZh": "OJK截至2026年11月冻结1,529家非法金融实体，其中非法网贷与非法投资最多，属具体监管执法。",
+      "rationale": "监管机构具体执法行动",
       "independentSourceCount": 1,
       "domains": [
         "dataindonesia.id"
@@ -394,42 +338,6 @@
       }
     },
     {
-      "id": "llm-1c6fbb2c226a",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Minta Fintech Lending Selektif Salurkan Pinjaman Jelang Libur Nataru - Infobanknews",
-      "headlineZh": "OJK要求网贷节前审慎放贷",
-      "summaryZh": "OJK要求金融科技借贷在年末假期前审慎放贷。",
-      "rationale": "监管机构公开要求",
-      "independentSourceCount": 1,
-      "domains": [
-        "infobanknews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "93972b70f0310285"
-      ],
-      "articles": [
-        {
-          "title": "OJK Minta Fintech Lending Selektif Salurkan Pinjaman Jelang Libur Nataru - Infobanknews",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNXUUl2NVpYVWFQc0FEM3VVNWNRVnlOaWl5d29EVEl5Z1cwSXdoNWhqUTV5eVpmeS14eEdlcS1PSjZyT1hNeGNmVk1JRXkzaW5mVDExYTFXenNhN1oxbF9OM3ZLM1M5NUtSTjc4SFE3RlQwLWx6YWNUZ1VzV0dUX3dnSmNjcTdueVBxWFJLSmtlV1AzcEhyZ3RxcDRhdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
       "id": "llm-3ff808891dd0",
       "eventType": "regulatory_action",
       "severity": 0.75,
@@ -438,9 +346,9 @@
         "Batumbu"
       ],
       "headline": "OJK Pantau Ketat 18 Pindar dan 6 Multifinance Bermasalah, Batumbu Kena Sanksi PKU - Stabilitas.id",
-      "headlineZh": "OJK严查18家Pindar并处罚Batumbu",
-      "summaryZh": "OJK严密监控18家Pindar与6家问题多融资公司，Batumbu被处以PKU制裁。",
-      "rationale": "监管处罚与监控",
+      "headlineZh": "OJK严盯18家Pindar并处罚Batumbu",
+      "summaryZh": "OJK对18家Pindar与6家问题多融资机构加强监控，并对Batumbu实施PKU制裁，属具体监管处罚。",
+      "rationale": "监管机构具体处罚与监控",
       "independentSourceCount": 1,
       "domains": [
         "stabilitas.id"
@@ -472,8 +380,8 @@
     "method": "deepseek_credit_event_v1",
     "status": "ok",
     "candidateCount": 40,
-    "eventGroupCount": 11,
-    "rejectedNonEvents": 15,
+    "eventGroupCount": 8,
+    "rejectedNonEvents": 11,
     "unassignedCount": 0,
     "articleBodyStatus": {
       "ok": 40
@@ -482,39 +390,38 @@
   },
   "events": [
     {
-      "id": "llm-938d9bff2a64",
+      "id": "llm-505fa03991b3",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Cak Imin",
         "DPR",
+        "Cak Imin",
         "OJK",
         "Polri"
       ],
-      "headline": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
-      "headlineZh": "Cak Imin要求停止发放新网贷牌照",
-      "summaryZh": "国会副议长Cak Imin公开要求不再发放新网贷牌照，并呼吁OJK与警方介入整治网贷对中小微企业的伤害。",
-      "rationale": "议员公开喊话，非总统府确认",
-      "independentSourceCount": 3,
+      "headline": "Cak Imin Minta Izin Baru Pinjol Disetop, Soroti Bunga hingga 110 Persen - Jawa Pos",
+      "headlineZh": "Cak Imin要求停发新网贷牌照",
+      "summaryZh": "国会副议长Cak Imin公开要求停止发放新网贷牌照，并点名利率高达110%、要求OJK与警方介入；属议员喊话，非总统府确认。",
+      "rationale": "议员公开表态要求限制网贷，属政策信号",
+      "independentSourceCount": 2,
       "domains": [
         "batampos.jawapos.com",
-        "investortrust.id",
         "regional.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "94f667f2a4162afa",
         "89a960d46596e7cb",
-        "7e82e3445360bc6e",
         "726b2b68db229afc"
       ],
       "articles": [
         {
-          "title": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWRtT0dSd3dCeE5HdzUzbmF1ME1XbFhCekg1c242QnJBNF9TR0d0WEtfV3lhVmtRdjdRY3Jjc2VBeEtSNjhZeHRtbFo2dHA1MWhRSkdNRzA4c1U5XzBUWk5PTkNqZ0tpaE9JQkd4Nlk5a0ZlS09RYTg0VjFSbGF1US16V25Pb1BmcFRXN2ptQTB6U3Z5SF9YSlRLU1dxZkxCWGlQbkVn0gGrAUFVX3lxTE5ZRzVfZkNlQ1Z0aC1iREQ2Z2VkMmdUNFlLS2tIQlNLZERlNmo0WmszY1FaM3loLVZrc3FzZTlJWGViU2l0dFhXRHN3WXNzUF80YzRFeHM4Z1U1M3NPV1NYclZwWkZkTkZpNzVYTUpUb0lMOWVGUkMzWFFTZVpLdHJWLVpBcGY1S3R4Ml9SM3FlYW0wUTh4b2tPU2dQMVQzRkhWdVBPR3FRaUx3MA?oc=5"
+          "title": "Cak Imin Minta Izin Baru Pinjol Disetop, Soroti Bunga hingga 110 Persen - Jawa Pos",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkhZcFI3bG8tZ2pxM282MDhMVW91YlI4NDJBY0UwRnRsOVNYMmVzZG9tamtGanV2aEVVdjRWd0tla1JSLVVTVXNCajlUNWlOUHprX2gyelZTZ2RDejdUV2dteTRZSWJvaGRzRWJ3anhDWTlCd1YtQ2hJTWtEZVhrNUQxZmhrcUFjc25jZGVNOFUta1ZobWhfbVdHVzhLUG50VUxXd21XeEdLTlA4TV85dXdNUlBwc2vSAbwBQVVfeXFMUGdCMzJIT3UwTDR5c3BINEExWW0tUks0RHlrNWlUNTlLX1l2bTN4UFp4b3h3d080LW50OWVtbDhuTXRGWkhCTl9FYy0yVkx3dkVoZXhKRkNnM3FQUDNfNkxhMWJvYUc5czBGcHRyRkFMX2o3LVBlVS1pVjdodnFKcjlYb213RzZjel9Hd2JnclZQV2VfOU9GdzczRGF2bHJ1OGVwTE1FX1dGRWtCOTFGc2VpX2NxM1JvRWxJRW8?oc=5"
         },
         {
-          "title": "Cak Imin Minta Stop Izin Baru Pinjol - InvestorTrust",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUy1pZUhSYmVONWl0aEM1VC1NSlV1MXczX0x6V3hrcWJGUFB0RVI4NzM1T0p5dUhXYTQtNDh6RUF5RlRnM0J5TXV2TjRXaExfNURfWVlYS3UyTVgyQTJCVHB4Z3YyT1RxbFkzdXBjRmV1MnRDWHZIRjlVdVh0bU5IdGROMA?oc=5"
+          "title": "Bunga Pinjol Mencekik, Cak Imin Minta Tak Ada Izin Baru - Jawa Pos",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWRtT0dSd3dCeE5HdzUzbmF1ME1XbFhCekg1c242QnJBNF9TR0d0WEtfV3lhVmtRdjdRY3Jjc2VBeEtSNjhZeHRtbFo2dHA1MWhRSkdNRzA4c1U5XzBUWk5PTkNqZ0tpaE9JQkd4Nlk5a0ZlS09RYTg0VjFSbGF1US16V25Pb1BmcFRXN2ptQTB6U3Z5SF9YSlRLU1dxZkxCWGlQbkVn0gGrAUFVX3lxTE5ZRzVfZkNlQ1Z0aC1iREQ2Z2VkMmdUNFlLS2tIQlNLZERlNmo0WmszY1FaM3loLVZrc3FzZTlJWGViU2l0dFhXRHN3WXNzUF80YzRFeHM4Z1U1M3NPV1NYclZwWkZkTkZpNzVYTUpUb0lMOWVGUkMzWFFTZVpLdHJWLVpBcGY1S3R4Ml9SM3FlYW0wUTh4b2tPU2dQMVQzRkhWdVBPR3FRaUx3MA?oc=5"
         },
         {
           "title": "Cak Imin Soroti Pinjol Jerat UMKM, Minta OJK hingga Polri Turun Tangan - Kompas.com",
@@ -522,7 +429,7 @@
         }
       ],
       "bodyBackedSourceCount": 3,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": true,
       "machineClassified": true,
       "social": {
@@ -533,33 +440,44 @@
       }
     },
     {
-      "id": "llm-4b60d40b10f4",
+      "id": "llm-98492a508f58",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Marwan Jafar",
-        "OJK"
+        "DPRD DKI Jakarta"
       ],
-      "headline": "DARURAT PINJOL! Marwan Jafar Desak OJK Bekukan Penyelenggara Bermasalah, Bukan Cuma Minta Action Plan - Teras Media",
-      "headlineZh": "议员要求OJK冻结问题网贷平台",
-      "summaryZh": "议员Marwan Jafar呼吁OJK冻结问题平台牌照，而非仅要求整改计划。",
-      "rationale": "议员喊话，无官方确认",
-      "independentSourceCount": 1,
+      "headline": "Bunga Tinggi hingga Teror Debt Collector, DPRD DKI Minta Pemerintah Bertindak Tegas soal Pinjol - Tribunjakarta.com",
+      "headlineZh": "雅加达议会要求严管网贷催收",
+      "summaryZh": "雅加达省议会公开要求政府与监管严打网贷高息及恐吓式催收，属地方议会表态，尚无具体措施落地。",
+      "rationale": "地方议会公开要求监管介入",
+      "independentSourceCount": 3,
       "domains": [
-        "terasmedia.co"
+        "dprd-dkijakartaprov.go.id",
+        "gonews.co",
+        "jakarta.tribunnews.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "9a98091ade04f0f4"
+        "500b155a3700a7b0",
+        "4947e8baabe897a2",
+        "06c66db6804a081a"
       ],
       "articles": [
         {
-          "title": "DARURAT PINJOL! Marwan Jafar Desak OJK Bekukan Penyelenggara Bermasalah, Bukan Cuma Minta Action Plan - Teras Media",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOUpoQU9Zdjd0LTVoV3NvcHRJQzRwM1JMMXBEZlBJOVN2RlpsdVhxWkl6LWN1bUFCR0V1NG9VbnJ1VGtkR0R1Ymh5Z3lzM3pUSzRBbk1OMDBCVzg4blIyelROOXp1Y1drcWZfcWJ6eTFhSV82ekVfS1ZtT1BqcEtIdl9qMDJRTjdBc1VTdFhHSDhLYm5KWkFKNkFERXRGUGNySENYX1VsWWVIZ1psOHYzT25mR096UUVDdDBXQm91MHNINXExV1JULXFFSTVXY3dhWl9SUFdpVkN5WGR1dTJXRQ?oc=5"
+          "title": "Bunga Tinggi hingga Teror Debt Collector, DPRD DKI Minta Pemerintah Bertindak Tegas soal Pinjol - Tribunjakarta.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYURRLXZDX3F6Z3dKcGpJUGJDQzJWb0tuam9TWUdaNDRkbTgzdkJGNHlEZnZBQnU4TFhOczZibk13YkJPWlBHLTRJOTVIdG9qQWF3cDF4RkN5bmVtTEVrcnlhSlBwQzlFUTlNcXgtc2Vhc3FkZEY4SnVFOFlpeHM5WU9BN0xlLVJnR1BId3hhZ2RKYnlFQk9jRWJrd3dSSm9VMFpFYWRVV1BBV0hOdDJfR1JfU1F5S3N6aUh1WnVkc3dRZXQxeHdRRG9Yc2xKUmVPWF9QOExwUQ?oc=5"
+        },
+        {
+          "title": "DPRD DKI Desak Pengawasan Pinjol Diperketat, Praktik Penagihan Intimidatif Harus Ditindak - GoNews.co",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc3NhalhnWnpvX284UWdPZV9uRUVxSzVXNjFfQllDMEpqNXk3WkJ2T25mRFlBcFoydlBsYkFCcnA2Y2MwRnhjaXlkYXJVeHRTSXRQdTVPT1Q0SWZXNlBtMlRHTldMckZMOE13T1FTNTFGUkk2VjNmS1l4UXVZQzg1NTVTR2NjZWt0S05jaFc1ellRUWVGemQwS1J0MG9IME41LV9QXzNwRFdwSGdWRTkweVJFUlV6eVFJaklxT2FHdXp5YW41SFQyMlU5bzBaZw?oc=5"
+        },
+        {
+          "title": "Tumpas Pinjol Ilegal, Praktik Penagihan Mirip Lintah Darat - DPRD Provinsi DKI Jakarta",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVJCTFFIc0x1Mlo3X0pSYjlRbWk2TDM5cDlweEk2VXdWczRELVJ3b0JMclFCUGY2WG9Rd29iemhfQk1wSDNrU3pjdmVWNTdCZjVzOE1yZERuc0M2UzAxSkpSVTFicVVNVFhudWRzNW0tMHp1eGVHam9XUDhmYTJHODF0YTk0ZE51UmVFRWp1VkN0SlFpUjI4?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -570,7 +488,50 @@
       }
     },
     {
-      "id": "llm-b148ebc26a09",
+      "id": "llm-06a621379cf9",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Kemenko PM",
+        "OJK"
+      ],
+      "headline": "Menko PM Minta Pinjol Tidak Bebani Pelaku UMKM - TVRI News",
+      "headlineZh": "统筹部长要求整改网贷系统",
+      "summaryZh": "经济统筹部长公开要求网贷不得加重UMKM负担、推动系统整改，属部长级表态，无具体措施。",
+      "rationale": "部长公开表态要求整改网贷",
+      "independentSourceCount": 2,
+      "domains": [
+        "infopublik.id",
+        "nasional.tvrinews.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "667b3d315811f4ed",
+        "7e8df9d7078cac76"
+      ],
+      "articles": [
+        {
+          "title": "Menko PM Minta Pinjol Tidak Bebani Pelaku UMKM - TVRI News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcG5zUXNsZlNaVmlQV2wxMHRzRmgzNmRiTVFaRW9wQWtwYXpFSmM2X3IwbzZBZDZGVFllaGRGSEx5MVl0YjItS2lzZGpaM2daWFhxZmFhRnNld084eVk0SDBlVElDX1gtLVRxNllXVmQybVY2M3pEVG5EOEMtSnZ1U1VqcjViRXFoOEpFQmtMdGlBdHRHTVE?oc=5"
+        },
+        {
+          "title": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVN1enFDNGxEbHJhcHBEbDk2bHBWYlBjMloyT0lCLVFVZVEwdWdXdW83bnVoNjR6bVRzUGVhSmFNTXJWanIyS0ZrdENXUF83Q0pUbllXMUpaU2F6d3owNFpCZFd2cHFfSWg1a2p2dWpZNENlQ29qTW5lb3YzdWFGWkhmMVQ0OWtaMU9SdnRtZXU4NXpvMVZnNVpkWTRhWUtRNHhQQjloeFgwUEM4cVpEY0p6Z3ludGpkbWxsY05B?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-092fcfd1e938",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
@@ -578,18 +539,22 @@
         "Komdigi"
       ],
       "headline": "DPR Minta Praktik Pinjol Diawasi, Komdigi Bisa Nonaktifkan Nomor Debt Collector - Katadata.co.id",
-      "headlineZh": "国会要求加强网贷监管并打击非法网贷",
-      "summaryZh": "国会要求Komdigi加强网贷监管、可停用违规催收号码，并追查非法网贷网络。",
-      "rationale": "国会公开施压监管",
-      "independentSourceCount": 2,
+      "headlineZh": "国会要求严打非法网贷与催收",
+      "summaryZh": "国会议员公开要求Komdigi加强监管、停投非法网贷广告并停用违规催收号码，属议员喊话。",
+      "rationale": "议员公开要求监管行动",
+      "independentSourceCount": 4,
       "domains": [
+        "fraksipkb.com",
         "katadata.co.id",
-        "medanposonline.com"
+        "medanposonline.com",
+        "validnews.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
         "8afe6eb65d45e988",
-        "13f3af6720e8f197"
+        "13f3af6720e8f197",
+        "7b05ee0ce2c5e6f5",
+        "3aed827a9c97ed06"
       ],
       "articles": [
         {
@@ -599,142 +564,14 @@
         {
           "title": "DPR RI Desak Komdigi Berantas Pinjol Ilegal Hingga ke Akar Jaringan - Medan Pos",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVdOOWJ3bUwwQlBUYi1oM2xIRnlJU3VjbXNBMVhqSnkzdWFhbERFM2VhWXlyMTB6dnVuTFlKa0REcFhmSHpYUlUyNmRXNjZ2V0czeU11WkhySHdDVU1aS0JEYTBWazMxbWVQX3NmbEpYYWFONE42U2RhYUR5blo5NGg1STJFV1l5UE5QTFZpdkhwcHlIY3VEdHF5YUtBUnhCNzZMYV9RWTlVd1hWNVhOYVBocXY?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-f37c5c5e6ff8",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Neng Eem",
-        "MPR"
-      ],
-      "headline": "Desak Pemerintah Hapus Pinjol Merugikan, Neng Eem: Buka Akses Kredit Perbankan yang Mudah Bukan Menjerat Rakyat - Jakartanews.id",
-      "headlineZh": "议员Neng Eem要求取缔有害网贷",
-      "summaryZh": "MPR议员Neng Eem公开要求政府取缔有害网贷，并开放便捷银行信贷渠道。",
-      "rationale": "议员公开表态",
-      "independentSourceCount": 2,
-      "domains": [
-        "jakartanews.id",
-        "mpr.go.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "3a73da0ecb3a4d44",
-        "95fcfa8fbb398b30"
-      ],
-      "articles": [
-        {
-          "title": "Desak Pemerintah Hapus Pinjol Merugikan, Neng Eem: Buka Akses Kredit Perbankan yang Mudah Bukan Menjerat Rakyat - Jakartanews.id",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMUNuOTdKRFRwU0tfdWkwbUMyWEpwWENkUjBkb3FFMk1PRTU3NjAzMUFjRXhLdWg5eUtHMndpWnUzSHdpc2V3eXBjT0ZvaDlyWFdnMUpDaWJSQ1RuSHZhQnpnRlR4THoza3pJZ0tROHVrT2hCTm1NTDhPU3RYT2RlMHllaTFjOW9UaU9xVVNBclNQVmRUVHNDeDVuVERhNWExSmRhVTNTa1BrQTBRNXZfblZpT2RUOGh0LUotcHNkVlBUQzI5MFFaOHdyQnN0WHl5UGJ0RE5OaDBON0IwUEdQOU5PSlN1Z0dPRlHSAeoBQVVfeXFMTTFDbjk3SkRUcFNLX3VpMG1DMlhKcFhDZFIwZG9xRTJNT0U1NzYwMzFBY0V4S3VoOXlLRzJ3aVp1M0h3aXNld3lwY09Gb2g5clhXZzFKQ2liUkNUbkh2YUJ6Z0ZUeEx6M2t6SWdLUTh1a09oQk5tTUw4T1N0WE9kZTB5ZWkxYzlvVGlPcVVTQXJTUFZkVFRzQ3g1blREYTVhMUpkYVUzU2tQa0EwUTV2X25WaU9kVDhodC1KLXBzZFZQVEMyOTBRWjh3ckJzdFh5eVBidEROTmgwTjdCMFBHUDlOT0pTdWdHT0ZR?oc=5"
         },
-        {
-          "title": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZjNSLVY0M0lGUUxQTDBzZUdGY0JIUDdQajIwaHdUQXFXYzNBQWpFb2lyR1dWc3VZYkVCZzNsSktmWDRDNjdUVURNUDkwTG5neVVFc0lwT3ZxNlU5dG5hbUMxbXNYM01lWFRoUmptUmJKclFYOVpEWXM1XzZDSDRSbm45WQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9da4004fb2bf",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Iman Sukri",
-        "FPKB",
-        "DPR"
-      ],
-      "headline": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal - FPKB DPR RI",
-      "headlineZh": "议员要求平台停止非法网贷广告",
-      "summaryZh": "PKB议员Iman Sukri要求数字平台立即停止投放非法网贷广告。",
-      "rationale": "议员公开喊话",
-      "independentSourceCount": 1,
-      "domains": [
-        "fraksipkb.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7b05ee0ce2c5e6f5"
-      ],
-      "articles": [
         {
           "title": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal - FPKB DPR RI",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQURTRmZSSE9fZloza0FCY0JMVG44bVI3UFlDN1VudXI5Zk5GY0p5M0ZTaDI2TGJWTUZZZnM0czFrc20tVFNuenpZTXlYRW50d05RN3dUWEl1NEUwSE5VRTRxRVV6eHgtUXVIU2JDaVItUkVHSlR4U0lOeWxfUU50WF9haEtYS3VVcFRicjdBbk9LVGlTcGIyMy1WS0pfTVJwclBLSlZuQ2R2WDRDZXJkMTZPMVVOZ241bmc?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-10b064ef387a",
-      "eventType": "regulatory_action",
-      "severity": 0.75,
-      "entities": [
-        "Kemkomdigi",
-        "OJK"
-      ],
-      "headline": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
-      "headlineZh": "通信部加速处置非法网贷内容",
-      "summaryZh": "Kemkomdigi称已处置70,394条非法网贷内容，可停用违法催收号码，OJK收到43,229起投诉。",
-      "rationale": "官方宣布具体处置措施",
-      "independentSourceCount": 4,
-      "domains": [
-        "infopublik.id",
-        "kominfo.babelprov.go.id",
-        "ngopibareng.id",
-        "vibizmedia.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "f3f4be3695bb255e",
-        "77a8302f7109300d",
-        "6126188e890f0efa",
-        "f9d08fe4b4db12df"
-      ],
-      "articles": [
-        {
-          "title": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MVh2ekROTkc1V05OMmlxYkJvVld2S1RLOFctaGRYd3hydVNVcno0STdIOXo5SDJCU2NEb3lXel9ySDdEcjBpR2I4Wkc1YjVjQUE?oc=5"
         },
         {
-          "title": "Kemkomdigi Percepat Penanganan Pinjaman Online Ilegal - Pemerintah Provinsi Kepulauan Bangka Belitung",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEZpSzM4WG0yazVuZGNNRThVRlV2VnRCek95OTdObURZNWgwUXlpc05oMnBfaUtXeEhMNEZEa3BSN3dUbDdYQ0hpNzA1X1JFRzhPVUxtNXFlTDg1bWpvWUFwQm50b2NIRmFlZmdvQXV1T3IxRGJmS0d2QlY5TWFhZXphRnQyMXVZWTQ1cXFFdV8wQ0tzUUtWTFIzQ2hLZw?oc=5"
-        },
-        {
-          "title": "Kemkomdigi Tangani 70.394 Konten Pinjol Ilegal, Nomor Penagih Melanggar Hukum Bisa Dinonaktifkan - Vibizmedia.com",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX1ZQYnJzX25RMFU0ZWhYVHhraFFJNkZRQnhTcjAyMmVZODRnX0lRQXVpakRxcUlJTi1OR2dTdmxNZFlNSl8xbHdEQmM4cGpMZlY5TXpsaFNNb2Z1Tk1LcDhabmh6ZjZOVjh0QkxlRkZkYy15YUNvOGVSZWJBT2JiUFdncURTeEl1N21UZ0hEb3duVTkyX0RPbWFMbzc2Mi10SXhzYnRfLVlEbzJVQm5odmM0bjZvRHN0MnYza2hhUktwaVBTLVVrUXRld3lLdWUwTFBpX21XQmtCcHdQ?oc=5"
-        },
-        {
-          "title": "Kemkomdigi Tangani 70.394 Konten Pinjol Ilegal, OJK Terima 43.229 Pengaduan - Ngopibareng.id",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOam05Rmdaa0FoSEtDVGpDNjQwOW1na0pFZlVEd3JHRGhNcU52NnMySFlZckxvMUJzRTdUOE9KNUxFLUVUMWVXVWdMQ2xValBJSF9Bam9PSEpDNDNCVWtvMVU1UXVKcVhtRlJCNVRJX1BldHR6YVZQTTM4YWw0amhZOC1PNzhHMUNoZHlYZkV2VGV1WW5CU2ZHcUo3UUlYWTlXZV9sa01KNHZSZw?oc=5"
+          "title": "Legislator Minta Penindakan Iklan Pinjol Ilegal Tak Tunggu Aduan - Validnews",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDNXREpjYzdvYUhfTUlfZUJHSlhmb3dMeTdiM1lLRTkzbVF5QmZIMl9VOGI0ci1sVGdIX2JqVkJ6T3NvQXhCLWxNV1lPQjNrSjFsLUJKZ1VydnpncTd6YjZKZklUUjRQcmJqeWpUMGZ4RldXVHMzNVE2TXhRckZwQ0tJWDhxUjZWRjZZXzl5ZDdEY1RLU1ZQQTZSbWNUN3NZQm5jNjh3NkFUbVI5RWtJN1k0aUVhQQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 4,
@@ -749,31 +586,44 @@
       }
     },
     {
-      "id": "llm-9f29eff432e7",
+      "id": "llm-7a4ea0f6495e",
       "eventType": "regulatory_action",
-      "severity": 0.55,
+      "severity": 0.75,
       "entities": [
-        "DPR"
+        "Komdigi",
+        "OJK"
       ],
-      "headline": "Legislator Minta Penindakan Iklan Pinjol Ilegal Tak Tunggu Aduan - Validnews",
-      "headlineZh": "议员要求主动打击非法网贷广告",
-      "summaryZh": "议员要求监管方不必等投诉即主动打击非法网贷广告。",
-      "rationale": "议员公开喊话",
-      "independentSourceCount": 1,
+      "headline": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
+      "headlineZh": "Komdigi处置7万条非法网贷内容",
+      "summaryZh": "Komdigi宣布已处置70,394条非法网贷内容、可停用违规催收号码，OJK收到43,229件投诉，属具体监管行动。",
+      "rationale": "监管机构宣布具体处置措施",
+      "independentSourceCount": 3,
       "domains": [
-        "validnews.id"
+        "infopublik.id",
+        "ngopibareng.id",
+        "vibizmedia.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "3aed827a9c97ed06"
+        "f3f4be3695bb255e",
+        "6126188e890f0efa",
+        "f9d08fe4b4db12df"
       ],
       "articles": [
         {
-          "title": "Legislator Minta Penindakan Iklan Pinjol Ilegal Tak Tunggu Aduan - Validnews",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDNXREpjYzdvYUhfTUlfZUJHSlhmb3dMeTdiM1lLRTkzbVF5QmZIMl9VOGI0ci1sVGdIX2JqVkJ6T3NvQXhCLWxNV1lPQjNrSjFsLUJKZ1VydnpncTd6YjZKZklUUjRQcmJqeWpUMGZ4RldXVHMzNVE2TXhRckZwQ0tJWDhxUjZWRjZZXzl5ZDdEY1RLU1ZQQTZSbWNUN3NZQm5jNjh3NkFUbVI5RWtJN1k0aUVhQQ?oc=5"
+          "title": "KEMKOMDIGI PERCEPAT PENANGANAN PINJOL ILEGAL - InfoPublik",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MVh2ekROTkc1V05OMmlxYkJvVld2S1RLOFctaGRYd3hydVNVcno0STdIOXo5SDJCU2NEb3lXel9ySDdEcjBpR2I4Wkc1YjVjQUE?oc=5"
+        },
+        {
+          "title": "Kemkomdigi Tangani 70.394 Konten Pinjol Ilegal, Nomor Penagih Melanggar Hukum Bisa Dinonaktifkan - Vibizmedia.com",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX1ZQYnJzX25RMFU0ZWhYVHhraFFJNkZRQnhTcjAyMmVZODRnX0lRQXVpakRxcUlJTi1OR2dTdmxNZFlNSl8xbHdEQmM4cGpMZlY5TXpsaFNNb2Z1Tk1LcDhabmh6ZjZOVjh0QkxlRkZkYy15YUNvOGVSZWJBT2JiUFdncURTeEl1N21UZ0hEb3duVTkyX0RPbWFMbzc2Mi10SXhzYnRfLVlEbzJVQm5odmM0bjZvRHN0MnYza2hhUktwaVBTLVVrUXRld3lLdWUwTFBpX21XQmtCcHdQ?oc=5"
+        },
+        {
+          "title": "Kemkomdigi Tangani 70.394 Konten Pinjol Ilegal, OJK Terima 43.229 Pengaduan - Ngopibareng.id",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOam05Rmdaa0FoSEtDVGpDNjQwOW1na0pFZlVEd3JHRGhNcU52NnMySFlZckxvMUJzRTdUOE9KNUxFLUVUMWVXVWdMQ2xValBJSF9Bam9PSEpDNDNCVWtvMVU1UXVKcVhtRlJCNVRJX1BldHR6YVZQTTM4YWw0amhZOC1PNzhHMUNoZHlYZkV2VGV1WW5CU2ZHcUo3UUlYWTlXZV9sa01KNHZSZw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -785,28 +635,28 @@
       }
     },
     {
-      "id": "llm-8c69cd8bc9e6",
+      "id": "llm-2e092e42bbc8",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Menko PM"
+        "MPR"
       ],
-      "headline": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
-      "headlineZh": "统筹部长要求整顿网贷系统",
-      "summaryZh": "人类发展与文化统筹部长要求整顿网贷系统以保护民众。",
-      "rationale": "部长公开表态",
+      "headline": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
+      "headlineZh": "MPR议员要求取缔网贷",
+      "summaryZh": "MPR议员Neng Eem公开要求政府取缔网贷、开放银行信贷渠道，属议员喊话。",
+      "rationale": "议员公开要求取缔网贷",
       "independentSourceCount": 1,
       "domains": [
-        "infopublik.id"
+        "mpr.go.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "7e8df9d7078cac76"
+        "95fcfa8fbb398b30"
       ],
       "articles": [
         {
-          "title": "Lindungi Masyarakat, Menko PM Minta Pembenahan Sistem Pinjol - InfoPublik",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVN1enFDNGxEbHJhcHBEbDk2bHBWYlBjMloyT0lCLVFVZVEwdWdXdW83bnVoNjR6bVRzUGVhSmFNTXJWanIyS0ZrdENXUF83Q0pUbllXMUpaU2F6d3owNFpCZFd2cHFfSWg1a2p2dWpZNENlQ29qTW5lb3YzdWFGWkhmMVQ0OWtaMU9SdnRtZXU4NXpvMVZnNVpkWTRhWUtRNHhQQjloeFgwUEM4cVpEY0p6Z3ludGpkbWxsY05B?oc=5"
+          "title": "Neng Eem Desak Pemerintah Hapus Pinjol Merugikan, Buka Akses Kredit Perbankan yang Mudah, Bukan Menjerat Rakyat - mpr.go.id",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZjNSLVY0M0lGUUxQTDBzZUdGY0JIUDdQajIwaHdUQXFXYzNBQWpFb2lyR1dWc3VZYkVCZzNsSktmWDRDNjdUVURNUDkwTG5neVVFc0lwT3ZxNlU5dG5hbUMxbXNYM01lWFRoUmptUmJKclFYOVpEWXM1XzZDSDRSbm45WQ?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -829,8 +679,8 @@
       ],
       "headline": "OJK Bekukan 1.529 Entitas Keuangan Ilegal hingga November 2026, Pinjol & Investasi Ilegal Tertinggi - Data Indonesia.id",
       "headlineZh": "OJK冻结1529家非法金融实体",
-      "summaryZh": "OJK截至11月冻结1,529家非法金融实体，网贷与非法投资最多。",
-      "rationale": "监管执法行动",
+      "summaryZh": "OJK截至2026年11月冻结1,529家非法金融实体，其中非法网贷与非法投资最多，属具体监管执法。",
+      "rationale": "监管机构具体执法行动",
       "independentSourceCount": 1,
       "domains": [
         "dataindonesia.id"
@@ -857,42 +707,6 @@
       }
     },
     {
-      "id": "llm-1c6fbb2c226a",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Minta Fintech Lending Selektif Salurkan Pinjaman Jelang Libur Nataru - Infobanknews",
-      "headlineZh": "OJK要求网贷节前审慎放贷",
-      "summaryZh": "OJK要求金融科技借贷在年末假期前审慎放贷。",
-      "rationale": "监管机构公开要求",
-      "independentSourceCount": 1,
-      "domains": [
-        "infobanknews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "93972b70f0310285"
-      ],
-      "articles": [
-        {
-          "title": "OJK Minta Fintech Lending Selektif Salurkan Pinjaman Jelang Libur Nataru - Infobanknews",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNXUUl2NVpYVWFQc0FEM3VVNWNRVnlOaWl5d29EVEl5Z1cwSXdoNWhqUTV5eVpmeS14eEdlcS1PSjZyT1hNeGNmVk1JRXkzaW5mVDExYTFXenNhN1oxbF9OM3ZLM1M5NUtSTjc4SFE3RlQwLWx6YWNUZ1VzV0dUX3dnSmNjcTdueVBxWFJLSmtlV1AzcEhyZ3RxcDRhdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
       "id": "llm-3ff808891dd0",
       "eventType": "regulatory_action",
       "severity": 0.75,
@@ -901,9 +715,9 @@
         "Batumbu"
       ],
       "headline": "OJK Pantau Ketat 18 Pindar dan 6 Multifinance Bermasalah, Batumbu Kena Sanksi PKU - Stabilitas.id",
-      "headlineZh": "OJK严查18家Pindar并处罚Batumbu",
-      "summaryZh": "OJK严密监控18家Pindar与6家问题多融资公司，Batumbu被处以PKU制裁。",
-      "rationale": "监管处罚与监控",
+      "headlineZh": "OJK严盯18家Pindar并处罚Batumbu",
+      "summaryZh": "OJK对18家Pindar与6家问题多融资机构加强监控，并对Batumbu实施PKU制裁，属具体监管处罚。",
+      "rationale": "监管机构具体处罚与监控",
       "independentSourceCount": 1,
       "domains": [
         "stabilitas.id"
@@ -934,30 +748,30 @@
     "successfulChannels": [
       "google_news",
       "media_rss",
-      "google_trends",
-      "kaskus",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "gdelt": "'timeline'",
+      "gdelt": "HTTP Error 429: Too Many Requests",
+      "google_trends": "The request failed: Google returned a response with code 429",
+      "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 105,
-    "socialItemCount48h": 19
+    "articleCount48h": 57,
+    "socialItemCount48h": 39
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 518,
-    "classifiedCount": 141,
-    "irrelevantDropped": 99,
+    "inputCount": 519,
+    "classifiedCount": 144,
+    "irrelevantDropped": 96,
     "model": "deepseek-chat",
-    "fallbackCount": 278,
+    "fallbackCount": 279,
     "labelCounts": {
-      "NEG": 76,
-      "MIX": 41,
-      "POS": 24
+      "NEG": 85,
+      "MIX": 40,
+      "POS": 19
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
