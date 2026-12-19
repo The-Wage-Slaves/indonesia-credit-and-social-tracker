@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-18T07:14:06.591105+00:00",
+  "generatedAt": "2026-12-19T06:59:25.109539+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-18",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-19",
     "risk": true,
-    "level": "orange",
+    "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜总统将在近日决定农业部长阿姆兰的继任者，多名人选进入候选名单**\n严重度 0.55｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **军警冲突/安全事件｜多名印尼陆军士兵拒绝赴巴布亚执行任务，军方称属自发行为**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：coercive\n\n🟠 **司法/执法工具化｜总统核心圈5人因涉嫌叛乱案被调查，总统府作出回应**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜国会第二委员会审议总统候选人及议员须具学士学位的修法提议**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions",
-      "**Pinjol/Pindar 舆情事件**\n\n**OJK年内关停1529项非法金融活动**\nOJK称2026年关停1529项非法金融活动，网贷占多数；属监管执法成果，涉及大量非法平台。\n证据：2个独立来源。",
-      "**已辟谣、已降级**\n辟谣：OJK否认免除网贷欠款。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
+      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
+      "**制度/政治骤变**\n\n🔴 **司法/执法工具化｜警方将10人列为涉嫌推翻总统 Prabowo 的叛国案嫌疑人，并新增一名警官为嫌疑人**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜前南苏拉威西代理省长因 Bibit 案被控造成国家损失520亿盾**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜法院驳回针对总统 Prabowo 的苏门答腊洪灾诉讼**\n严重度 0.55｜1个独立来源（bbc.com）｜影响支柱：institutions\n\n🟠 **关键官员更替/清洗｜Dani Kustoni 被任命为数字空间监管总局代理局长**\n严重度 0.55｜1个独立来源（antaranews.com）｜影响支柱：institutions",
+      "**已辟谣、已降级**\n辟谣：OJK否认免除网贷欠款；警察总长联合OJK与通信部整治网贷。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
       "**已折叠的低证据线索**\n另有 5 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-18:high_pending:amber:success"
+    "decisionId": "daily:2026-12-19:normal:red:success"
   },
   "feishu": "sent"
 }
