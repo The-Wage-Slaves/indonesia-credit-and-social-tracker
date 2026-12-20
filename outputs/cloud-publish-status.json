@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-19T06:59:25.109539+00:00",
+  "generatedAt": "2026-12-20T07:06:36.637988+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-19",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-20",
     "risk": true,
-    "level": "red",
+    "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
-      "**制度/政治骤变**\n\n🔴 **司法/执法工具化｜警方将10人列为涉嫌推翻总统 Prabowo 的叛国案嫌疑人，并新增一名警官为嫌疑人**\n严重度 0.75｜2个独立来源（bbc.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜前南苏拉威西代理省长因 Bibit 案被控造成国家损失520亿盾**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜法院驳回针对总统 Prabowo 的苏门答腊洪灾诉讼**\n严重度 0.55｜1个独立来源（bbc.com）｜影响支柱：institutions\n\n🟠 **关键官员更替/清洗｜Dani Kustoni 被任命为数字空间监管总局代理局长**\n严重度 0.55｜1个独立来源（antaranews.com）｜影响支柱：institutions",
-      "**已辟谣、已降级**\n辟谣：OJK否认免除网贷欠款；警察总长联合OJK与通信部整治网贷。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
-      "**已折叠的低证据线索**\n另有 5 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
+      "**制度/政治骤变**\n\n🟠 **司法/执法工具化｜警方将前警察总长之子Enji列为非法持枪嫌疑人并拘留，同时调查一名展厅老板死亡案**\n严重度 0.55｜4个独立来源（antaranews.com、bbc.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜总检察长办公室在东加里曼丹突击逮捕，东加里曼丹省长之弟被列为医疗设备采购腐败嫌疑人**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜警方公布10名涉嫌叛国罪嫌疑人名单**\n严重度 0.55｜1个独立来源（liputan6.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜PDIP提议将选举主办机构交由大学承担**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
+      "**已折叠的低证据线索**\n另有 2 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-19:normal:red:success"
+    "decisionId": "daily:2026-12-20:normal:amber:success"
   },
   "feishu": "sent"
 }
