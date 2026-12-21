@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-20T07:06:36.637988+00:00",
+  "generatedAt": "2026-12-21T07:55:09.213668+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-20",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-21",
     "risk": true,
-    "level": "orange",
+    "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **司法/执法工具化｜警方将前警察总长之子Enji列为非法持枪嫌疑人并拘留，同时调查一名展厅老板死亡案**\n严重度 0.55｜4个独立来源（antaranews.com、bbc.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜总检察长办公室在东加里曼丹突击逮捕，东加里曼丹省长之弟被列为医疗设备采购腐败嫌疑人**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜警方公布10名涉嫌叛国罪嫌疑人名单**\n严重度 0.55｜1个独立来源（liputan6.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜PDIP提议将选举主办机构交由大学承担**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**已折叠的低证据线索**\n另有 2 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：RED。",
+      "**制度/政治骤变**\n\n🔴 **关键官员更替/清洗｜DKPP罢免KPU主席Afifuddin及委员Idham Holik，涉吉布兰参选资格争议**\n严重度 0.75｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜前Kapolda Jateng Irjen Ribut因非法持枪接受伦理审判**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜前Jampidsus Febrie受贿勒索案开庭，三名Kombes出庭作证**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜Jambi 17名警察因调换毒品证物接受调查，全年763名警察被开除**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
+      "**Pinjol/Pindar 舆情事件**\n\n**警方突查Sleman非法网贷办公室**\n西爪哇与日惹警方联合突查 Sleman 非法网贷办公室，属警方执法行动。\n证据：1个独立来源，含原始来源。\n\n**警方称非法网贷恐吓外籍主犯将在印尼受审**\nBareskrim 确认非法网贷恐吓案的外籍主犯将在印尼受审，属警方立案的催收伤害案。\n证据：1个独立来源，含原始来源。\n\n**雅加达警方破非法网贷案11人成嫌犯**\nPolda Metro Jaya 破获非法网贷案，11 人被列为嫌犯，属警方立案执法事件。\n证据：1个独立来源，含原始来源。",
+      "**已折叠的低证据线索**\n另有 4 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-20:normal:amber:success"
+    "decisionId": "daily:2026-12-21:high_pending:red:success"
   },
   "feishu": "sent"
 }
