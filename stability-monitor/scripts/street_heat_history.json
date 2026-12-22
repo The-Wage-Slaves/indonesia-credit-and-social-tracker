@@ -1679,5 +1679,92 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-22",
+    "version": 3,
+    "heat": 28.7,
+    "suggested_score": 68,
+    "opposition": {
+      "status": "ok",
+      "rate": 49.5,
+      "detail": "250条中政治条目184条(浓度74%)，反对91/中性67/支持26 → 总反对率 49.5%（分侧: 民间YouTube 64% · 论坛Kaskus 50% · 媒体RSS 23%）"
+    },
+    "sources": {
+      "trends": {
+        "status": "ok",
+        "heat": 35.2,
+        "raw": {
+          "ratio_street": 0.44462540716612375,
+          "ratio_anger": 0.9616755793226383,
+          "per_kw": {
+            "demo hari ini": 3,
+            "demonstrasi": 1,
+            "unjuk rasa": 1,
+            "BBM naik": 1,
+            "aksi massa": 0,
+            "korupsi": 37,
+            "kejaksaan": 36,
+            "Indonesia gelap": 1,
+            "turunkan presiden": 0,
+            "krisis": 9
+          }
+        }
+      },
+      "kaskus": {
+        "status": "ok",
+        "heat": 7.3,
+        "raw": {
+          "n_threads": 25,
+          "n_hits": 1,
+          "share": 3.6472509526401744,
+          "examples": [
+            "Prabowo: Ekonomi Tumbuh 5% Saat Saya Ambil Alih [Kenapa Cari Kerja Makin Susah?]"
+          ]
+        }
+      },
+      "youtube": {
+        "status": "ok",
+        "heat": 32.5,
+        "raw": {
+          "n_searched": 145,
+          "n_big": 13
+        }
+      },
+      "gdelt_vol": {
+        "status": "ok",
+        "heat": 66.7,
+        "raw": {
+          "avg7": 0.008057142857142856,
+          "baseline": 0.00604,
+          "ratio": 1.333964049195837
+        }
+      },
+      "gdelt_tone": {
+        "status": "ok",
+        "heat": 33.4,
+        "raw": {
+          "avg_tone7": -1.3396000000000001
+        }
+      },
+      "rss": {
+        "status": "ok",
+        "heat": 9.1,
+        "raw": {
+          "total": 440,
+          "matched": 4,
+          "share": 0.9090909090909091,
+          "examples": [
+            "[CNN Indonesia Nasional] Hotman Protes, Hakim Akhirnya Izinkan Ibu Silva Masuk ke Ruang Sidang",
+            "[CNN Indonesia Nasional] Aksi Massa Papua Kembali Digelar di Depan Kantor PBB di Jakarta",
+            "[Liputan6 News] Cek Titik Demo di Jakarta Hari Ini, Ada Aksi Mahasiswa Papua",
+            "[CNBC Indonesia - Market] Video: IHSG Terus Melemah, Akhir Tahun 2026 Tanpa Santa Claus Rally?"
+          ],
+          "dead_feeds": [
+            "Fintech News Singapore"
+          ]
+        }
+      }
+    }
   }
 ]
