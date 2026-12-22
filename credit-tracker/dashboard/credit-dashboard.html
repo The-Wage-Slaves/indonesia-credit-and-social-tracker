@@ -60,12 +60,12 @@ const T = {
 const cardS = {background:"#fff",borderRadius:12,padding:16,border:"1px solid #e7e9ee",boxShadow:"0 1px 2px rgba(16,24,40,.04)"};
 const h3S = {fontSize:13,fontWeight:600,margin:"0 0 12px",color:"#111827"};
 
-// ===== ① 国家宏观数据 (来源: BPS / Bank Indonesia，采集日 2026-12-08) =====
+// ===== ① 国家宏观数据 (来源: BPS / Bank Indonesia，采集日 2026-12-15) =====
 const macroKPI = [
   { label:"GDP 增速", value:"5.47%", sub:"2026Q3 同比 · BPS 11-05（官方接口已核）；Q2 5.29%" },
-  { label:"BI 基准利率", value:"6.00%", sub:"2026-11-18 · +25bp，6 月以来首次加息（10 月已上调存款便利利率）" },
+  { label:"BI 基准利率", value:"6.25%", sub:"2026-12-16 · 再 +25bp（BI 新闻稿 No.28/271/DKom）；存款便利 5.50%、贷款便利 7.00%；年内第五次加息" },
   { label:"CPI 通胀", value:"3.01%", sub:"2026年11月 同比 · BPS 12-01（官方接口）；10月 3.23%，回落至目标区间内" },
-  { label:"USD/IDR", value:"18,380", sub:"JISDOR 2026-12-08 · 12-14 收盘约 18,433（媒体报价，待核）；11 月末值待取" },
+  { label:"USD/IDR", value:"18,438", sub:"JISDOR 2026-12-15 · 12-21 开盘约 18,428（媒体报价，待核）；11 月末值待取" },
   { label:"失业率", value:"4.75%", sub:"2026年8月 · BPS Sakernas（官方接口已核）；非正规就业 57.93%" },
 ];
 const gdpData = [
@@ -287,7 +287,7 @@ function MacroSection() {
   const macroFailures = Object.entries(MACRO_PENDING_DATA?.sourceHealth || {})
     .filter(([,health]) => health.status !== "ok");
   return (<section id="sec1" style={{scrollMarginTop:64}}>
-    <SectionHead no="①" title="国家宏观数据" en="ID Macro Monitor" note="来源: BPS · Bank Indonesia · 采集日 2026-12-08" />
+    <SectionHead no="①" title="国家宏观数据" en="ID Macro Monitor" note="来源: BPS · Bank Indonesia · 采集日 2026-12-15" />
     {MACRO_PENDING_DATA?.reviewRequired && (
       <div style={{background:"#fffbeb",border:"1px solid #fde68a",borderLeft:"4px solid #d97706",borderRadius:8,padding:"11px 14px",fontSize:12,color:"#78350f",lineHeight:1.65,marginBottom:12}}>
         <b>月度宏观指标待确认：</b>
@@ -306,7 +306,7 @@ function MacroSection() {
       </div>))}
     </div>
     <div style={{background:"#eff6ff",border:"1px solid #bfdbfe",borderLeft:"4px solid #2563eb",borderRadius:8,padding:"12px 16px",fontSize:12.5,color:"#1e3a5f",lineHeight:1.7,marginBottom:14}}>
-      <b>宏观信号（截至 2026-12-15）：</b>增长端仍稳（Q3 GDP +5.47%，Q2 +5.29%），通胀回落：11 月 CPI 3.01%（10 月 3.23%），重回目标区间内而非贴着上沿；但居民端仍弱——8 月 Sakernas 平均工资同比仅约 +2.55%，<b>实际工资仍为负</b>（工资增速低于同期 8 月通胀 3.19%），失业率 4.75% 的同时非正规就业升到 57.93%。BI 11-18 加息 25bp 至 6.00% 后卢比仍在走弱，11-26 盘中触及约 18,400（媒体称史上最弱），JISDOR 12-01 为 18,392、12-08 为 18,380，12-14 媒体报价约 18,433，卢比仍贴近纪录弱位；BI 12 月议息约 12-17。2027 年最低工资多数省份上调 7–8%（雅加达 +7.1%），明年起名义收入有一次性抬升。对消费信贷策略：<b>资金成本维持高位、还款能力承压，批核与额度假设保持保守</b>；这与 LPBBTI TWP90 7–9 月的抬升方向一致。
+      <b>宏观信号（截至 2026-12-22）：</b>增长端仍稳（Q3 GDP +5.47%，Q2 +5.29%），通胀回落：11 月 CPI 3.01%（10 月 3.23%），重回目标区间内而非贴着上沿；但居民端仍弱——8 月 Sakernas 平均工资同比仅约 +2.55%，<b>实际工资仍为负</b>（工资增速低于同期 8 月通胀 3.19%），失业率 4.75% 的同时非正规就业升到 57.93%。BI 11-18 加息 25bp 至 6.00% 后卢比仍在走弱，11-26 盘中触及约 18,400（媒体称史上最弱），JISDOR 12-01 为 18,392、12-08 为 18,380、12-15 为 18,438，卢比仍贴近纪录弱位。<b>BI 12-16 再加息 25bp 至 6.25%</b>（年内第五次、累计 +150bp，官方新闻稿称为稳汇率与防 2027 年通胀的前瞻举措），12-21 卢比开盘约 18,428（媒体报价）。2027 年最低工资多数省份上调 7–8%（雅加达 +7.1%），明年起名义收入有一次性抬升。对消费信贷策略：<b>资金成本维持高位、还款能力承压，批核与额度假设保持保守</b>；这与 LPBBTI TWP90 7–9 月的抬升方向一致。
     </div>
     <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:12}}>
       <MacroChart title="GDP 增速 — 季度同比 (%)" data={gdpData} xKey="q" yKey="v" color="#0f766e" suffix="%" domain={[4,6]} />
