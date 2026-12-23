@@ -1,93 +1,107 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-22",
-  "level": "high_pending",
+  "date": "2026-12-23",
+  "level": "red",
   "signals": {
-    "newsDailyVolumeRisk": 34.8,
-    "socialDailyVolumeRisk": 18.4,
-    "negativeSocialShare": 6.0,
+    "newsDailyVolumeRisk": 52.5,
+    "socialDailyVolumeRisk": 37.6,
+    "negativeSocialShare": 11.4,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=13; prior-7d median=19.0; robust z=-1.01",
-    "socialVolume": "today=4; prior-7d median=29.0; robust z=-2.11"
+    "newsVolume": "today=20; prior-7d median=18.0; robust z=0.17",
+    "socialVolume": "today=20; prior-7d median=31.0; robust z=-0.82"
   },
-  "verifiedRedEvents": [],
-  "highRiskPendingEvents": [
+  "verifiedRedEvents": [
     {
       "id": "llm-3049999362ea",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polri",
-        "RP Cepat"
+        "RP Cepat",
+        "Polri"
       ],
       "headline": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
-      "headlineZh": "警方追缉RP Cepat网贷应用中国籍管理者",
-      "summaryZh": "印尼警方通缉运营RP Cepat非法网贷应用的两名中国籍人员，属警方立案追查的非法经营案件。",
-      "rationale": "警方立案追缉具体嫌疑人",
+      "headlineZh": "警方追捕RP Cepat网贷两名中国籍管理者",
+      "summaryZh": "警方追捕非法网贷应用RP Cepat的两名中国籍管理者，属非法经营立案追逃。",
+      "rationale": "警方追逃非法网贷经营者",
       "independentSourceCount": 1,
       "domains": [
         "tribratanews.polri.go.id"
       ],
       "hasPrimarySource": true,
       "articleIds": [
-        "7679e34aff2ed8bf",
-        "eea45a1578d3ad8a"
+        "7679e34aff2ed8bf"
       ],
       "articles": [
         {
           "title": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVh0WFJaLV9UU0FMb3VZUTBSZlpiOWdwOW5ZV2U0Z050SjllcjlJbVF0S1BfbkJCSkhVX0g3eVdQM2pfU25UNUZlMlQ4Y1pzOEs1REI3eWN4ak5Sc0haN0RyUGZhQm1ySXNjaGtRQ1MtOEdweFI5UnoxTGR6M0pJT1lqYTNLX3JQNFVZbm40LXdaSkFJMkVnbmtBdGxrVHd4bS1R?oc=5"
-        },
-        {
-          "title": "Polri Kejar WNA di Balik Aplikasi Pinjol Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjRJU2x5aVl1MzdIMUFHMm5YLVJSaEptc1lrMVppR211U0JmbHVBakdLZmlpZ0FnZHE0c3FDZ3JrUHZWNDl1WUdLck9yb1ktM09YRF9fS2RxcVBURnRraVIzM3ZXbmJvSng2elFHX3FmYWFHbW9QLUVTdklNMW9WS1R1ZXRSN2pqVlVJMzREWURkUQ?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 1,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
+        "mentionCount": 16,
+        "negativeShare": 6.2,
         "platforms": [
           "youtube"
         ]
       }
-    },
+    }
+  ],
+  "highRiskPendingEvents": [
     {
-      "id": "llm-4ac4a52fb0a9",
+      "id": "llm-b99a17405e82",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polda Metro Jaya"
+        "Bareskrim Polri"
       ],
-      "headline": "Polda Metro Jaya Berhasil Amankan 11 Tersangka dan 58 Aplikasi Pinjaman Online Ilegal - Tribratanews",
-      "headlineZh": "雅加达警方查获11嫌犯58个非法网贷应用",
-      "summaryZh": "雅加达大都会警方破获非法网贷案，抓获11名嫌犯并查扣58个非法应用。",
-      "rationale": "警方破案具体执法事件",
-      "independentSourceCount": 1,
+      "headline": "Ancam Sebar Data Nasabah, 5 Penagih Pinjol Terancam 6 Tahun Penjara - Prosesnews.id",
+      "headlineZh": "警方逮捕5名威胁散布数据的催收员",
+      "summaryZh": "Bareskrim逮捕5名网贷催收员，涉嫌威胁散布借款人个人数据，最高可判6年，警方已立案。",
+      "rationale": "警方立案的催收违法案",
+      "independentSourceCount": 4,
       "domains": [
-        "tribratanews.polri.go.id"
+        "beritasatu.com",
+        "metrotvnews.com",
+        "prosesnews.id",
+        "tribratanews-respringsewu.lampung.polri.go.id"
       ],
       "hasPrimarySource": true,
       "articleIds": [
-        "a878257a88d890b6"
+        "0f640d5a176f3bbe",
+        "f2ba9b434962e627",
+        "a01fa03eaa72d45d",
+        "2115ef9daf7dcb1c"
       ],
       "articles": [
         {
-          "title": "Polda Metro Jaya Berhasil Amankan 11 Tersangka dan 58 Aplikasi Pinjaman Online Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUtRV2Zvd0hLNy1aS3Y5SDNES1otaWZESHg4Zy1LNTc3bWZPVEhnYUdYV0VrOXk2U0s1V25wUTc2Mk9QZmpyVHZzNlpySmNvNVoxTkFIeVVKbjJpczZXdFFwTWw5V01YblhoeW9NNGtsZXBLOGExUFFUczE2QS1hS1VndmhHa09MVV9oc0M4WUE0ZjdjcDFMeU1kVlRGNm5lT0o2aVVDbzJIa3RlNTJNS05oLXJuUlEyZEc1VVlCTEsyZ0RE?oc=5"
+          "title": "Ancam Sebar Data Nasabah, 5 Penagih Pinjol Terancam 6 Tahun Penjara - Prosesnews.id",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcF9TWS16QVNhWGlvSlBSZldzUFZndC1kQ1FNR1BYTzlPQU95RDhrV0hGUFEzS2ZGMldxcm1PTHRzOE4zOF9fOGE3NVVXc00ycXJ5ZDJLNkczZlFEZFl5ckk2U0VCLUw0TE1PVkxmS1VIR2RuS1BuNndaUjB3NGc1ZVRLVjFWMGtXSDZaUDdZWDZOWDA?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTU4V0xUVDk1R3VuUmFnOXNGalljWFhROU5VYmRtSDh4V3dPYkJ5T0x3RThSTWVIVy1zeWlEQWE4UmlzemQxbC1YUnNwS2pEcmd6QWpycEpXaC1JODFJRlVWNmZvc2FrbmljTEx3Mkl6XzJUNnZrTVhPTTJKb2RYLVlVSjB2MGgtZTM3MHhXSW9Rei1JbGotM0ZfdTc3U1NfQk5yR3RDWEFsamxXbUw4QWc1OWg?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap Lima Penagih Pinjol yang Ancam Sebar Data Pribadi - Website Resmi Polri",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN2RISXQ2NUJtZEM2RUtsV0VhcVc4ZUdDYnlWOWlNa2pyaC1BdnFFa0NXdjhhUk03OUh0RFBkNUNfUEFfUEdYbnNHbURpZ2t1eW53dEdpUFZPSV9jWmJ6bTlKa1B5eGpMY21uQm9mVDkxNEV3SXF3LTdGOXlPVjVJZTZLTTVicEdUcldmVjhiSFV4aGxJbkJmc0dURGRySlUyVjdHazFheVBGQzhueXYtcVAzVWx6WFc3VmxMbm5URjFXZmhBRlNORGhIWkVzdw?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap 5 Penagih Pinjol Ancam Sebar Data Pribadi Korban - MetroTVNews.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHhvYl9uTTlXZk92ckNsTGhJMjFHdkZKaFM3Mm10UHIxUWRZM3phNVhrcjE2UGpZM1VZRHR1TkN5QkFFNTZva2JTOVBnaWZwNmFsLTZCdHh3SzlwQU40Z0FLcFpwdDkwY21SMWpXY281WGNDX19SNVZmM1ZmWjRCWU9FWHVtUi1zcUluaVF0Vkt1c1VFelJMdWt2MXpVaUZrSVhLallLSHpqakU3?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 4,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -99,32 +113,55 @@
       }
     },
     {
-      "id": "llm-067ed3923dc3",
+      "id": "llm-4c9181b8270e",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polda Jabar",
-        "Polda DIY"
+        "Bareskrim Polri"
       ],
-      "headline": "Polda Jabar dan DIY Gerebek Kantor Pinjol Ilegal di Sleman - Tribratanews",
-      "headlineZh": "西爪哇与日惹警方突袭Sleman非法网贷办公室",
-      "summaryZh": "西爪哇与日惹警方联合突袭Sleman一处非法网贷办公室，属执法行动。",
-      "rationale": "警方突袭执法事件",
-      "independentSourceCount": 1,
+      "headline": "87 Tersangka Judol dan Pinjol Dibekuk Polisi - Kompas.id",
+      "headlineZh": "警方破获6起赌博网贷案抓87人",
+      "summaryZh": "Bareskrim三个月内破获6起网络赌博与非法网贷案，抓获87名嫌疑人，警方已立案。",
+      "rationale": "警方破获非法网贷案",
+      "independentSourceCount": 5,
       "domains": [
-        "tribratanews.polri.go.id"
+        "antarafoto.com",
+        "feed.liputan6.com",
+        "foto.bisnis.com",
+        "kompas.id",
+        "news.detik.com"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "109bed27fe9e4671"
+        "632eb99a3cbc5084",
+        "6f51374ce519fece",
+        "eaf60af28bc0c938",
+        "7dcc0c7f7f44048e",
+        "57c559545f397c29"
       ],
       "articles": [
         {
-          "title": "Polda Jabar dan DIY Gerebek Kantor Pinjol Ilegal di Sleman - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0d4V1FBaE9FaFRSblBUS2t2OW5RSjBwNHNTdlY4RDZSdWJpLW9TOFhCbXNEM1RJQTF2S21yY3dsVGhOOG9hRG1jVEJibDBVeWVURXNPWDJENzhRZjFoZHBJUkt1UzBGbkVnUG52eEhaQUdtZDgtTjBwNVA3c2hQT2hzeVFoUTdNTFJwZURRNkI3djBHRmRXUlBsd0wzUUV3?oc=5"
+          "title": "87 Tersangka Judol dan Pinjol Dibekuk Polisi - Kompas.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jUzVxZmlDUk9yQW5QUS14RHVOYVZjd0hCUEFwXzNvdE1WdG50NE9Edi1YLUZoNktSM09CNmctNGtmbTlhdTN6RUhrOHBuaVBhbkRkZXVCMXU1dmV2YWZ0M2h4SWR6ZVlGbHNYYXBZbjZwVnkyZTAzV3dVX3RQeUE?oc=5"
+        },
+        {
+          "title": "Bareskrim Bongkar 6 Kasus Judol-Pinjol Ilegal, 87 Tersangka Ditangkap - Bisnis.com - Foto",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDRBa2Q1ckxUR0ROZ2FtVDI2UjRRNEZMbmV5QTRPLUJYM3EzOUlDVEtfcmo5S19MQW5FaGdwamtnVkVwbHZaTXY1VGJGMThQM1ZhaFBtcmpodkRmUmFaQ1ppVEw4ZnpnN0FxbVhFWDFkZEpTTmxLNG9CaDZ2eXhVczFqUlM3bWw2RWFNT2d3WGZiUlFjMnVZZTJvdXgyYVVLMmg2UmdJUVZJdmcxVXE2dkYyLWE?oc=5"
+        },
+        {
+          "title": "Bareskrim Bongkar 6 Kasus Judol-Pinjol dalam 3 Bulan, 87 Tersangka Ditangkap - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZTB1anNyb21JTlQ0QnNfcDJYaUd4a1hnd1FBM1lrSzg2QnpfSk9seHZTWmVyZmJ3S3ZlaXBaS0l3ZkotTEJ4MVJ0T0Y5ZWhyTTk0N1BQRVkta0hoN2phZ2toWkpxclJqUjVhamF4aFhTUkFRMzEtcXUyRzdTMXl4NmNFSWM0Rmt1LTZ5bTVMX3hRVVRSU0l3T01zQkVpb0lDX2l5MTdjQ0xfMnF0TVdvXzkzR0pwZ9IBuwFBVV95cUxPay02cjdCZl91aDV5bVY1Wmh2UXd0dkdESlFteHp1U2twb0R1R05uNDYzLTRNdGNPQ29MNVA3QldERkNVZmlBSE4tZTlTRVAzY1lQNEFVZkdsNFRFbEt1VWYxaHNSUXdjX2xkX2ZmRDlVNzk3TUZYOVJvTzJocDc2RVVPOThnQ0dGSWNRcHI2V05fVmJwa1BpTnFrRW5JNVZsZHY5TlNxRXJUU3ZIeGpTS0k2QjROWXpFNmtJ?oc=5"
+        },
+        {
+          "title": "Bareskrim Polri Ungkap Enam Kasus Kejahatan Siber, 87 Orang Jadi Tersangka",
+          "link": "https://www.liputan6.com/photo/read/8358788/bareskrim-polri-ungkap-enam-kasus-kejahatan-siber-87-orang-jadi-tersangka"
+        },
+        {
+          "title": "Bareskrim ungkap kasus judol dan pengancaman pinjol - ANTARA Foto",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFRXWWhOT3hjRmhNMGZvbkNySEJYNGY3Rjg4M1Z5RUVTc01sTzlVaDZnS0g4WVhSV01DRGN6Z0FJcENUODcwLUNqeE1sanYtV3JnUDg1NzBKTmNnVFFuX2RpNGtaMmF2U2VQd20wU3NFeVRTYjFpSVB2eUkxTlhyd1VsQ3hoMWg4LXVfbG4tOVlFMHctOVlQZGxn0gGfAUFVX3lxTFBBZnMwUnRfSWJPS2VZSU9CY2duSHQ0MkFlNGw0MzRRbVJBRkU3U2dETW0yWlFkMnpwQXdHZ3pKWVRuN1ZGcU1FaWg3N3AxSVFsWGtBclBjOGhRRFVOeUtxVEthMjVNXzF6bjlJQmdBaTdudEV2bXljYTBvSkc5WlBKVzRtczFxT1l2cnFSYk43bGlFdFBLeVNzOG9CNHRzMA?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 5,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -138,38 +175,60 @@
   ],
   "lowEvidenceLeads": [
     {
-      "id": "llm-c899c30a662a",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
+      "id": "llm-1f45aaa94a1d",
+      "eventType": "industry_update",
+      "severity": 0.3,
       "entities": [
-        "Ruben Onsu"
+        "AdaKami",
+        "BCA Digital"
       ],
-      "headline": "Heboh! Rumah Ruben Onsu Didatangi Penagih Pinjol, Bukti Transfer Rp180 Juta Beredar di Media Sosial - Mantra Sukabumi",
-      "headlineZh": "传Ruben Onsu住宅遭网贷催收上门",
-      "summaryZh": "社媒流传名人Ruben Onsu涉180亿盾网贷、住宅被催收上门，尚无当事方证实。",
-      "rationale": "具体催收上门传闻待核实",
-      "independentSourceCount": 2,
+      "headline": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Bloomberg Technoz",
+      "headlineZh": "AdaKami与BCA Digital合作放贷2500亿",
+      "summaryZh": "AdaKami与BCA Digital签署贷款通道合作，计划投放最高2500亿印尼盾信贷，属常规业务合作。",
+      "rationale": "常规业务合作动态",
+      "independentSourceCount": 6,
       "domains": [
-        "lifestyle.sindonews.com",
-        "mantrasukabumi.pikiran-rakyat.com"
+        "bloombergtechnoz.com",
+        "fr.tradingview.com",
+        "industry.co.id",
+        "infobanknews.com",
+        "keuangan.kontan.co.id",
+        "tradersunion.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "e2d092d2cb0018dd",
-        "20a95018ae06a55d"
+        "4e4dc80f7781e698",
+        "88fd77d0445535a3",
+        "8ea61f692611bc2f",
+        "bd9b29ef2c2625a2",
+        "5efb6d196565bc4a",
+        "424fed032d8aa9d1",
+        "0b2d3f4ae5aeb7df"
       ],
       "articles": [
         {
-          "title": "Heboh! Rumah Ruben Onsu Didatangi Penagih Pinjol, Bukti Transfer Rp180 Juta Beredar di Media Sosial - Mantra Sukabumi",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZlF3ZTlBMWVtdTJfaEVLZDJsaDlZQTcwblJSTGw4RXI4RDVvQXpieWpNaGtocjlNc25US1MtRnZoeWtJT1pQbkxTNHNOaGJ5QmlKcWtLMDI3WGZ3T2taVlhmaXV4N0NFc1pWSkxkT2RlYmNVcV9wajFMdnFVb1hqdUp4WlJJVTZMd0pidXd3VTFXYWFZY01JTnJCN0FmVk9LWTZTWjc1aGcwVS1zeTl1MWl3aEpDaV9XSjlwcndxZHQ4X1JmbG9rWm1uSWhZVXc0V2lzRzd5a3NVTVY2RnNTeFIxb19mbUR5X2xqTG1oV3dfdmVsU1lTa0E1QQ?oc=5"
+          "title": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Bloomberg Technoz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3l0bERMZEYzX2dGbDB1Q2luTFJUaFBUZmR5OEthODNwdmlsbjJvNWVYWU5rSUFPc3Z2QXVOTGtabGktVHZXcEVGMjV4M0N5MjY0U3VySkZCUFF3d0NGSzVRVzc1YzFha0tXWG5Da1hZb3ZDM3R0em5yWF92Z2xyaTkwSW1yQTZxazd2cGpwR1VzYl9oZkd0MGRnbFBiUFhwc1IzVXk3VQ?oc=5"
         },
         {
-          "title": "Ruben Onsu Dikabarkan Terlilit Pinjol Rp180 Juta, Rumah Didatangi Debt Collector - SINDOnews Lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1lwQkNnZlhHUkRWZ0t3ZnJfZjFVaDlnSlVrUDh6VGpSMkowQ0c2aE4zaV9xdzc2UVNTSDBSMzVsUWVSVDhxbWs3ZF95RGMzZlRHR19uZUsxLTBxcHhicERoVm9GNEZ0ckp5N0xPYk1IX2NFTXFwaDE4LXloUlpPQU1wa2E4VE5CeWJXSldjR01HWkJzeU8tclFibnFQazI3SzVscERPbjhWMlVCcHhDV2dFVllnVzEzckdhRi1LQkNSbHZFU3duZml5XzlmZkdzcmhDZUVB0gHbAUFVX3lxTFBJeVIzTjVWbVktcU5CcE9DcTMwN2kzSUVlNmlFb19rcHg3bHdtZkVBNURNcktkYTh6Um54VmdKV3hERUJkRTl6TDk3TWY4Q0R3SXlLQ0FpUzdhSFR2UzNmcXk1NkFjdUFjcXZ1eW1IbXc3Q2s5cUlsVDV2Y0tkM1hXLWhLcHRPdjIyZTEwZ1FDT01wdUxYVWhjREJjUTJ0MEtnVHRoTVdRV2dwNmM5VTV5ZEJqOFhFVDhURXExSzB6Y2xPVWFtY2dQWVZhSXpyek1ob3hZNTBQU0RrZw?oc=5"
+          "title": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Finansial - Bloomberg Technoz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkx5RmNqQXg3Z2JmbnZSVEhidjJvRVRzaDJwc3Q0OE9JSmEtY2FFV3AtYUI3MVUzdzdOeHA4bmVwTmF3YnZuMDFUZV82Qm9aNlJWVm1LSXUwRS1LV3BGQzBnVmpxaEIxaERqenEtdWJGVmRVaGRsSDdBaXF0amw2ZnNhcER0S3BiRjdXNURhMERmNzZWbWF5VWQzNHh5SFVqSThCSjdlb1doQQ?oc=5"
+        },
+        {
+          "title": "AdaKami Gandeng BCA Digital, Siapkan Pendanaan Kredit hingga Rp250 Miliar - Industry.co.id",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlI1U3VfSnpCbkVERzhUVm5HbF92UGJxcE43dFBldE5yVGU5TktmakNxVDFDMVJ4cnlCRnlkRDhxNmVFbF9ua3pGcE1TNHVYWVRxaWItZ3ItMVZFRVhtZUZTdGRGU3VuZVQ5NGlBV1h1X0laZ2hGaENXcDZURXVJVWlUVzIxWWRIblRGTXpOMTZuQW9yVzgtalFkQUpfQThQR2JYcWhDMlZTNFl0ZUxkZg?oc=5"
+        },
+        {
+          "title": "AdaKami Gandeng BCA Digital, Siapkan Pembiayaan Rp250 Miliar - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGNMYjJXdE80ZjBmdTE2ZkpOemdLVHE5ZVJuTTM0aFd4UlBKMnV6Vmo5Qk1CUDV6N1pwaHFkMnFYajRVNXNiYkR1bmhfSVJTeTVEMU0taHFMU19LQnJpRjN4djRpNEV1UUJkR2pQVzd3dmVZd2Y1bHp5LVZfc2k4NlVraDk2ajZydzVJZg?oc=5"
+        },
+        {
+          "title": "AdaKami gandeng BCA Digital untuk penyaluran kredit hingga Rp 250 miliar - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTm4tODRPcmVubkVDVmdoejQ0bklGU2lBbHk3ZjMwRHhhNmdpcWNYM1p2cm15Q1JDWUQtMVBZWmxLeXg5OWZmZzVsd25EWlI3UmdsVXdLeXoxRjdwa05ZejlieUdpYjVCUW9teEo1OGpYankwMWtNNk55N2tDVExMd1NkWmg0bVBBVkJjN0hfOHVHZGpq?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "unverified",
+      "bodyBackedSourceCount": 7,
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -180,176 +239,210 @@
       }
     },
     {
-      "id": "llm-ffa4ada6c3ac",
+      "id": "llm-777c1e1298f7",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "OJK"
+        "Bareskrim Polri",
+        "OJK",
+        "Komdigi"
       ],
-      "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK并未对网贷逾期者豁免债务",
-      "summaryZh": "警方辟谣网传OJK对网贷逾期客户实施债务豁免的消息不实。",
-      "rationale": "官方辟谣须留痕",
-      "independentSourceCount": 1,
+      "headline": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
+      "headlineZh": "警方与OJK、通信部商讨网贷治理",
+      "summaryZh": "Bareskrim与OJK、Komdigi开会讨论非法网贷处置，属跨部门协调会议，尚无具体措施。",
+      "rationale": "跨部门会议，无具体措施",
+      "independentSourceCount": 2,
       "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "482c6f5cc6e4838f"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHNGWFVteEhuMUFxaTBkOWZGMFpoOEE0dW5uZTZBQjdIM05LQUtpUXhiRXVDSVJJOTQ5elFjbXI4LXRNNjNHdTBuTi1aN1JGVDZNNzhvS1M0ODh2cUVPV0RtblFEMlhNamZlbW9DQkQ1eFlPeWVmZ0tGd2lodFo4am1QcnoxaFNoQndWSHdmcnNwTXZuWjJaS1NTbw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-5ccee9368bc5",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "1616 Warga Priangan Timur Jadi Korban Pinjol, OJK Bongkar Modus Baru Jelang Tahun Baru - Teras Jabar",
-      "headlineZh": "东普里安甘1616人成网贷受害者",
-      "summaryZh": "报道称东普里安甘1616名居民成网贷受害者，OJK披露年末新作案手法。",
-      "rationale": "具体受害群体事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "terasjabar.id"
+        "cnbcindonesia.com",
+        "integritasnews.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "429ca6346c114658"
+        "5cabbbde2d2a589e",
+        "e34752cba2fc89d6",
+        "a4e8ed52c7e9ff0b"
       ],
       "articles": [
         {
-          "title": "1616 Warga Priangan Timur Jadi Korban Pinjol, OJK Bongkar Modus Baru Jelang Tahun Baru - Teras Jabar",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yd2ZTdmplbkRNRXBnQmp0RGlaMEZ5MjdFQ3N4WFlaNWk2QWJYenRySW9mS1BJMThCQUt3ZVhrVVBGRWhkWnpNR2ZCMTVoenpKaUxzSmRUeEZkUlZBMEE0b2dqU2dlem1lczNCc1JHaENaVFJCSUE?oc=5"
+          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
+          "link": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
+        },
+        {
+          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online - CNBC Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3ozQmthSlNkVmZER0tDRm9ER05ZVG9wRWVTemhpejlqZUhONFo5d2ZpTWh5VTIxT25DYVhQbzMyY2RIQUdRSG9YdWFBeDhnc1Ntd1B6QVpLZDlCcHVlM2FrWldVMHhXR0FRbXRyMGZBdENlbTQwa1MtOElXajROX0dZc2Jpcy1NblFnTC1TaDhNaWptcU10bjN6RmhTYmNYMU5TZUI3VlB4Z3gyZDVFelQzY1hmQUlY0gG-AUFVX3lxTE5rRW1jSkhpZVcxa3RoMjRSMkEtQ1J2RV8xb1BUZm9YdWlvZFNHWGxxRkFheU9haDNZbE92VUNjRnJteDBGRXpaQUFXQmRoMVpRNkRYbWlrbUR4akZHVUhIZk5JVTFsU0lfNy1mNndvWl9QTjQxV2xuQVAyN0NrY1M1MVNMemFUVndhamlRMjYzVXVwdkFVM0J6QUl4b3lMN2hhY3g2TUNWMHlZUW5fM0ZXem0zSVRBb2QwRm1oV1E?oc=5"
+        },
+        {
+          "title": "Bareskrim, OJK dan Komdigi Bahas Penanganan Pinjol Ilegal - Integritas News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXQtUFFtYUFKd3dmNmo1N3dBVkV1Z2lPbE5lZk5BODVRdTFQWndjSjlnbzJkRDBpM2FTUk10aVJabGJCSXpITWFUTWRsVlUzWnhpRGpyOEtZY055UjJlQ2FzNVZfLUZ5YlFwZzFVYWRNeDlKZnlZYTcxREF5bWxFaVZJajFIaWFaVUJjUA?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 3,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-a46674fd91fb",
+      "id": "llm-844ec2e7410c",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "DPR",
         "OJK"
       ],
-      "headline": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - TradingView",
-      "headlineZh": "国会酝酿关闭Pindar，OJK称融资达106万亿",
-      "summaryZh": "国会讨论关闭Pindar，OJK披露行业融资规模达106万亿盾，属议员层面表态。",
-      "rationale": "议员喊话未获总统府确认",
-      "independentSourceCount": 2,
+      "headline": "DPR Desak OJK Samakan Bunga Pinjol dengan Kartu Kredit agar Lebih Adil - Pikiran Rakyat Koran",
+      "headlineZh": "国会敦促OJK统一网贷与信用卡利率",
+      "summaryZh": "国会敦促OJK将网贷利率与信用卡利率拉平以求公平，属议员喊话，尚无官方确认。",
+      "rationale": "议员喊话，无官方确认",
+      "independentSourceCount": 1,
       "domains": [
-        "es.tradingview.com",
-        "keuangan.kontan.co.id"
+        "koran.pikiran-rakyat.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "404b2190e4460fdb",
-        "3a0a6f711c147de6"
+        "cbe1b37f578cd863"
       ],
       "articles": [
         {
-          "title": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52UVN1TGdsRkxCYVR4WUx3aUluUXc5VEZncHpCX3JhSm4wNzhzNUYzRWRQNVdFRy1ZX0d2VUdNUjJIeVdvYk5vdXJQTnlNUnNNQVpxTWdwcFotYW5Wb0ZuV0VWZEw4UQ?oc=5"
-        },
-        {
-          "title": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlYyYW5SS0t3NmNxcVlCd3V1VEJWTnM5VHNKMFNRWmM2UnN5emJ5ZnVBelJwUGVCQXVGRjB1NVdvLURTbXRSTWJZUUZtWVFtZlhZRW83UFNGejAwYjNEMjVic2tYRTdxb2JBVG9EcTBtZWhIWnNwNkI2dUVoT2lRaDdDRjI1eXFXSFl6ZEoySE96WXFTQWxGV0RvNGlZNVNaaTI3NE5xQU3SAaIBQVVfeXFMT1R0VHN6YmZmcjlkYnpjV3N3clF6ekFoYWVpVTBsU3ZRdFhuZV9kcTRQMWt0cFlNUEh1U0hoaUs4Y1d1Yk1hM2kydDNud3dPTDBzNGhPby1YUXNMRTJXanItRDF2cEtUSzRIMkFTYnI2ZE1fdmNBVWRFY1ktMktjMUZJRF9nWG9RalpUaFFUTmlZNDdBZWRVZVRDNlRMVTNQZXJR?oc=5"
+          "title": "DPR Desak OJK Samakan Bunga Pinjol dengan Kartu Kredit agar Lebih Adil - Pikiran Rakyat Koran",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkxNQ2ZvaldEeU9JZGVNS2dPQzJjUExPdEJMWTQ5TEw1QmJJLUYxTDg2X29PVFkwSi1jek0wLVJWU19hNHpMTGtUNFFPQ3VRNi0wcFRTTE9iZVA2VjU0cnZPUFRVT1pjcVhQMnpmWDdrUi1fcll0eHJZNEVWY0xocmdjdUgxWVJPc2xCWlpPckJ1WnVWenlUaFZXWGlGVnd4X0NzcVRPSmFmVGFhZDdKM25TcW85M1RpTzBZOWdwUm0zcVdu?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 1,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 2,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-47798cbbf5b0",
-      "eventType": "credit_quality_stress",
+      "id": "llm-eac0e94b4bba",
+      "eventType": "consumer_harm",
       "severity": 0.55,
-      "entities": [],
-      "headline": "Kredit Macet Pindar Meningkat, 18 Platform Catat TWP90 di Atas 5% - InvestorTrust",
-      "headlineZh": "18家Pindar平台TWP90逾期率超5%",
-      "summaryZh": "数据显示Pindar不良贷款上升，18家平台90天逾期率超过5%，资产质量承压。",
-      "rationale": "具体资产质量数据",
-      "independentSourceCount": 1,
+      "entities": [
+        "OJK"
+      ],
+      "headline": "Kontak Keluarga Bisa Ikut Diakses Debt Collector, OJK Jelaskan Asal-usulnya - Warta Ekonomi",
+      "headlineZh": "OJK披露催收获取借款人数据途径",
+      "summaryZh": "OJK说明催收员如何获取借款人及家属联系方式，并指合法网贷催收员涉嫌威胁，属消费者权益问题。",
+      "rationale": "监管披露催收侵权问题",
+      "independentSourceCount": 3,
       "domains": [
-        "investortrust.id"
+        "integritasnews.com",
+        "visi.news",
+        "wartaekonomi.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2a0d92d61444d5b3"
+        "5384722582c4fa23",
+        "8274fc767a8ba951",
+        "0243eea75e4f1a98"
       ],
       "articles": [
         {
-          "title": "Kredit Macet Pindar Meningkat, 18 Platform Catat TWP90 di Atas 5% - InvestorTrust",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGRmQnp6WlBOUG54S25LZDE0RmNiV1luYTRaY2Z0SW1iOFloX0hiVWp1N1pMSXlvV3A4MWVGUkFNRVRYX1NMdkd3cVJJSFYwTDdJQUVDdjBQQVo5YVc1SURJOUo4b1hCLUhHNUtiemx0T2VUamlWR3ZuQ2pYVzlFODAwTHpxdFdMSGRfVUVjUld2TWlUWmdZSWtPdWtGOEFBVk1QeTJkNUU?oc=5"
+          "title": "Kontak Keluarga Bisa Ikut Diakses Debt Collector, OJK Jelaskan Asal-usulnya - Warta Ekonomi",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnIwbVR6WnVJVnpZVGZXb2tneFJmR0RBVi04dG00U3dURlBJU1V4RTVkY21DbTg5M2lnUFVhQmJBTlhSU2J0T0NHbXRtZGZZSG4zY3JVVndQVTE2V25OdjEzamU0N0pZcXdNX2xhcElpcF9QMlpWWE94NUFCbUxFY1VPdHlNVkQ4X0diTzJSSE03WkQ5Z3VyTVBncS03Z2pleHdOYnBsdkRsWGlmYWh1b0VR0gG3AUFVX3lxTE1VdGtZeWc3V1g1S2VjdVJHZGE3aC0wVHk0VVNIWmtTMjg0SHNwX2IxQWQ0UmM5b0tWUnp6dWE3NkJMaUhHLWhZTlZJcVRpeENnRXdlRFlnSXlSYXBoajhoMk5IN0drMmpPNTdrX3NTck9vcHBMUkloZDZqUzQxVGk0ODdMVGE3d3R4RzdNenlNUGFJcVdfS1dnVmpVUzlaVmlXMlNXeENCa0lIOEh0RmRaSlE3OVNRbw?oc=5"
+        },
+        {
+          "title": "OJK Ungkap Cara Debt Collector Peroleh Data Nasabah Pinjol - VISI.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdE1pWkNMb05wWmR6M192U2ttQU9hV3JLNlIzTHNFSDBBZzRzQkwyLWxwQ0l1Qlhtb1dDb01LRkN4eU5INzA3RUZBX3ppYnc0RDFLZnhYVmRuWUFzRGZteFFJX29kY1RhdHZWdnVKWDdwZDVEZFM2bV8yRGtRN2R3ZVMwYm5IWlU?oc=5"
+        },
+        {
+          "title": "OJK Ungkap Penagih Pinjol Legal Diduga Lakukan Pengancaman - Integritas News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWxIcmhYWTRSd05iOTN0YnpseUxVVVU5MF8tZ3RHczB4bTA4R19uaEpYOGpyS2UwWG9qZC1Qb21HYVJPVlVPUDIzWHZxUmoxMVRqcEpwX0RxOGZUNGVLYzhkUVBkRkJYTEoyMXdybzBVMllYS1pMZ2hIZ0JPREJ1ZFR0cjRJUFZPbEdWQTJiNA?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
+        "status": "ok",
+        "mentionCount": 2,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-761045210324",
+      "id": "llm-b6d9416dc67d",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Polri"
+      ],
+      "headline": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+      "headlineZh": "警方通报网贷催收恐吓手段",
+      "summaryZh": "警方通报网贷催收涉及人肉、死亡威胁、绑架儿童威胁及散布伪造裸照等恐吓手段。",
+      "rationale": "警方通报的催收伤害",
+      "independentSourceCount": 2,
+      "domains": [
+        "kumparan.com",
+        "m.kumparan.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "9483a037ac45174d",
+        "990ab5dd3787b647"
+      ],
+      "articles": [
+        {
+          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlREVmdGaFh1eTFWbU10T2liSnFJajBqdk9BVjRETjFSMExRZEhOcDU5b3lmOXVUc3ZmSzNZTFZibVBYT0pUMWFjeTRxU1Q4aEE2VFViZ1FtcDBvekRzWFNtRHF0U3h3Y1d0eTRieDRZYmtmWU4tOUZqVjF4LTNERmpSLXlueGt4aTkwcmFpMERWZ0k1QjBfNmMwbm4zMWlDeThJVHVPT0pBa0dyU2RuaThpOTFkZExVMWZETExWbDM0TUwxcG9oc0hkbWVvU2hrcEZEcmluMNIB3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz?oc=5"
+        },
+        {
+          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz0gHfAUFVX3lxTE1mbm1MN2NRNFhGekdWYnhjdFBFUzZKTVdmc3pJUGtRN19fYjRxWmNHVGJJVlVseVQ3b0VrQ25HQVJWRzg4bWp3UTBab3dSQW43WDdEUmRWY2RrR3lsNWFmYkRVc3gyb3RYWktia0xMd3BjRG4yYTdERzcxY1p1NWtSR2xOTS0zVDg5SDZvQUZIM0RfZUhyT211eUh1R2toUDJ4MmgzU2tKTTNrUEZ1T1FxclV3SVE2OWxiMmpBQ2VSN2IxTXB5UVR3NTBkcW5ybWlZODVPV3ExYzMtYnZKQ3M?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 16,
+        "negativeShare": 6.2,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-ea42fcba07c4",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
       "entities": [],
-      "headline": "Oknum Guru SD di Manyar Sabrangan Pakai Identitas Wali Murid untuk Pinjol - memorandum.disway.id - Memorandum.co.id",
-      "headlineZh": "泗水小学教师冒用家长身份办网贷",
-      "summaryZh": "泗水Manyar Sabrangan一名小学教师被指冒用学生家长身份申请网贷。",
-      "rationale": "具体冒用身份个案",
+      "headline": "Gunakan Identitas Wali Murid untuk Pinjol, Guru SD di Manyar Sabrangan Dipolisikan - memorandum.disway.id - Memorandum.co.id",
+      "headlineZh": "小学教师冒用家长身份借网贷被举报",
+      "summaryZh": "泗水Manyar Sabrangan一名小学教师被举报冒用学生家长身份申请网贷，已报案。",
+      "rationale": "冒用身份借贷被报案",
       "independentSourceCount": 1,
       "domains": [
         "memorandum.disway.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2b8f0c36e3de6da2"
+        "ec27c057bfea168b"
       ],
       "articles": [
         {
-          "title": "Oknum Guru SD di Manyar Sabrangan Pakai Identitas Wali Murid untuk Pinjol - memorandum.disway.id - Memorandum.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlJCSmVFdElENUoyRG9oS1J6ZEE1cXZGUko3b215bGI3Vy1ES0d1M2VOREEzRDdJYi1hYlVVUjdmcFNYN3M5aks3OEU4SGhnTDFyejhlWjMxMGxwNFZTcHBjYTl6NnZDVy1jQlljbU9leEFVVk5uMHNtLVcxT2F2ajU4bHplVmFzTWNSMWJBdEQ1akJuQllNLWE1a2YxbjgtN1BkbGl0OXltaWp2YXZPWUZFRdIBswFBVV95cUxOYlJCSmVFdElENUoyRG9oS1J6ZEE1cXZGUko3b215bGI3Vy1ES0d1M2VOREEzRDdJYi1hYlVVUjdmcFNYN3M5aks3OEU4SGhnTDFyejhlWjMxMGxwNFZTcHBjYTl6NnZDVy1jQlljbU9leEFVVk5uMHNtLVcxT2F2ajU4bHplVmFzTWNSMWJBdEQ1akJuQllNLWE1a2YxbjgtN1BkbGl0OXltaWp2YXZPWUZFRQ?oc=5"
+          "title": "Gunakan Identitas Wali Murid untuk Pinjol, Guru SD di Manyar Sabrangan Dipolisikan - memorandum.disway.id - Memorandum.co.id",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkJrNXB4dGNXNDYwUzZ5eEdwVkZRT2VvZ2duM01EZmdkQTBlbkFUdTVFdldDaVVLelYwVGwySEJ0UDhwLUlkRVRPMU5Ubmg0VDlLd05zcGdjNTc3VFVZVUNWRHJKUHVSdnBLQlBVUEdnSkhJYVFzQmIySkNQTkdadXpGc3lhenM1T3dvcjBuemN5T3Vtc29ySjg1T2cwQk5oWWJiVEtSaHlYT2xmeG9vcnZURU1CWGdIc3NfZU5R0gG-AUFVX3lxTFBaQms1cHh0Y1c0NjBTNnl4R3BWRlFPZW9nZ24zTURmZ2RBMGVuQVR1NUV2V0NpVUt6VjBUbDJIQnRQOHAtSWRFVE8xTlRuaDRUOUt3TnNwZ2M1NzdUVVlVQ1ZEckpQdVJ2cEtCUFVQR2dKSElhUXNCYjJKQ1BOR1p1ekZzeWF6czVPd29yMG56Y3lPdW1zb3JKODVPZzBCTmhZYmJUS1JoeVhPbGZ4b29ydlRFTUJYZ0hzc19lTlE?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -360,79 +453,6 @@
         "status": "no_entities",
         "mentionCount": null,
         "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9f7266dd6499",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [
-        "Polda Jateng",
-        "UIN"
-      ],
-      "headline": "Polda Jateng Selidiki Kasus Maba UIN yang Diminta Daftar Pinjol - Tribratanews",
-      "headlineZh": "中爪哇警方调查新生被要求注册网贷案",
-      "summaryZh": "中爪哇警方调查UIN新生被要求注册网贷的案件，属警方立案调查。",
-      "rationale": "警方立案调查具体案件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "f1570ff225bbec6e"
-      ],
-      "articles": [
-        {
-          "title": "Polda Jateng Selidiki Kasus Maba UIN yang Diminta Daftar Pinjol - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnZMRk54aXBrTTlqN29MWkNVb1NxcmJNX3o1Z05aRHBkYXJQZHlTN05sUlZ1T1R0REw0RWExWElLbDdwcE1TMDJlVHFoUVJjRVZ6UHF2Tk1xN1dwTTdlaUdkLVFmUS1fODFXdzNLaUFQZVN4RGFPaXh5blZaLWUwS2VuN21FQWdvX1ZZM1Bpa0NsWHpXMjN4SFlfOF94Nnk1LUFzcm1uWQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-524603ff31d9",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "Polres Kediri Kota"
-      ],
-      "headline": "Polres Kediri Kota Waspadai Teror DC Pindar Ilegal terhadap Debitur - Jatimnet.com",
-      "headlineZh": "谏义里市警方警惕非法网贷催收恐吓",
-      "summaryZh": "谏义里市警方提示防范非法Pindar催收人员对借款人的恐吓行为。",
-      "rationale": "警方针对具体催收威胁的警示",
-      "independentSourceCount": 1,
-      "domains": [
-        "jatimnet.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a041babe3670e8e9"
-      ],
-      "articles": [
-        {
-          "title": "Polres Kediri Kota Waspadai Teror DC Pindar Ilegal terhadap Debitur - Jatimnet.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRk1mQjBsR2pYWDJlOE1qZTNmcjFtNmx6a2VZUFdickNfYnVWNDZQcElMaWhSN1AyQWhTcFJxTFFkR0kxa2tkVG1jekJOdVdlVHYwVkJZWExRYi1kMGdiR3JCM1U5bGl4eVFuaDZlOWpUbEZHTEx0ZUNJMFdjM1F6SWFJZnhnMGNFMmg0VEtJR3lQQQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
         "platforms": []
       }
     }
@@ -441,54 +461,179 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 31,
-    "eventGroupCount": 11,
-    "rejectedNonEvents": 13,
+    "candidateCount": 40,
+    "eventGroupCount": 9,
+    "rejectedNonEvents": 9,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 31
+      "ok": 40
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-3049999362ea",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
+      "id": "llm-1f45aaa94a1d",
+      "eventType": "industry_update",
+      "severity": 0.3,
       "entities": [
-        "Polri",
-        "RP Cepat"
+        "AdaKami",
+        "BCA Digital"
       ],
-      "headline": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
-      "headlineZh": "警方追缉RP Cepat网贷应用中国籍管理者",
-      "summaryZh": "印尼警方通缉运营RP Cepat非法网贷应用的两名中国籍人员，属警方立案追查的非法经营案件。",
-      "rationale": "警方立案追缉具体嫌疑人",
-      "independentSourceCount": 1,
+      "headline": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Bloomberg Technoz",
+      "headlineZh": "AdaKami与BCA Digital合作放贷2500亿",
+      "summaryZh": "AdaKami与BCA Digital签署贷款通道合作，计划投放最高2500亿印尼盾信贷，属常规业务合作。",
+      "rationale": "常规业务合作动态",
+      "independentSourceCount": 6,
       "domains": [
-        "tribratanews.polri.go.id"
+        "bloombergtechnoz.com",
+        "fr.tradingview.com",
+        "industry.co.id",
+        "infobanknews.com",
+        "keuangan.kontan.co.id",
+        "tradersunion.com"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "7679e34aff2ed8bf",
-        "eea45a1578d3ad8a"
+        "4e4dc80f7781e698",
+        "88fd77d0445535a3",
+        "8ea61f692611bc2f",
+        "bd9b29ef2c2625a2",
+        "5efb6d196565bc4a",
+        "424fed032d8aa9d1",
+        "0b2d3f4ae5aeb7df"
       ],
       "articles": [
         {
-          "title": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVh0WFJaLV9UU0FMb3VZUTBSZlpiOWdwOW5ZV2U0Z050SjllcjlJbVF0S1BfbkJCSkhVX0g3eVdQM2pfU25UNUZlMlQ4Y1pzOEs1REI3eWN4ak5Sc0haN0RyUGZhQm1ySXNjaGtRQ1MtOEdweFI5UnoxTGR6M0pJT1lqYTNLX3JQNFVZbm40LXdaSkFJMkVnbmtBdGxrVHd4bS1R?oc=5"
+          "title": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Bloomberg Technoz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3l0bERMZEYzX2dGbDB1Q2luTFJUaFBUZmR5OEthODNwdmlsbjJvNWVYWU5rSUFPc3Z2QXVOTGtabGktVHZXcEVGMjV4M0N5MjY0U3VySkZCUFF3d0NGSzVRVzc1YzFha0tXWG5Da1hZb3ZDM3R0em5yWF92Z2xyaTkwSW1yQTZxazd2cGpwR1VzYl9oZkd0MGRnbFBiUFhwc1IzVXk3VQ?oc=5"
         },
         {
-          "title": "Polri Kejar WNA di Balik Aplikasi Pinjol Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjRJU2x5aVl1MzdIMUFHMm5YLVJSaEptc1lrMVppR211U0JmbHVBakdLZmlpZ0FnZHE0c3FDZ3JrUHZWNDl1WUdLck9yb1ktM09YRF9fS2RxcVBURnRraVIzM3ZXbmJvSng2elFHX3FmYWFHbW9QLUVTdklNMW9WS1R1ZXRSN2pqVlVJMzREWURkUQ?oc=5"
+          "title": "AdaKami Gandeng BCA Digital Perluas Akses Pembiayaan - Finansial - Bloomberg Technoz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkx5RmNqQXg3Z2JmbnZSVEhidjJvRVRzaDJwc3Q0OE9JSmEtY2FFV3AtYUI3MVUzdzdOeHA4bmVwTmF3YnZuMDFUZV82Qm9aNlJWVm1LSXUwRS1LV3BGQzBnVmpxaEIxaERqenEtdWJGVmRVaGRsSDdBaXF0amw2ZnNhcER0S3BiRjdXNURhMERmNzZWbWF5VWQzNHh5SFVqSThCSjdlb1doQQ?oc=5"
+        },
+        {
+          "title": "AdaKami Gandeng BCA Digital, Siapkan Pendanaan Kredit hingga Rp250 Miliar - Industry.co.id",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlI1U3VfSnpCbkVERzhUVm5HbF92UGJxcE43dFBldE5yVGU5TktmakNxVDFDMVJ4cnlCRnlkRDhxNmVFbF9ua3pGcE1TNHVYWVRxaWItZ3ItMVZFRVhtZUZTdGRGU3VuZVQ5NGlBV1h1X0laZ2hGaENXcDZURXVJVWlUVzIxWWRIblRGTXpOMTZuQW9yVzgtalFkQUpfQThQR2JYcWhDMlZTNFl0ZUxkZg?oc=5"
+        },
+        {
+          "title": "AdaKami Gandeng BCA Digital, Siapkan Pembiayaan Rp250 Miliar - Infobanknews",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGNMYjJXdE80ZjBmdTE2ZkpOemdLVHE5ZVJuTTM0aFd4UlBKMnV6Vmo5Qk1CUDV6N1pwaHFkMnFYajRVNXNiYkR1bmhfSVJTeTVEMU0taHFMU19LQnJpRjN4djRpNEV1UUJkR2pQVzd3dmVZd2Y1bHp5LVZfc2k4NlVraDk2ajZydzVJZg?oc=5"
+        },
+        {
+          "title": "AdaKami gandeng BCA Digital untuk penyaluran kredit hingga Rp 250 miliar - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTm4tODRPcmVubkVDVmdoejQ0bklGU2lBbHk3ZjMwRHhhNmdpcWNYM1p2cm15Q1JDWUQtMVBZWmxLeXg5OWZmZzVsd25EWlI3UmdsVXdLeXoxRjdwa05ZejlieUdpYjVCUW9teEo1OGpYankwMWtNNk55N2tDVExMd1NkWmg0bVBBVkJjN0hfOHVHZGpq?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 7,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-b99a17405e82",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "Bareskrim Polri"
+      ],
+      "headline": "Ancam Sebar Data Nasabah, 5 Penagih Pinjol Terancam 6 Tahun Penjara - Prosesnews.id",
+      "headlineZh": "警方逮捕5名威胁散布数据的催收员",
+      "summaryZh": "Bareskrim逮捕5名网贷催收员，涉嫌威胁散布借款人个人数据，最高可判6年，警方已立案。",
+      "rationale": "警方立案的催收违法案",
+      "independentSourceCount": 4,
+      "domains": [
+        "beritasatu.com",
+        "metrotvnews.com",
+        "prosesnews.id",
+        "tribratanews-respringsewu.lampung.polri.go.id"
+      ],
+      "hasPrimarySource": true,
+      "articleIds": [
+        "0f640d5a176f3bbe",
+        "f2ba9b434962e627",
+        "a01fa03eaa72d45d",
+        "2115ef9daf7dcb1c"
+      ],
+      "articles": [
+        {
+          "title": "Ancam Sebar Data Nasabah, 5 Penagih Pinjol Terancam 6 Tahun Penjara - Prosesnews.id",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcF9TWS16QVNhWGlvSlBSZldzUFZndC1kQ1FNR1BYTzlPQU95RDhrV0hGUFEzS2ZGMldxcm1PTHRzOE4zOF9fOGE3NVVXc00ycXJ5ZDJLNkczZlFEZFl5ckk2U0VCLUw0TE1PVkxmS1VIR2RuS1BuNndaUjB3NGc1ZVRLVjFWMGtXSDZaUDdZWDZOWDA?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTU4V0xUVDk1R3VuUmFnOXNGalljWFhROU5VYmRtSDh4V3dPYkJ5T0x3RThSTWVIVy1zeWlEQWE4UmlzemQxbC1YUnNwS2pEcmd6QWpycEpXaC1JODFJRlVWNmZvc2FrbmljTEx3Mkl6XzJUNnZrTVhPTTJKb2RYLVlVSjB2MGgtZTM3MHhXSW9Rei1JbGotM0ZfdTc3U1NfQk5yR3RDWEFsamxXbUw4QWc1OWg?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap Lima Penagih Pinjol yang Ancam Sebar Data Pribadi - Website Resmi Polri",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN2RISXQ2NUJtZEM2RUtsV0VhcVc4ZUdDYnlWOWlNa2pyaC1BdnFFa0NXdjhhUk03OUh0RFBkNUNfUEFfUEdYbnNHbURpZ2t1eW53dEdpUFZPSV9jWmJ6bTlKa1B5eGpMY21uQm9mVDkxNEV3SXF3LTdGOXlPVjVJZTZLTTVicEdUcldmVjhiSFV4aGxJbkJmc0dURGRySlUyVjdHazFheVBGQzhueXYtcVAzVWx6WFc3VmxMbm5URjFXZmhBRlNORGhIWkVzdw?oc=5"
+        },
+        {
+          "title": "Bareskrim Tangkap 5 Penagih Pinjol Ancam Sebar Data Pribadi Korban - MetroTVNews.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHhvYl9uTTlXZk92ckNsTGhJMjFHdkZKaFM3Mm10UHIxUWRZM3phNVhrcjE2UGpZM1VZRHR1TkN5QkFFNTZva2JTOVBnaWZwNmFsLTZCdHh3SzlwQU40Z0FLcFpwdDkwY21SMWpXY281WGNDX19SNVZmM1ZmWjRCWU9FWHVtUi1zcUluaVF0Vkt1c1VFelJMdWt2MXpVaUZrSVhLallLSHpqakU3?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 4,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-777c1e1298f7",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "Bareskrim Polri",
+        "OJK",
+        "Komdigi"
+      ],
+      "headline": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
+      "headlineZh": "警方与OJK、通信部商讨网贷治理",
+      "summaryZh": "Bareskrim与OJK、Komdigi开会讨论非法网贷处置，属跨部门协调会议，尚无具体措施。",
+      "rationale": "跨部门会议，无具体措施",
+      "independentSourceCount": 2,
+      "domains": [
+        "cnbcindonesia.com",
+        "integritasnews.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "5cabbbde2d2a589e",
+        "e34752cba2fc89d6",
+        "a4e8ed52c7e9ff0b"
+      ],
+      "articles": [
+        {
+          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
+          "link": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
+        },
+        {
+          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online - CNBC Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3ozQmthSlNkVmZER0tDRm9ER05ZVG9wRWVTemhpejlqZUhONFo5d2ZpTWh5VTIxT25DYVhQbzMyY2RIQUdRSG9YdWFBeDhnc1Ntd1B6QVpLZDlCcHVlM2FrWldVMHhXR0FRbXRyMGZBdENlbTQwa1MtOElXajROX0dZc2Jpcy1NblFnTC1TaDhNaWptcU10bjN6RmhTYmNYMU5TZUI3VlB4Z3gyZDVFelQzY1hmQUlY0gG-AUFVX3lxTE5rRW1jSkhpZVcxa3RoMjRSMkEtQ1J2RV8xb1BUZm9YdWlvZFNHWGxxRkFheU9haDNZbE92VUNjRnJteDBGRXpaQUFXQmRoMVpRNkRYbWlrbUR4akZHVUhIZk5JVTFsU0lfNy1mNndvWl9QTjQxV2xuQVAyN0NrY1M1MVNMemFUVndhamlRMjYzVXVwdkFVM0J6QUl4b3lMN2hhY3g2TUNWMHlZUW5fM0ZXem0zSVRBb2QwRm1oV1E?oc=5"
+        },
+        {
+          "title": "Bareskrim, OJK dan Komdigi Bahas Penanganan Pinjol Ilegal - Integritas News",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXQtUFFtYUFKd3dmNmo1N3dBVkV1Z2lPbE5lZk5BODVRdTFQWndjSjlnbzJkRDBpM2FTUk10aVJabGJCSXpITWFUTWRsVlUzWnhpRGpyOEtZY055UjJlQ2FzNVZfLUZ5YlFwZzFVYWRNeDlKZnlZYTcxREF5bWxFaVZJajFIaWFaVUJjUA?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 3,
         "negativeShare": 0.0,
         "platforms": [
           "youtube"
@@ -496,190 +641,228 @@
       }
     },
     {
-      "id": "llm-c899c30a662a",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "Ruben Onsu"
-      ],
-      "headline": "Heboh! Rumah Ruben Onsu Didatangi Penagih Pinjol, Bukti Transfer Rp180 Juta Beredar di Media Sosial - Mantra Sukabumi",
-      "headlineZh": "传Ruben Onsu住宅遭网贷催收上门",
-      "summaryZh": "社媒流传名人Ruben Onsu涉180亿盾网贷、住宅被催收上门，尚无当事方证实。",
-      "rationale": "具体催收上门传闻待核实",
-      "independentSourceCount": 2,
-      "domains": [
-        "lifestyle.sindonews.com",
-        "mantrasukabumi.pikiran-rakyat.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e2d092d2cb0018dd",
-        "20a95018ae06a55d"
-      ],
-      "articles": [
-        {
-          "title": "Heboh! Rumah Ruben Onsu Didatangi Penagih Pinjol, Bukti Transfer Rp180 Juta Beredar di Media Sosial - Mantra Sukabumi",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZlF3ZTlBMWVtdTJfaEVLZDJsaDlZQTcwblJSTGw4RXI4RDVvQXpieWpNaGtocjlNc25US1MtRnZoeWtJT1pQbkxTNHNOaGJ5QmlKcWtLMDI3WGZ3T2taVlhmaXV4N0NFc1pWSkxkT2RlYmNVcV9wajFMdnFVb1hqdUp4WlJJVTZMd0pidXd3VTFXYWFZY01JTnJCN0FmVk9LWTZTWjc1aGcwVS1zeTl1MWl3aEpDaV9XSjlwcndxZHQ4X1JmbG9rWm1uSWhZVXc0V2lzRzd5a3NVTVY2RnNTeFIxb19mbUR5X2xqTG1oV3dfdmVsU1lTa0E1QQ?oc=5"
-        },
-        {
-          "title": "Ruben Onsu Dikabarkan Terlilit Pinjol Rp180 Juta, Rumah Didatangi Debt Collector - SINDOnews Lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1lwQkNnZlhHUkRWZ0t3ZnJfZjFVaDlnSlVrUDh6VGpSMkowQ0c2aE4zaV9xdzc2UVNTSDBSMzVsUWVSVDhxbWs3ZF95RGMzZlRHR19uZUsxLTBxcHhicERoVm9GNEZ0ckp5N0xPYk1IX2NFTXFwaDE4LXloUlpPQU1wa2E4VE5CeWJXSldjR01HWkJzeU8tclFibnFQazI3SzVscERPbjhWMlVCcHhDV2dFVllnVzEzckdhRi1LQkNSbHZFU3duZml5XzlmZkdzcmhDZUVB0gHbAUFVX3lxTFBJeVIzTjVWbVktcU5CcE9DcTMwN2kzSUVlNmlFb19rcHg3bHdtZkVBNURNcktkYTh6Um54VmdKV3hERUJkRTl6TDk3TWY4Q0R3SXlLQ0FpUzdhSFR2UzNmcXk1NkFjdUFjcXZ1eW1IbXc3Q2s5cUlsVDV2Y0tkM1hXLWhLcHRPdjIyZTEwZ1FDT01wdUxYVWhjREJjUTJ0MEtnVHRoTVdRV2dwNmM5VTV5ZEJqOFhFVDhURXExSzB6Y2xPVWFtY2dQWVZhSXpyek1ob3hZNTBQU0RrZw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-4ac4a52fb0a9",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Polda Metro Jaya"
-      ],
-      "headline": "Polda Metro Jaya Berhasil Amankan 11 Tersangka dan 58 Aplikasi Pinjaman Online Ilegal - Tribratanews",
-      "headlineZh": "雅加达警方查获11嫌犯58个非法网贷应用",
-      "summaryZh": "雅加达大都会警方破获非法网贷案，抓获11名嫌犯并查扣58个非法应用。",
-      "rationale": "警方破案具体执法事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "a878257a88d890b6"
-      ],
-      "articles": [
-        {
-          "title": "Polda Metro Jaya Berhasil Amankan 11 Tersangka dan 58 Aplikasi Pinjaman Online Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUtRV2Zvd0hLNy1aS3Y5SDNES1otaWZESHg4Zy1LNTc3bWZPVEhnYUdYV0VrOXk2U0s1V25wUTc2Mk9QZmpyVHZzNlpySmNvNVoxTkFIeVVKbjJpczZXdFFwTWw5V01YblhoeW9NNGtsZXBLOGExUFFUczE2QS1hS1VndmhHa09MVV9oc0M4WUE0ZjdjcDFMeU1kVlRGNm5lT0o2aVVDbzJIa3RlNTJNS05oLXJuUlEyZEc1VVlCTEsyZ0RE?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-ffa4ada6c3ac",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK并未对网贷逾期者豁免债务",
-      "summaryZh": "警方辟谣网传OJK对网贷逾期客户实施债务豁免的消息不实。",
-      "rationale": "官方辟谣须留痕",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "482c6f5cc6e4838f"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHNGWFVteEhuMUFxaTBkOWZGMFpoOEE0dW5uZTZBQjdIM05LQUtpUXhiRXVDSVJJOTQ5elFjbXI4LXRNNjNHdTBuTi1aN1JGVDZNNzhvS1M0ODh2cUVPV0RtblFEMlhNamZlbW9DQkQ1eFlPeWVmZ0tGd2lodFo4am1QcnoxaFNoQndWSHdmcnNwTXZuWjJaS1NTbw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-5ccee9368bc5",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "1616 Warga Priangan Timur Jadi Korban Pinjol, OJK Bongkar Modus Baru Jelang Tahun Baru - Teras Jabar",
-      "headlineZh": "东普里安甘1616人成网贷受害者",
-      "summaryZh": "报道称东普里安甘1616名居民成网贷受害者，OJK披露年末新作案手法。",
-      "rationale": "具体受害群体事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "terasjabar.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "429ca6346c114658"
-      ],
-      "articles": [
-        {
-          "title": "1616 Warga Priangan Timur Jadi Korban Pinjol, OJK Bongkar Modus Baru Jelang Tahun Baru - Teras Jabar",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yd2ZTdmplbkRNRXBnQmp0RGlaMEZ5MjdFQ3N4WFlaNWk2QWJYenRySW9mS1BJMThCQUt3ZVhrVVBGRWhkWnpNR2ZCMTVoenpKaUxzSmRUeEZkUlZBMEE0b2dqU2dlem1lczNCc1JHaENaVFJCSUE?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-a46674fd91fb",
+      "id": "llm-844ec2e7410c",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "DPR",
         "OJK"
       ],
-      "headline": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - TradingView",
-      "headlineZh": "国会酝酿关闭Pindar，OJK称融资达106万亿",
-      "summaryZh": "国会讨论关闭Pindar，OJK披露行业融资规模达106万亿盾，属议员层面表态。",
-      "rationale": "议员喊话未获总统府确认",
-      "independentSourceCount": 2,
+      "headline": "DPR Desak OJK Samakan Bunga Pinjol dengan Kartu Kredit agar Lebih Adil - Pikiran Rakyat Koran",
+      "headlineZh": "国会敦促OJK统一网贷与信用卡利率",
+      "summaryZh": "国会敦促OJK将网贷利率与信用卡利率拉平以求公平，属议员喊话，尚无官方确认。",
+      "rationale": "议员喊话，无官方确认",
+      "independentSourceCount": 1,
       "domains": [
-        "es.tradingview.com",
-        "keuangan.kontan.co.id"
+        "koran.pikiran-rakyat.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "404b2190e4460fdb",
-        "3a0a6f711c147de6"
+        "cbe1b37f578cd863"
       ],
       "articles": [
         {
-          "title": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52UVN1TGdsRkxCYVR4WUx3aUluUXc5VEZncHpCX3JhSm4wNzhzNUYzRWRQNVdFRy1ZX0d2VUdNUjJIeVdvYk5vdXJQTnlNUnNNQVpxTWdwcFotYW5Wb0ZuV0VWZEw4UQ?oc=5"
+          "title": "DPR Desak OJK Samakan Bunga Pinjol dengan Kartu Kredit agar Lebih Adil - Pikiran Rakyat Koran",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkxNQ2ZvaldEeU9JZGVNS2dPQzJjUExPdEJMWTQ5TEw1QmJJLUYxTDg2X29PVFkwSi1jek0wLVJWU19hNHpMTGtUNFFPQ3VRNi0wcFRTTE9iZVA2VjU0cnZPUFRVT1pjcVhQMnpmWDdrUi1fcll0eHJZNEVWY0xocmdjdUgxWVJPc2xCWlpPckJ1WnVWenlUaFZXWGlGVnd4X0NzcVRPSmFmVGFhZDdKM25TcW85M1RpTzBZOWdwUm0zcVdu?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 2,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-eac0e94b4bba",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "OJK"
+      ],
+      "headline": "Kontak Keluarga Bisa Ikut Diakses Debt Collector, OJK Jelaskan Asal-usulnya - Warta Ekonomi",
+      "headlineZh": "OJK披露催收获取借款人数据途径",
+      "summaryZh": "OJK说明催收员如何获取借款人及家属联系方式，并指合法网贷催收员涉嫌威胁，属消费者权益问题。",
+      "rationale": "监管披露催收侵权问题",
+      "independentSourceCount": 3,
+      "domains": [
+        "integritasnews.com",
+        "visi.news",
+        "wartaekonomi.co.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "5384722582c4fa23",
+        "8274fc767a8ba951",
+        "0243eea75e4f1a98"
+      ],
+      "articles": [
+        {
+          "title": "Kontak Keluarga Bisa Ikut Diakses Debt Collector, OJK Jelaskan Asal-usulnya - Warta Ekonomi",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnIwbVR6WnVJVnpZVGZXb2tneFJmR0RBVi04dG00U3dURlBJU1V4RTVkY21DbTg5M2lnUFVhQmJBTlhSU2J0T0NHbXRtZGZZSG4zY3JVVndQVTE2V25OdjEzamU0N0pZcXdNX2xhcElpcF9QMlpWWE94NUFCbUxFY1VPdHlNVkQ4X0diTzJSSE03WkQ5Z3VyTVBncS03Z2pleHdOYnBsdkRsWGlmYWh1b0VR0gG3AUFVX3lxTE1VdGtZeWc3V1g1S2VjdVJHZGE3aC0wVHk0VVNIWmtTMjg0SHNwX2IxQWQ0UmM5b0tWUnp6dWE3NkJMaUhHLWhZTlZJcVRpeENnRXdlRFlnSXlSYXBoajhoMk5IN0drMmpPNTdrX3NTck9vcHBMUkloZDZqUzQxVGk0ODdMVGE3d3R4RzdNenlNUGFJcVdfS1dnVmpVUzlaVmlXMlNXeENCa0lIOEh0RmRaSlE3OVNRbw?oc=5"
         },
         {
-          "title": "DPR Wacanakan Tutup Pindar, OJK Ungkap Pembiayaan Tembus Rp 106 Triliun - kontan.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlYyYW5SS0t3NmNxcVlCd3V1VEJWTnM5VHNKMFNRWmM2UnN5emJ5ZnVBelJwUGVCQXVGRjB1NVdvLURTbXRSTWJZUUZtWVFtZlhZRW83UFNGejAwYjNEMjVic2tYRTdxb2JBVG9EcTBtZWhIWnNwNkI2dUVoT2lRaDdDRjI1eXFXSFl6ZEoySE96WXFTQWxGV0RvNGlZNVNaaTI3NE5xQU3SAaIBQVVfeXFMT1R0VHN6YmZmcjlkYnpjV3N3clF6ekFoYWVpVTBsU3ZRdFhuZV9kcTRQMWt0cFlNUEh1U0hoaUs4Y1d1Yk1hM2kydDNud3dPTDBzNGhPby1YUXNMRTJXanItRDF2cEtUSzRIMkFTYnI2ZE1fdmNBVWRFY1ktMktjMUZJRF9nWG9RalpUaFFUTmlZNDdBZWRVZVRDNlRMVTNQZXJR?oc=5"
+          "title": "OJK Ungkap Cara Debt Collector Peroleh Data Nasabah Pinjol - VISI.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdE1pWkNMb05wWmR6M192U2ttQU9hV3JLNlIzTHNFSDBBZzRzQkwyLWxwQ0l1Qlhtb1dDb01LRkN4eU5INzA3RUZBX3ppYnc0RDFLZnhYVmRuWUFzRGZteFFJX29kY1RhdHZWdnVKWDdwZDVEZFM2bV8yRGtRN2R3ZVMwYm5IWlU?oc=5"
+        },
+        {
+          "title": "OJK Ungkap Penagih Pinjol Legal Diduga Lakukan Pengancaman - Integritas News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWxIcmhYWTRSd05iOTN0YnpseUxVVVU5MF8tZ3RHczB4bTA4R19uaEpYOGpyS2UwWG9qZC1Qb21HYVJPVlVPUDIzWHZxUmoxMVRqcEpwX0RxOGZUNGVLYzhkUVBkRkJYTEoyMXdybzBVMllYS1pMZ2hIZ0JPREJ1ZFR0cjRJUFZPbEdWQTJiNA?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 2,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-b6d9416dc67d",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "Polri"
+      ],
+      "headline": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+      "headlineZh": "警方通报网贷催收恐吓手段",
+      "summaryZh": "警方通报网贷催收涉及人肉、死亡威胁、绑架儿童威胁及散布伪造裸照等恐吓手段。",
+      "rationale": "警方通报的催收伤害",
+      "independentSourceCount": 2,
+      "domains": [
+        "kumparan.com",
+        "m.kumparan.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "9483a037ac45174d",
+        "990ab5dd3787b647"
+      ],
+      "articles": [
+        {
+          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlREVmdGaFh1eTFWbU10T2liSnFJajBqdk9BVjRETjFSMExRZEhOcDU5b3lmOXVUc3ZmSzNZTFZibVBYT0pUMWFjeTRxU1Q4aEE2VFViZ1FtcDBvekRzWFNtRHF0U3h3Y1d0eTRieDRZYmtmWU4tOUZqVjF4LTNERmpSLXlueGt4aTkwcmFpMERWZ0k1QjBfNmMwbm4zMWlDeThJVHVPT0pBa0dyU2RuaThpOTFkZExVMWZETExWbDM0TUwxcG9oc0hkbWVvU2hrcEZEcmluMNIB3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz?oc=5"
+        },
+        {
+          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz0gHfAUFVX3lxTE1mbm1MN2NRNFhGekdWYnhjdFBFUzZKTVdmc3pJUGtRN19fYjRxWmNHVGJJVlVseVQ3b0VrQ25HQVJWRzg4bWp3UTBab3dSQW43WDdEUmRWY2RrR3lsNWFmYkRVc3gyb3RYWktia0xMd3BjRG4yYTdERzcxY1p1NWtSR2xOTS0zVDg5SDZvQUZIM0RfZUhyT211eUh1R2toUDJ4MmgzU2tKTTNrUEZ1T1FxclV3SVE2OWxiMmpBQ2VSN2IxTXB5UVR3NTBkcW5ybWlZODVPV3ExYzMtYnZKQ3M?oc=5"
         }
       ],
       "bodyBackedSourceCount": 2,
-      "veracity": "unverified",
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 16,
+        "negativeShare": 6.2,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-3049999362ea",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "RP Cepat",
+        "Polri"
+      ],
+      "headline": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
+      "headlineZh": "警方追捕RP Cepat网贷两名中国籍管理者",
+      "summaryZh": "警方追捕非法网贷应用RP Cepat的两名中国籍管理者，属非法经营立案追逃。",
+      "rationale": "警方追逃非法网贷经营者",
+      "independentSourceCount": 1,
+      "domains": [
+        "tribratanews.polri.go.id"
+      ],
+      "hasPrimarySource": true,
+      "articleIds": [
+        "7679e34aff2ed8bf"
+      ],
+      "articles": [
+        {
+          "title": "2 WNA China Pengelola Aplikasi Pinjol RP Cepat Diburu Polisi - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVh0WFJaLV9UU0FMb3VZUTBSZlpiOWdwOW5ZV2U0Z050SjllcjlJbVF0S1BfbkJCSkhVX0g3eVdQM2pfU25UNUZlMlQ4Y1pzOEs1REI3eWN4ak5Sc0haN0RyUGZhQm1ySXNjaGtRQ1MtOEdweFI5UnoxTGR6M0pJT1lqYTNLX3JQNFVZbm40LXdaSkFJMkVnbmtBdGxrVHd4bS1R?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 16,
+        "negativeShare": 6.2,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-4c9181b8270e",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "Bareskrim Polri"
+      ],
+      "headline": "87 Tersangka Judol dan Pinjol Dibekuk Polisi - Kompas.id",
+      "headlineZh": "警方破获6起赌博网贷案抓87人",
+      "summaryZh": "Bareskrim三个月内破获6起网络赌博与非法网贷案，抓获87名嫌疑人，警方已立案。",
+      "rationale": "警方破获非法网贷案",
+      "independentSourceCount": 5,
+      "domains": [
+        "antarafoto.com",
+        "feed.liputan6.com",
+        "foto.bisnis.com",
+        "kompas.id",
+        "news.detik.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "632eb99a3cbc5084",
+        "6f51374ce519fece",
+        "eaf60af28bc0c938",
+        "7dcc0c7f7f44048e",
+        "57c559545f397c29"
+      ],
+      "articles": [
+        {
+          "title": "87 Tersangka Judol dan Pinjol Dibekuk Polisi - Kompas.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jUzVxZmlDUk9yQW5QUS14RHVOYVZjd0hCUEFwXzNvdE1WdG50NE9Edi1YLUZoNktSM09CNmctNGtmbTlhdTN6RUhrOHBuaVBhbkRkZXVCMXU1dmV2YWZ0M2h4SWR6ZVlGbHNYYXBZbjZwVnkyZTAzV3dVX3RQeUE?oc=5"
+        },
+        {
+          "title": "Bareskrim Bongkar 6 Kasus Judol-Pinjol Ilegal, 87 Tersangka Ditangkap - Bisnis.com - Foto",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDRBa2Q1ckxUR0ROZ2FtVDI2UjRRNEZMbmV5QTRPLUJYM3EzOUlDVEtfcmo5S19MQW5FaGdwamtnVkVwbHZaTXY1VGJGMThQM1ZhaFBtcmpodkRmUmFaQ1ppVEw4ZnpnN0FxbVhFWDFkZEpTTmxLNG9CaDZ2eXhVczFqUlM3bWw2RWFNT2d3WGZiUlFjMnVZZTJvdXgyYVVLMmg2UmdJUVZJdmcxVXE2dkYyLWE?oc=5"
+        },
+        {
+          "title": "Bareskrim Bongkar 6 Kasus Judol-Pinjol dalam 3 Bulan, 87 Tersangka Ditangkap - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZTB1anNyb21JTlQ0QnNfcDJYaUd4a1hnd1FBM1lrSzg2QnpfSk9seHZTWmVyZmJ3S3ZlaXBaS0l3ZkotTEJ4MVJ0T0Y5ZWhyTTk0N1BQRVkta0hoN2phZ2toWkpxclJqUjVhamF4aFhTUkFRMzEtcXUyRzdTMXl4NmNFSWM0Rmt1LTZ5bTVMX3hRVVRSU0l3T01zQkVpb0lDX2l5MTdjQ0xfMnF0TVdvXzkzR0pwZ9IBuwFBVV95cUxPay02cjdCZl91aDV5bVY1Wmh2UXd0dkdESlFteHp1U2twb0R1R05uNDYzLTRNdGNPQ29MNVA3QldERkNVZmlBSE4tZTlTRVAzY1lQNEFVZkdsNFRFbEt1VWYxaHNSUXdjX2xkX2ZmRDlVNzk3TUZYOVJvTzJocDc2RVVPOThnQ0dGSWNRcHI2V05fVmJwa1BpTnFrRW5JNVZsZHY5TlNxRXJUU3ZIeGpTS0k2QjROWXpFNmtJ?oc=5"
+        },
+        {
+          "title": "Bareskrim Polri Ungkap Enam Kasus Kejahatan Siber, 87 Orang Jadi Tersangka",
+          "link": "https://www.liputan6.com/photo/read/8358788/bareskrim-polri-ungkap-enam-kasus-kejahatan-siber-87-orang-jadi-tersangka"
+        },
+        {
+          "title": "Bareskrim ungkap kasus judol dan pengancaman pinjol - ANTARA Foto",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFRXWWhOT3hjRmhNMGZvbkNySEJYNGY3Rjg4M1Z5RUVTc01sTzlVaDZnS0g4WVhSV01DRGN6Z0FJcENUODcwLUNqeE1sanYtV3JnUDg1NzBKTmNnVFFuX2RpNGtaMmF2U2VQd20wU3NFeVRTYjFpSVB2eUkxTlhyd1VsQ3hoMWg4LXVfbG4tOVlFMHctOVlQZGxn0gGfAUFVX3lxTFBBZnMwUnRfSWJPS2VZSU9CY2duSHQ0MkFlNGw0MzRRbVJBRkU3U2dETW0yWlFkMnpwQXdHZ3pKWVRuN1ZGcU1FaWg3N3AxSVFsWGtBclBjOGhRRFVOeUtxVEthMjVNXzF6bjlJQmdBaTdudEV2bXljYTBvSkc5WlBKVzRtczFxT1l2cnFSYk43bGlFdFBLeVNzOG9CNHRzMA?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 5,
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
@@ -690,60 +873,26 @@
       }
     },
     {
-      "id": "llm-47798cbbf5b0",
-      "eventType": "credit_quality_stress",
-      "severity": 0.55,
-      "entities": [],
-      "headline": "Kredit Macet Pindar Meningkat, 18 Platform Catat TWP90 di Atas 5% - InvestorTrust",
-      "headlineZh": "18家Pindar平台TWP90逾期率超5%",
-      "summaryZh": "数据显示Pindar不良贷款上升，18家平台90天逾期率超过5%，资产质量承压。",
-      "rationale": "具体资产质量数据",
-      "independentSourceCount": 1,
-      "domains": [
-        "investortrust.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "2a0d92d61444d5b3"
-      ],
-      "articles": [
-        {
-          "title": "Kredit Macet Pindar Meningkat, 18 Platform Catat TWP90 di Atas 5% - InvestorTrust",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGRmQnp6WlBOUG54S25LZDE0RmNiV1luYTRaY2Z0SW1iOFloX0hiVWp1N1pMSXlvV3A4MWVGUkFNRVRYX1NMdkd3cVJJSFYwTDdJQUVDdjBQQVo5YVc1SURJOUo4b1hCLUhHNUtiemx0T2VUamlWR3ZuQ2pYVzlFODAwTHpxdFdMSGRfVUVjUld2TWlUWmdZSWtPdWtGOEFBVk1QeTJkNUU?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-761045210324",
+      "id": "llm-ea42fcba07c4",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
       "entities": [],
-      "headline": "Oknum Guru SD di Manyar Sabrangan Pakai Identitas Wali Murid untuk Pinjol - memorandum.disway.id - Memorandum.co.id",
-      "headlineZh": "泗水小学教师冒用家长身份办网贷",
-      "summaryZh": "泗水Manyar Sabrangan一名小学教师被指冒用学生家长身份申请网贷。",
-      "rationale": "具体冒用身份个案",
+      "headline": "Gunakan Identitas Wali Murid untuk Pinjol, Guru SD di Manyar Sabrangan Dipolisikan - memorandum.disway.id - Memorandum.co.id",
+      "headlineZh": "小学教师冒用家长身份借网贷被举报",
+      "summaryZh": "泗水Manyar Sabrangan一名小学教师被举报冒用学生家长身份申请网贷，已报案。",
+      "rationale": "冒用身份借贷被报案",
       "independentSourceCount": 1,
       "domains": [
         "memorandum.disway.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2b8f0c36e3de6da2"
+        "ec27c057bfea168b"
       ],
       "articles": [
         {
-          "title": "Oknum Guru SD di Manyar Sabrangan Pakai Identitas Wali Murid untuk Pinjol - memorandum.disway.id - Memorandum.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlJCSmVFdElENUoyRG9oS1J6ZEE1cXZGUko3b215bGI3Vy1ES0d1M2VOREEzRDdJYi1hYlVVUjdmcFNYN3M5aks3OEU4SGhnTDFyejhlWjMxMGxwNFZTcHBjYTl6NnZDVy1jQlljbU9leEFVVk5uMHNtLVcxT2F2ajU4bHplVmFzTWNSMWJBdEQ1akJuQllNLWE1a2YxbjgtN1BkbGl0OXltaWp2YXZPWUZFRdIBswFBVV95cUxOYlJCSmVFdElENUoyRG9oS1J6ZEE1cXZGUko3b215bGI3Vy1ES0d1M2VOREEzRDdJYi1hYlVVUjdmcFNYN3M5aks3OEU4SGhnTDFyejhlWjMxMGxwNFZTcHBjYTl6NnZDVy1jQlljbU9leEFVVk5uMHNtLVcxT2F2ajU4bHplVmFzTWNSMWJBdEQ1akJuQllNLWE1a2YxbjgtN1BkbGl0OXltaWp2YXZPWUZFRQ?oc=5"
+          "title": "Gunakan Identitas Wali Murid untuk Pinjol, Guru SD di Manyar Sabrangan Dipolisikan - memorandum.disway.id - Memorandum.co.id",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkJrNXB4dGNXNDYwUzZ5eEdwVkZRT2VvZ2duM01EZmdkQTBlbkFUdTVFdldDaVVLelYwVGwySEJ0UDhwLUlkRVRPMU5Ubmg0VDlLd05zcGdjNTc3VFVZVUNWRHJKUHVSdnBLQlBVUEdnSkhJYVFzQmIySkNQTkdadXpGc3lhenM1T3dvcjBuemN5T3Vtc29ySjg1T2cwQk5oWWJiVEtSaHlYT2xmeG9vcnZURU1CWGdIc3NfZU5R0gG-AUFVX3lxTFBaQms1cHh0Y1c0NjBTNnl4R3BWRlFPZW9nZ24zTURmZ2RBMGVuQVR1NUV2V0NpVUt6VjBUbDJIQnRQOHAtSWRFVE8xTlRuaDRUOUt3TnNwZ2M1NzdUVVlVQ1ZEckpQdVJ2cEtCUFVQR2dKSElhUXNCYjJKQ1BOR1p1ekZzeWF6czVPd29yMG56Y3lPdW1zb3JKODVPZzBCTmhZYmJUS1JoeVhPbGZ4b29ydlRFTUJYZ0hzc19lTlE?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -754,116 +903,6 @@
         "status": "no_entities",
         "mentionCount": null,
         "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-067ed3923dc3",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Polda Jabar",
-        "Polda DIY"
-      ],
-      "headline": "Polda Jabar dan DIY Gerebek Kantor Pinjol Ilegal di Sleman - Tribratanews",
-      "headlineZh": "西爪哇与日惹警方突袭Sleman非法网贷办公室",
-      "summaryZh": "西爪哇与日惹警方联合突袭Sleman一处非法网贷办公室，属执法行动。",
-      "rationale": "警方突袭执法事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "109bed27fe9e4671"
-      ],
-      "articles": [
-        {
-          "title": "Polda Jabar dan DIY Gerebek Kantor Pinjol Ilegal di Sleman - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0d4V1FBaE9FaFRSblBUS2t2OW5RSjBwNHNTdlY4RDZSdWJpLW9TOFhCbXNEM1RJQTF2S21yY3dsVGhOOG9hRG1jVEJibDBVeWVURXNPWDJENzhRZjFoZHBJUkt1UzBGbkVnUG52eEhaQUdtZDgtTjBwNVA3c2hQT2hzeVFoUTdNTFJwZURRNkI3djBHRmRXUlBsd0wzUUV3?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-9f7266dd6499",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [
-        "Polda Jateng",
-        "UIN"
-      ],
-      "headline": "Polda Jateng Selidiki Kasus Maba UIN yang Diminta Daftar Pinjol - Tribratanews",
-      "headlineZh": "中爪哇警方调查新生被要求注册网贷案",
-      "summaryZh": "中爪哇警方调查UIN新生被要求注册网贷的案件，属警方立案调查。",
-      "rationale": "警方立案调查具体案件",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "f1570ff225bbec6e"
-      ],
-      "articles": [
-        {
-          "title": "Polda Jateng Selidiki Kasus Maba UIN yang Diminta Daftar Pinjol - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnZMRk54aXBrTTlqN29MWkNVb1NxcmJNX3o1Z05aRHBkYXJQZHlTN05sUlZ1T1R0REw0RWExWElLbDdwcE1TMDJlVHFoUVJjRVZ6UHF2Tk1xN1dwTTdlaUdkLVFmUS1fODFXdzNLaUFQZVN4RGFPaXh5blZaLWUwS2VuN21FQWdvX1ZZM1Bpa0NsWHpXMjN4SFlfOF94Nnk1LUFzcm1uWQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-524603ff31d9",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "Polres Kediri Kota"
-      ],
-      "headline": "Polres Kediri Kota Waspadai Teror DC Pindar Ilegal terhadap Debitur - Jatimnet.com",
-      "headlineZh": "谏义里市警方警惕非法网贷催收恐吓",
-      "summaryZh": "谏义里市警方提示防范非法Pindar催收人员对借款人的恐吓行为。",
-      "rationale": "警方针对具体催收威胁的警示",
-      "independentSourceCount": 1,
-      "domains": [
-        "jatimnet.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a041babe3670e8e9"
-      ],
-      "articles": [
-        {
-          "title": "Polres Kediri Kota Waspadai Teror DC Pindar Ilegal terhadap Debitur - Jatimnet.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRk1mQjBsR2pYWDJlOE1qZTNmcjFtNmx6a2VZUFdickNfYnVWNDZQcElMaWhSN1AyQWhTcFJxTFFkR0kxa2tkVG1jekJOdVdlVHYwVkJZWExRYi1kMGdiR3JCM1U5bGl4eVFuaDZlOWpUbEZHTEx0ZUNJMFdjM1F6SWFJZnhnMGNFMmg0VEtJR3lQQQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
         "platforms": []
       }
     }
@@ -876,26 +915,26 @@
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "gdelt": "'timeline'",
+      "gdelt": "HTTP Error 429: Too Many Requests",
       "kaskus": "Collector ran successfully but found no relevant records.",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 40,
-    "socialItemCount48h": 15
+    "articleCount48h": 70,
+    "socialItemCount48h": 70
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 418,
-    "classifiedCount": 107,
-    "irrelevantDropped": 133,
+    "inputCount": 448,
+    "classifiedCount": 120,
+    "irrelevantDropped": 120,
     "model": "deepseek-chat",
-    "fallbackCount": 178,
+    "fallbackCount": 208,
     "labelCounts": {
-      "NEG": 41,
-      "MIX": 43,
-      "POS": 23
+      "NEG": 51,
+      "MIX": 38,
+      "POS": 31
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
