@@ -1,78 +1,33 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-24",
-  "level": "high_pending",
+  "date": "2026-12-25",
+  "level": "normal",
   "signals": {
-    "newsDailyVolumeRisk": 41.9,
-    "socialDailyVolumeRisk": 41.9,
-    "negativeSocialShare": 21.9,
+    "newsDailyVolumeRisk": 27.9,
+    "socialDailyVolumeRisk": 42.3,
+    "negativeSocialShare": 30.6,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=11; prior-7d median=23.0; robust z=-0.54",
-    "socialVolume": "today=11; prior-7d median=15.0; robust z=-0.54"
+    "newsVolume": "today=2; prior-7d median=26.0; robust z=-1.47",
+    "socialVolume": "today=14; prior-7d median=27.0; robust z=-0.52"
   },
   "verifiedRedEvents": [],
-  "highRiskPendingEvents": [
-    {
-      "id": "llm-6510ea29daef",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-      "headlineZh": "刑侦局三个月破获多起网贷赌博案",
-      "summaryZh": "印尼刑侦局三个月内破获多起网络赌博与网贷案件，抓获87名嫌疑人。",
-      "rationale": "警方立案侦办的具体执法事件",
-      "independentSourceCount": 2,
-      "domains": [
-        "idnfinancials.com",
-        "news.detik.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e62511405b1e7ec3",
-        "d0e65bcd0441650e"
-      ],
-      "articles": [
-        {
-          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
-        },
-        {
-          "title": "Bareskrim tangkap 87 tersangka dari 6 kasus judol dan pinjol - IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDFVbG9rOER2cGlwRU5SMzJVMmZhWEtHX3RieERES2F6SXZUM09lZ0JYZjlDQmRINGV5aUhDSU9Sb2dvQTdINGg1QWZzZEJyWGhCYTdBMnhVMlhHYmlaRzVKRDl0M0ZGYnlLakstbWlleHJUTUhRdXQ0bnJmdkY4Wndrakhabm43MzZuWm1LSndKOG9JSGpVUjBKQnpHNGg3YVR5azBBQQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    }
-  ],
+  "highRiskPendingEvents": [],
   "lowEvidenceLeads": [
     {
-      "id": "llm-26aaeef1e1ca",
+      "id": "llm-2e69c9428fac",
       "eventType": "consumer_harm",
       "severity": 0.55,
-      "entities": [
-        "Warga Padang"
-      ],
+      "entities": [],
       "headline": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-      "headlineZh": "巴东居民身份证被邻居冒用借网贷",
-      "summaryZh": "巴东一居民称身份证被邻居用于网贷，损失数千万盾，属身份盗用型消费者受害个案。",
-      "rationale": "具体个人受害事件，有明确地点与损失",
+      "headlineZh": "巴东居民身份证被邻居冒用网贷",
+      "summaryZh": "巴东一名居民称身份证被邻居用于网贷，损失数十万盾，属具体消费者受害个案。",
+      "rationale": "具体冒用身份网贷受害个案",
       "independentSourceCount": 1,
       "domains": [
         "sumbarkita.id"
@@ -92,265 +47,166 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
         "platforms": []
       }
     },
     {
-      "id": "llm-5b8c3fb82927",
+      "id": "llm-a8516e68f035",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "Polri",
+        "Bareskrim"
+      ],
+      "headline": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
+      "headlineZh": "警方三个月破获网赌与网贷案",
+      "summaryZh": "Bareskrim三个月内破获5起网赌案和1起网贷案，IPW表示赞赏，属警方立案侦办的违规经营事件。",
+      "rationale": "警方立案侦办的具体案件",
+      "independentSourceCount": 1,
+      "domains": [
+        "news.detik.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "6316a2b7c41e1e5d",
+        "e62511405b1e7ec3"
+      ],
+      "articles": [
+        {
+          "title": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnhETEZRNUJFRTEtVFdzejJMd0ltZ3M0THYxMHFmWFVIN0ptdkIxcEtoZlJtOU51NFJMNl9EdVNTTGlCMXE0YXJBQXZ3UHhSR3FFN0QxYktpb3dXdXVZVXU0VnBValAyN0lEb3ZxemRuMnduSHRDNkFEYVVMd2NCbzZjOTNjTDZTY19WSms0aExoSEJ1VGc0M2E2RVBIZUhmM0E?oc=5"
+        },
+        {
+          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 15,
+        "negativeShare": 6.7,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-8514ae410085",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK"
       ],
       "headline": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-      "headlineZh": "OJK披露合法网贷催收涉威胁",
-      "summaryZh": "OJK披露持牌网贷催收人员涉嫌威胁借款人，属监管机构公开指认的催收违规。",
-      "rationale": "监管机构公开披露具体违规",
-      "independentSourceCount": 2,
-      "domains": [
-        "beritasatu.com",
-        "integritasnews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e1e00c288b0783f5",
-        "0243eea75e4f1a98"
-      ],
-      "articles": [
-        {
-          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
-        },
-        {
-          "title": "OJK Ungkap Penagih Pinjol Legal Diduga Lakukan Pengancaman - Integritas News",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWxIcmhYWTRSd05iOTN0YnpseUxVVVU5MF8tZ3RHczB4bTA4R19uaEpYOGpyS2UwWG9qZC1Qb21HYVJPVlVPUDIzWHZxUmoxMVRqcEpwX0RxOGZUNGVLYzhkUVBkRkJYTEoyMXdybzBVMllYS1pMZ2hIZ0JPREJ1ZFR0cjRJUFZPbEdWQTJiNA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 5,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-4ef05b0326e6",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Guru ASN Surabaya"
-      ],
-      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-      "headlineZh": "泗水教师涉冒用37名家长身份网贷",
-      "summaryZh": "泗水一名教师涉嫌冒用37名家长身份申请网贷，损失约20亿盾后失踪。",
-      "rationale": "具体身份盗用案，涉多人损失",
-      "independentSourceCount": 3,
-      "domains": [
-        "kelumajang.com",
-        "koran-jakarta.com",
-        "surabaya.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "b56087a59e3b51c4",
-        "cb8f019e98f97f19",
-        "f6ce844c0915b313"
-      ],
-      "articles": [
-        {
-          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
-        },
-        {
-          "title": "Guru ASN di Surabaya Diduga Gelapkan Identitas 37 Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Kelumajang - Kelumajang",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd2hIQlM2TWFOOHN4YTlGR19GNVB2RW1lZWxHbnVGZGItc2hXVmp5dDlLYnFsdURjeEp2MHByOGt3OVd5Y09oaVZxSkFERlVSRi1kY1llMkNOSzYtbXVGTDlZRVZtNWpWVENOR1IwWUN2bUc4ankwelFLVGNJa1lCVmJRQXZTcUxUc1dGVXp0aWsxamFRcmFxMEJ4aThkSE9qVnZxa1dkYlIwWmF4aWJjcDdDaDNfd2NmN2xUOTcyZkozRlM2VThOV3pFVExPQnVrWTBMVVNKVE1CLUMtUWfSAeMBQVVfeXFMTXl1U1kxZ1h1cFExT21kYkgzdXZ6VmtnYmRjRmxJUlpEMG5idGZSWU1GN0UtdHlRTk9KZHRsUUxTZ0RNcGEtRkFvbVNaNlMwdlFNc1ZjRzc4OG95ZklOYkdpUEFKMEtlcVM4Z2hMUkZfcEkxYld2VXMxSEMxVG9FLXdrWUkyVy0yQnc1b2VaelhaSThaWGlzWTJkUWJ3RFR3Q29kV29JX3pfV2FLaEFiN0RXTllkc0VQSGNSYjZoNkFJRFNLRkc2aXFYVDFDcDBFalduTUlFVklfd25sUXBLSmdibDQ?oc=5"
-        },
-        {
-          "title": "Guru SD di Surabaya Menghilang Setelah Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol Rp2 Miliar - Koran Jakarta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQXRWY1FWRS1HeHZaQ0pqUnRwMldBYWJja3hORThKNko2YzFGNWtSdUFHNDJQeTFPQ3ItS3dwOFNDcG5yOHRLTVBZdUxmS0x2ZEVSRFhrN3VFZDBEejlRanU3cmVHbEU2X0NlV05uYVBJN2VLVm9JbGFsWl8zb1lTZkdZZG1MdDRkeHJJam9KNkFUNjlVbW1wc3dsX0UzZFpkNkI2NTlOTC1tV2FDd2ZHd0U2ZmczM3NwQ3VvSzZqZnNpeEJNVF95Q3pCSGhjOWZLWVVXZNIB2gFBVV95cUxQQWQ0TUlJWUtTTXRMSTlsZ2hqdWlGbWNSVS1PRkdCVHhubDFPUkppdDRzQ3dRSXh5WktPenFXejcwQWRCSlNOZFY2SjF0OE5oOWlkbTUxWXJUWFpzN1FwSk4zTWFCWF9uRWE4LWFvRTVhU2hLWFBkVmdNS0JPelFJNXAxOTYxTVBFMjFZT0FBQm50a1Npa2JNRms1Snl6eVNlUkF3ZW50SC0wcVBJVEVkRkJ0WlNRUkExTmNNWWVhbDl6Z0gyWF9KZXU3dFpDOE5sajZybFNHNFRHdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-7dc9dfa9bd82",
-      "eventType": "consumer_harm",
-      "severity": 0.9,
-      "entities": [
-        "Polri",
-        "OJK"
-      ],
-      "headline": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK",
-      "headlineZh": "有人因网贷自杀，警方与OJK回应",
-      "summaryZh": "报道称有人因网贷自杀，警方与OJK说明应对措施，属致死类消费者受害。",
-      "rationale": "致死案件，警方与监管回应",
-      "independentSourceCount": 1,
-      "domains": [
-        "cnbcindonesia.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "f9edeabe5ee86d12",
-        "16ddda1e22967000"
-      ],
-      "articles": [
-        {
-          "title": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK",
-          "link": "https://www.cnbcindonesia.com/market/20261223155417-17-796847/ada-yang-bunuh-diri-karena-pinjaman-online-ini-tindakan-polri-dan-ojk"
-        },
-        {
-          "title": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEhBVEN3YktSUnUyTzFScUltOFEtSGgxMTJLdnVmM2VJSm5SNnJFTWJxZlNSMXZ5d1RyTEV3NENZREVRRnRGbkg5cTBxdEUxYWlVR2VOWEFhNzFWZ19RcWlJNlczWkpOcEpJWXYxZTBVQlMxWEFPYkFCRjdCS0ZEWG1mQkhqN3B6X2o1UnFlc3dReG1yT19aLXRKUW1yZzFJZHVjRm1CSlhoaTMwREJwbms2SEE0MVBnT3VmamFJc2xiNnl6RGxtelZ6Z9IB0AFBVV95cUxOaTNieTVTeGc5Zno0Z3I4U2FSTWVldHBtUWFtU3Fnd25uZk4yQXhieFFtYVRqTm5Ed3B4UHRiQnFXNDRQSEI2OTRwLWpRY01JZmlkUDBqV3RtRWI1WFA5LV9NSWxLaW1wSnVjUmd2TDNrRHpkSms5ZnBjU29PU2k0RlRvR2ZfSDc1a1hQQ0ViSThkNDNLekFSQ25lNmZ4a2p5ZVdMek94TUZfajJrdHNDeTZVS19KM3dndnBfck9hbGZPVjFrNXVJLWJQZl9TQjVC?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 18,
-        "negativeShare": 22.2,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-70ce84586f30",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
-      "headlineZh": "刑侦局逮捕5名威胁散布数据的催收员",
-      "summaryZh": "刑侦局逮捕5名以散布个人数据威胁借款人的网贷催收人员。",
-      "rationale": "警方逮捕的具体执法事件",
+      "headlineZh": "OJK披露催收涉嫌威胁问题",
+      "summaryZh": "OJK披露网贷催收中存在涉嫌威胁的指控，属监管机构介入调查的具体事项。",
+      "rationale": "监管机构披露并介入的具体事项",
       "independentSourceCount": 1,
       "domains": [
         "beritasatu.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "f2ba9b434962e627"
+        "e1e00c288b0783f5"
       ],
       "articles": [
         {
-          "title": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTU4V0xUVDk1R3VuUmFnOXNGalljWFhROU5VYmRtSDh4V3dPYkJ5T0x3RThSTWVIVy1zeWlEQWE4UmlzemQxbC1YUnNwS2pEcmd6QWpycEpXaC1JODFJRlVWNmZvc2FrbmljTEx3Mkl6XzJUNnZrTVhPTTJKb2RYLVlVSjB2MGgtZTM3MHhXSW9Rei1JbGotM0ZfdTc3U1NfQk5yR3RDWEFsamxXbUw4QWc1OWg?oc=5"
+          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-7d4aea1fd51d",
+      "id": "llm-8fc87c52b88e",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Bareskrim Polri",
-        "OJK"
+        "OJK",
+        "Sri Mulyani"
       ],
-      "headline": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
-      "headlineZh": "刑侦局与OJK会商网贷问题",
-      "summaryZh": "刑侦局与OJK就网贷问题举行会商，属监管与执法协调动作。",
-      "rationale": "监管与执法机构具体会商",
+      "headline": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
+      "headlineZh": "辟谣：斯里穆利亚尼称OJK豁免网贷",
+      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将网贷债务一笔勾销的说法，属不实传闻澄清。",
+      "rationale": "官方辟谣不实传闻",
       "independentSourceCount": 1,
       "domains": [
-        "cnbcindonesia.com"
+        "tribratanews.polri.go.id"
       ],
-      "hasPrimarySource": false,
+      "hasPrimarySource": true,
       "articleIds": [
-        "5cabbbde2d2a589e",
-        "e34752cba2fc89d6"
+        "f8381e9c10906ffd"
       ],
       "articles": [
         {
-          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
-          "link": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
-        },
-        {
-          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3ozQmthSlNkVmZER0tDRm9ER05ZVG9wRWVTemhpejlqZUhONFo5d2ZpTWh5VTIxT25DYVhQbzMyY2RIQUdRSG9YdWFBeDhnc1Ntd1B6QVpLZDlCcHVlM2FrWldVMHhXR0FRbXRyMGZBdENlbTQwa1MtOElXajROX0dZc2Jpcy1NblFnTC1TaDhNaWptcU10bjN6RmhTYmNYMU5TZUI3VlB4Z3gyZDVFelQzY1hmQUlY0gG-AUFVX3lxTE5rRW1jSkhpZVcxa3RoMjRSMkEtQ1J2RV8xb1BUZm9YdWlvZFNHWGxxRkFheU9haDNZbE92VUNjRnJteDBGRXpaQUFXQmRoMVpRNkRYbWlrbUR4akZHVUhIZk5JVTFsU0lfNy1mNndvWl9QTjQxV2xuQVAyN0NrY1M1MVNMemFUVndhamlRMjYzVXVwdkFVM0J6QUl4b3lMN2hhY3g2TUNWMHlZUW5fM0ZXem0zSVRBb2QwRm1oV1E?oc=5"
+          "title": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMm13SUtyZTc0Z3VsSUZsQnpHSlBNakdtT3QwRmZoZ05rV2UwQTVKWlNBYTdRRGdxS011ZEloYjctM2k5UEJYdmJfbWZWYXhmMTJsTmk2Njg0SDJTM1UxZ2hfaHhrSEtlcmhkY040SHBFTGpSVktQdGZia3R2ZzB0NUxsaGY2T2hLWUNxNQ?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 1,
+      "veracity": "debunked",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 5,
+        "mentionCount": 1,
         "negativeShare": 0.0,
         "platforms": [
           "youtube"
         ]
-      }
+      },
+      "demotedReason": "debunked"
     },
     {
-      "id": "llm-9267b8939246",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "Polri"
-      ],
-      "headline": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
-      "headlineZh": "警方披露网贷催收恐吓手段",
-      "summaryZh": "警方披露网贷催收涉及人肉、死亡威胁、绑架恐吓及伪造裸照散布等手法。",
-      "rationale": "警方公开披露的具体催收伤害",
+      "id": "llm-714c3ff7c5d9",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [],
+      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
+      "headlineZh": "泗水教师涉网贷诈骗37人损失20亿",
+      "summaryZh": "泗水一名教师被指以网贷名义诈骗37名受害者，损失约20亿盾，属具体诈骗案件。",
+      "rationale": "具体诈骗案件，多人受害",
       "independentSourceCount": 1,
       "domains": [
-        "kumparan.com"
+        "surabaya.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "9483a037ac45174d"
+        "b56087a59e3b51c4"
       ],
       "articles": [
         {
-          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlREVmdGaFh1eTFWbU10T2liSnFJajBqdk9BVjRETjFSMExRZEhOcDU5b3lmOXVUc3ZmSzNZTFZibVBYT0pUMWFjeTRxU1Q4aEE2VFViZ1FtcDBvekRzWFNtRHF0U3h3Y1d0eTRieDRZYmtmWU4tOUZqVjF4LTNERmpSLXlueGt4aTkwcmFpMERWZ0k1QjBfNmMwbm4zMWlDeThJVHVPT0pBa0dyU2RuaThpOTFkZExVMWZETExWbDM0TUwxcG9oc0hkbWVvU2hrcEZEcmluMNIB3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz?oc=5"
+          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 13,
-        "negativeShare": 30.8,
-        "platforms": [
-          "youtube"
-        ]
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
+        "platforms": []
       }
     }
   ],
@@ -358,27 +214,25 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 40,
-    "eventGroupCount": 8,
-    "rejectedNonEvents": 15,
+    "candidateCount": 22,
+    "eventGroupCount": 5,
+    "rejectedNonEvents": 11,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 40
+      "ok": 22
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-26aaeef1e1ca",
+      "id": "llm-2e69c9428fac",
       "eventType": "consumer_harm",
       "severity": 0.55,
-      "entities": [
-        "Warga Padang"
-      ],
+      "entities": [],
       "headline": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-      "headlineZh": "巴东居民身份证被邻居冒用借网贷",
-      "summaryZh": "巴东一居民称身份证被邻居用于网贷，损失数千万盾，属身份盗用型消费者受害个案。",
-      "rationale": "具体个人受害事件，有明确地点与损失",
+      "headlineZh": "巴东居民身份证被邻居冒用网贷",
+      "summaryZh": "巴东一名居民称身份证被邻居用于网贷，损失数十万盾，属具体消费者受害个案。",
+      "rationale": "具体冒用身份网贷受害个案",
       "independentSourceCount": 1,
       "domains": [
         "sumbarkita.id"
@@ -398,307 +252,166 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
         "platforms": []
       }
     },
     {
-      "id": "llm-5b8c3fb82927",
+      "id": "llm-a8516e68f035",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "Polri",
+        "Bareskrim"
+      ],
+      "headline": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
+      "headlineZh": "警方三个月破获网赌与网贷案",
+      "summaryZh": "Bareskrim三个月内破获5起网赌案和1起网贷案，IPW表示赞赏，属警方立案侦办的违规经营事件。",
+      "rationale": "警方立案侦办的具体案件",
+      "independentSourceCount": 1,
+      "domains": [
+        "news.detik.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "6316a2b7c41e1e5d",
+        "e62511405b1e7ec3"
+      ],
+      "articles": [
+        {
+          "title": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnhETEZRNUJFRTEtVFdzejJMd0ltZ3M0THYxMHFmWFVIN0ptdkIxcEtoZlJtOU51NFJMNl9EdVNTTGlCMXE0YXJBQXZ3UHhSR3FFN0QxYktpb3dXdXVZVXU0VnBValAyN0lEb3ZxemRuMnduSHRDNkFEYVVMd2NCbzZjOTNjTDZTY19WSms0aExoSEJ1VGc0M2E2RVBIZUhmM0E?oc=5"
+        },
+        {
+          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 15,
+        "negativeShare": 6.7,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-8514ae410085",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK"
       ],
       "headline": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-      "headlineZh": "OJK披露合法网贷催收涉威胁",
-      "summaryZh": "OJK披露持牌网贷催收人员涉嫌威胁借款人，属监管机构公开指认的催收违规。",
-      "rationale": "监管机构公开披露具体违规",
-      "independentSourceCount": 2,
-      "domains": [
-        "beritasatu.com",
-        "integritasnews.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e1e00c288b0783f5",
-        "0243eea75e4f1a98"
-      ],
-      "articles": [
-        {
-          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
-        },
-        {
-          "title": "OJK Ungkap Penagih Pinjol Legal Diduga Lakukan Pengancaman - Integritas News",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWxIcmhYWTRSd05iOTN0YnpseUxVVVU5MF8tZ3RHczB4bTA4R19uaEpYOGpyS2UwWG9qZC1Qb21HYVJPVlVPUDIzWHZxUmoxMVRqcEpwX0RxOGZUNGVLYzhkUVBkRkJYTEoyMXdybzBVMllYS1pMZ2hIZ0JPREJ1ZFR0cjRJUFZPbEdWQTJiNA?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 5,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-6510ea29daef",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-      "headlineZh": "刑侦局三个月破获多起网贷赌博案",
-      "summaryZh": "印尼刑侦局三个月内破获多起网络赌博与网贷案件，抓获87名嫌疑人。",
-      "rationale": "警方立案侦办的具体执法事件",
-      "independentSourceCount": 2,
-      "domains": [
-        "idnfinancials.com",
-        "news.detik.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e62511405b1e7ec3",
-        "d0e65bcd0441650e"
-      ],
-      "articles": [
-        {
-          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
-        },
-        {
-          "title": "Bareskrim tangkap 87 tersangka dari 6 kasus judol dan pinjol - IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDFVbG9rOER2cGlwRU5SMzJVMmZhWEtHX3RieERES2F6SXZUM09lZ0JYZjlDQmRINGV5aUhDSU9Sb2dvQTdINGg1QWZzZEJyWGhCYTdBMnhVMlhHYmlaRzVKRDl0M0ZGYnlLakstbWlleHJUTUhRdXQ0bnJmdkY4Wndrakhabm43MzZuWm1LSndKOG9JSGpVUjBKQnpHNGg3YVR5azBBQQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-4ef05b0326e6",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Guru ASN Surabaya"
-      ],
-      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-      "headlineZh": "泗水教师涉冒用37名家长身份网贷",
-      "summaryZh": "泗水一名教师涉嫌冒用37名家长身份申请网贷，损失约20亿盾后失踪。",
-      "rationale": "具体身份盗用案，涉多人损失",
-      "independentSourceCount": 3,
-      "domains": [
-        "kelumajang.com",
-        "koran-jakarta.com",
-        "surabaya.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "b56087a59e3b51c4",
-        "cb8f019e98f97f19",
-        "f6ce844c0915b313"
-      ],
-      "articles": [
-        {
-          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
-        },
-        {
-          "title": "Guru ASN di Surabaya Diduga Gelapkan Identitas 37 Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Kelumajang - Kelumajang",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd2hIQlM2TWFOOHN4YTlGR19GNVB2RW1lZWxHbnVGZGItc2hXVmp5dDlLYnFsdURjeEp2MHByOGt3OVd5Y09oaVZxSkFERlVSRi1kY1llMkNOSzYtbXVGTDlZRVZtNWpWVENOR1IwWUN2bUc4ankwelFLVGNJa1lCVmJRQXZTcUxUc1dGVXp0aWsxamFRcmFxMEJ4aThkSE9qVnZxa1dkYlIwWmF4aWJjcDdDaDNfd2NmN2xUOTcyZkozRlM2VThOV3pFVExPQnVrWTBMVVNKVE1CLUMtUWfSAeMBQVVfeXFMTXl1U1kxZ1h1cFExT21kYkgzdXZ6VmtnYmRjRmxJUlpEMG5idGZSWU1GN0UtdHlRTk9KZHRsUUxTZ0RNcGEtRkFvbVNaNlMwdlFNc1ZjRzc4OG95ZklOYkdpUEFKMEtlcVM4Z2hMUkZfcEkxYld2VXMxSEMxVG9FLXdrWUkyVy0yQnc1b2VaelhaSThaWGlzWTJkUWJ3RFR3Q29kV29JX3pfV2FLaEFiN0RXTllkc0VQSGNSYjZoNkFJRFNLRkc2aXFYVDFDcDBFalduTUlFVklfd25sUXBLSmdibDQ?oc=5"
-        },
-        {
-          "title": "Guru SD di Surabaya Menghilang Setelah Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol Rp2 Miliar - Koran Jakarta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQXRWY1FWRS1HeHZaQ0pqUnRwMldBYWJja3hORThKNko2YzFGNWtSdUFHNDJQeTFPQ3ItS3dwOFNDcG5yOHRLTVBZdUxmS0x2ZEVSRFhrN3VFZDBEejlRanU3cmVHbEU2X0NlV05uYVBJN2VLVm9JbGFsWl8zb1lTZkdZZG1MdDRkeHJJam9KNkFUNjlVbW1wc3dsX0UzZFpkNkI2NTlOTC1tV2FDd2ZHd0U2ZmczM3NwQ3VvSzZqZnNpeEJNVF95Q3pCSGhjOWZLWVVXZNIB2gFBVV95cUxQQWQ0TUlJWUtTTXRMSTlsZ2hqdWlGbWNSVS1PRkdCVHhubDFPUkppdDRzQ3dRSXh5WktPenFXejcwQWRCSlNOZFY2SjF0OE5oOWlkbTUxWXJUWFpzN1FwSk4zTWFCWF9uRWE4LWFvRTVhU2hLWFBkVmdNS0JPelFJNXAxOTYxTVBFMjFZT0FBQm50a1Npa2JNRms1Snl6eVNlUkF3ZW50SC0wcVBJVEVkRkJ0WlNRUkExTmNNWWVhbDl6Z0gyWF9KZXU3dFpDOE5sajZybFNHNFRHdw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-7dc9dfa9bd82",
-      "eventType": "consumer_harm",
-      "severity": 0.9,
-      "entities": [
-        "Polri",
-        "OJK"
-      ],
-      "headline": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK",
-      "headlineZh": "有人因网贷自杀，警方与OJK回应",
-      "summaryZh": "报道称有人因网贷自杀，警方与OJK说明应对措施，属致死类消费者受害。",
-      "rationale": "致死案件，警方与监管回应",
-      "independentSourceCount": 1,
-      "domains": [
-        "cnbcindonesia.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "f9edeabe5ee86d12",
-        "16ddda1e22967000"
-      ],
-      "articles": [
-        {
-          "title": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK",
-          "link": "https://www.cnbcindonesia.com/market/20261223155417-17-796847/ada-yang-bunuh-diri-karena-pinjaman-online-ini-tindakan-polri-dan-ojk"
-        },
-        {
-          "title": "Ada yang Bunuh Diri karena Pinjaman Online, Ini Tindakan Polri dan OJK - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEhBVEN3YktSUnUyTzFScUltOFEtSGgxMTJLdnVmM2VJSm5SNnJFTWJxZlNSMXZ5d1RyTEV3NENZREVRRnRGbkg5cTBxdEUxYWlVR2VOWEFhNzFWZ19RcWlJNlczWkpOcEpJWXYxZTBVQlMxWEFPYkFCRjdCS0ZEWG1mQkhqN3B6X2o1UnFlc3dReG1yT19aLXRKUW1yZzFJZHVjRm1CSlhoaTMwREJwbms2SEE0MVBnT3VmamFJc2xiNnl6RGxtelZ6Z9IB0AFBVV95cUxOaTNieTVTeGc5Zno0Z3I4U2FSTWVldHBtUWFtU3Fnd25uZk4yQXhieFFtYVRqTm5Ed3B4UHRiQnFXNDRQSEI2OTRwLWpRY01JZmlkUDBqV3RtRWI1WFA5LV9NSWxLaW1wSnVjUmd2TDNrRHpkSms5ZnBjU29PU2k0RlRvR2ZfSDc1a1hQQ0ViSThkNDNLekFSQ25lNmZ4a2p5ZVdMek94TUZfajJrdHNDeTZVS19KM3dndnBfck9hbGZPVjFrNXVJLWJQZl9TQjVC?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 18,
-        "negativeShare": 22.2,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-70ce84586f30",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
-      "headlineZh": "刑侦局逮捕5名威胁散布数据的催收员",
-      "summaryZh": "刑侦局逮捕5名以散布个人数据威胁借款人的网贷催收人员。",
-      "rationale": "警方逮捕的具体执法事件",
+      "headlineZh": "OJK披露催收涉嫌威胁问题",
+      "summaryZh": "OJK披露网贷催收中存在涉嫌威胁的指控，属监管机构介入调查的具体事项。",
+      "rationale": "监管机构披露并介入的具体事项",
       "independentSourceCount": 1,
       "domains": [
         "beritasatu.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "f2ba9b434962e627"
+        "e1e00c288b0783f5"
       ],
       "articles": [
         {
-          "title": "Bareskrim Tangkap 5 Penagih Utang Pinjol yang Ancam Sebar Data Pribadi - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTU4V0xUVDk1R3VuUmFnOXNGalljWFhROU5VYmRtSDh4V3dPYkJ5T0x3RThSTWVIVy1zeWlEQWE4UmlzemQxbC1YUnNwS2pEcmd6QWpycEpXaC1JODFJRlVWNmZvc2FrbmljTEx3Mkl6XzJUNnZrTVhPTTJKb2RYLVlVSjB2MGgtZTM3MHhXSW9Rei1JbGotM0ZfdTc3U1NfQk5yR3RDWEFsamxXbUw4QWc1OWg?oc=5"
+          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       }
     },
     {
-      "id": "llm-7d4aea1fd51d",
+      "id": "llm-8fc87c52b88e",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "Bareskrim Polri",
-        "OJK"
+        "OJK",
+        "Sri Mulyani"
       ],
-      "headline": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
-      "headlineZh": "刑侦局与OJK会商网贷问题",
-      "summaryZh": "刑侦局与OJK就网贷问题举行会商，属监管与执法协调动作。",
-      "rationale": "监管与执法机构具体会商",
+      "headline": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
+      "headlineZh": "辟谣：斯里穆利亚尼称OJK豁免网贷",
+      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将网贷债务一笔勾销的说法，属不实传闻澄清。",
+      "rationale": "官方辟谣不实传闻",
       "independentSourceCount": 1,
       "domains": [
-        "cnbcindonesia.com"
+        "tribratanews.polri.go.id"
       ],
-      "hasPrimarySource": false,
+      "hasPrimarySource": true,
       "articleIds": [
-        "5cabbbde2d2a589e",
-        "e34752cba2fc89d6"
+        "f8381e9c10906ffd"
       ],
       "articles": [
         {
-          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
-          "link": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
-        },
-        {
-          "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online - CNBC Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3ozQmthSlNkVmZER0tDRm9ER05ZVG9wRWVTemhpejlqZUhONFo5d2ZpTWh5VTIxT25DYVhQbzMyY2RIQUdRSG9YdWFBeDhnc1Ntd1B6QVpLZDlCcHVlM2FrWldVMHhXR0FRbXRyMGZBdENlbTQwa1MtOElXajROX0dZc2Jpcy1NblFnTC1TaDhNaWptcU10bjN6RmhTYmNYMU5TZUI3VlB4Z3gyZDVFelQzY1hmQUlY0gG-AUFVX3lxTE5rRW1jSkhpZVcxa3RoMjRSMkEtQ1J2RV8xb1BUZm9YdWlvZFNHWGxxRkFheU9haDNZbE92VUNjRnJteDBGRXpaQUFXQmRoMVpRNkRYbWlrbUR4akZHVUhIZk5JVTFsU0lfNy1mNndvWl9QTjQxV2xuQVAyN0NrY1M1MVNMemFUVndhamlRMjYzVXVwdkFVM0J6QUl4b3lMN2hhY3g2TUNWMHlZUW5fM0ZXem0zSVRBb2QwRm1oV1E?oc=5"
+          "title": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMm13SUtyZTc0Z3VsSUZsQnpHSlBNakdtT3QwRmZoZ05rV2UwQTVKWlNBYTdRRGdxS011ZEloYjctM2k5UEJYdmJfbWZWYXhmMTJsTmk2Njg0SDJTM1UxZ2hfaHhrSEtlcmhkY040SHBFTGpSVktQdGZia3R2ZzB0NUxsaGY2T2hLWUNxNQ?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
+      "bodyBackedSourceCount": 1,
+      "veracity": "debunked",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 5,
+        "mentionCount": 1,
         "negativeShare": 0.0,
         "platforms": [
           "youtube"
         ]
-      }
+      },
+      "demotedReason": "debunked"
     },
     {
-      "id": "llm-9267b8939246",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [
-        "Polri"
-      ],
-      "headline": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
-      "headlineZh": "警方披露网贷催收恐吓手段",
-      "summaryZh": "警方披露网贷催收涉及人肉、死亡威胁、绑架恐吓及伪造裸照散布等手法。",
-      "rationale": "警方公开披露的具体催收伤害",
+      "id": "llm-714c3ff7c5d9",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [],
+      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
+      "headlineZh": "泗水教师涉网贷诈骗37人损失20亿",
+      "summaryZh": "泗水一名教师被指以网贷名义诈骗37名受害者，损失约20亿盾，属具体诈骗案件。",
+      "rationale": "具体诈骗案件，多人受害",
       "independentSourceCount": 1,
       "domains": [
-        "kumparan.com"
+        "surabaya.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "9483a037ac45174d"
+        "b56087a59e3b51c4"
       ],
       "articles": [
         {
-          "title": "Polri Bicara Teror Pinjol: Doxing, Diancam Dibunuh, Anak Diculik sampai Foto Bugil Editan Disebar - kumparan.com - Kumparan.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlREVmdGaFh1eTFWbU10T2liSnFJajBqdk9BVjRETjFSMExRZEhOcDU5b3lmOXVUc3ZmSzNZTFZibVBYT0pUMWFjeTRxU1Q4aEE2VFViZ1FtcDBvekRzWFNtRHF0U3h3Y1d0eTRieDRZYmtmWU4tOUZqVjF4LTNERmpSLXlueGt4aTkwcmFpMERWZ0k1QjBfNmMwbm4zMWlDeThJVHVPT0pBa0dyU2RuaThpOTFkZExVMWZETExWbDM0TUwxcG9oc0hkbWVvU2hrcEZEcmluMNIB3wFBVV95cUxNZm5tTDdjUTRYRnpHVmJ4Y3RQRVM2Sk1XZnN6SVBrUTdfX2I0cVpjR1RiSVZVbHlUN29Fa0NuR0FSVkc4OG1qd1EwWm93UkFuN1g3RFJkVmNka0d5bDVhZmJEVXN4Mm90WFpLYmtMTHdwY0RuMmE3REc3MWNadTVrUkdsTk0tM1Q4OUg2b0FGSDNEX2VIck9tdXlIdUdraFAyeDJoM1NrSk0za1BGdU9RcXJVd0lRNjlsYjJqQUNlUjdiMU1weVFUdzUwZHFucm1pWTg1T1dxMWMzLWJ2SkNz?oc=5"
+          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 13,
-        "negativeShare": 30.8,
-        "platforms": [
-          "youtube"
-        ]
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
+        "platforms": []
       }
     }
   ],
@@ -715,21 +428,21 @@
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 49,
-    "socialItemCount48h": 88
+    "articleCount48h": 28,
+    "socialItemCount48h": 121
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 448,
-    "classifiedCount": 125,
-    "irrelevantDropped": 115,
+    "inputCount": 476,
+    "classifiedCount": 138,
+    "irrelevantDropped": 102,
     "model": "deepseek-chat",
-    "fallbackCount": 208,
+    "fallbackCount": 236,
     "labelCounts": {
-      "NEG": 49,
-      "MIX": 46,
-      "POS": 30
+      "NEG": 54,
+      "MIX": 48,
+      "POS": 36
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
