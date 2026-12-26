@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T08:06:51.338256+00:00",
+  "generatedAt": "2026-12-26T07:50:01.170626+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-25",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-26",
     "risk": true,
-    "level": "orange",
+    "level": "red",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜总检察长办公室大规模人事调动，30名官员被调职，包括东爪哇省高检署检察长**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **关键官员更替/清洗｜占碑市警察局长因毒品证物被调包成冰糖被停职**\n严重度 0.55｜1个独立来源（liputan6.com）｜影响支柱：institutions",
+      "**风险状态**\nPinjol/Pindar 舆情：RED；制度/政治骤变：AMBER。",
+      "**制度/政治骤变**\n\n🟠 **仓促立法/政策骤变｜雅加达省政府宣布2027年起实施公共交通一体化票价，Transjakarta票价上调至5000印尼盾**\n严重度 0.55｜3个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions",
+      "**Pinjol/Pindar 舆情事件**\n\n**泗水小学教师涉盗用家长数据网贷**\n泗水一名小学教师被指盗用数十名家长数据申请网贷，损失约20亿盾，嫌疑人已逃逸。\n证据：3个独立来源。真实性：未证实。",
       "**已辟谣、已降级**\n辟谣：斯里穆利亚尼称OJK豁免网贷。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
-      "**已折叠的低证据线索**\n另有 4 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-25:normal:amber:success"
+    "decisionId": "daily:2026-12-26:red:amber:success"
   },
   "feishu": "sent"
 }

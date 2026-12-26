@@ -1,152 +1,88 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-25",
-  "level": "normal",
+  "date": "2026-12-26",
+  "level": "red",
   "signals": {
-    "newsDailyVolumeRisk": 27.9,
-    "socialDailyVolumeRisk": 42.3,
-    "negativeSocialShare": 30.6,
+    "newsDailyVolumeRisk": 38.4,
+    "socialDailyVolumeRisk": 41.3,
+    "negativeSocialShare": 49.9,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=2; prior-7d median=26.0; robust z=-1.47",
-    "socialVolume": "today=14; prior-7d median=27.0; robust z=-0.52"
+    "newsVolume": "today=5; prior-7d median=21.0; robust z=-0.77",
+    "socialVolume": "today=18; prior-7d median=42.0; robust z=-0.58"
   },
-  "verifiedRedEvents": [],
-  "highRiskPendingEvents": [],
-  "lowEvidenceLeads": [
+  "verifiedRedEvents": [
     {
-      "id": "llm-2e69c9428fac",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [],
-      "headline": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-      "headlineZh": "巴东居民身份证被邻居冒用网贷",
-      "summaryZh": "巴东一名居民称身份证被邻居用于网贷，损失数十万盾，属具体消费者受害个案。",
-      "rationale": "具体冒用身份网贷受害个案",
-      "independentSourceCount": 1,
-      "domains": [
-        "sumbarkita.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "1fb74ad2138d751d"
-      ],
-      "articles": [
-        {
-          "title": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOF9Wb29ZSldKWll5ZlQwNmpjaEZ5dnhYTDJ1aGVLMEZTYmJWTFAzWEJxLUZDaFBXVkM1VkJTZ3lrVjhLbklUQ3JFSWFwOUR0ZjVXb2VfNWRNWE9ySWRrQmJRMUZwbTRQRkpPRUI0MF9OUnJtQ19qNGtpUXh5b21uTlFURXZwWHota1g2MldyeVRtUDRyQlNrSE8weWNsZE0tb0lQNzJrZ3BvaVV0?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-a8516e68f035",
+      "id": "llm-642c20b44cca",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polri",
-        "Bareskrim"
+        "SD Surabaya",
+        "pinjol"
       ],
-      "headline": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
-      "headlineZh": "警方三个月破获网赌与网贷案",
-      "summaryZh": "Bareskrim三个月内破获5起网赌案和1起网贷案，IPW表示赞赏，属警方立案侦办的违规经营事件。",
-      "rationale": "警方立案侦办的具体案件",
-      "independentSourceCount": 1,
+      "headline": "Viral Oknum Guru SD di Surabaya Pakai Data Puluhan Wali Murid untuk Pinjol hingga Rp 2 Miliar, Kini Pelaku Kabur - REQnews.com",
+      "headlineZh": "泗水小学教师涉盗用家长数据网贷",
+      "summaryZh": "泗水一名小学教师被指盗用数十名家长数据申请网贷，损失约20亿盾，嫌疑人已逃逸。",
+      "rationale": "具体涉案事件，警方尚未证实",
+      "independentSourceCount": 3,
       "domains": [
-        "news.detik.com"
+        "kompas.tv",
+        "reqnews.com",
+        "tintahijau.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "6316a2b7c41e1e5d",
-        "e62511405b1e7ec3"
+        "352c1b355bd4e271",
+        "2b96a70180de8871",
+        "6f47f4d90c9dc90d"
       ],
       "articles": [
         {
-          "title": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnhETEZRNUJFRTEtVFdzejJMd0ltZ3M0THYxMHFmWFVIN0ptdkIxcEtoZlJtOU51NFJMNl9EdVNTTGlCMXE0YXJBQXZ3UHhSR3FFN0QxYktpb3dXdXVZVXU0VnBValAyN0lEb3ZxemRuMnduSHRDNkFEYVVMd2NCbzZjOTNjTDZTY19WSms0aExoSEJ1VGc0M2E2RVBIZUhmM0E?oc=5"
+          "title": "Viral Oknum Guru SD di Surabaya Pakai Data Puluhan Wali Murid untuk Pinjol hingga Rp 2 Miliar, Kini Pelaku Kabur - REQnews.com",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZ1BFWEJpNTNhNXdILXI0TEN0YmJ5UlViZ05vOEJPRkgzQnJCR25WVm00Q1ZKajdzUG5LYUZwR1RYMkY1YS0tb3ZLMkJvdlppNHN6bU5sRWtXbGxpMy04U201V0dZMmNHUExqSHRVYmxnbzVDUm1GNUdOc1FpT1daSTJOWFNHWEFQd2VFWXFXMWswM1pySjdHZlBSR1ppdVc1UDVZNWtSckZFZHFTUzVmVnVpSnZqZkt2UVEtaGFJNkhINkhBM1p1My1LQ0JSbmY4bnJZQzd2WWFuckd6a0NaR1M5RE5keEp5TDdYV3V3MG5BYWpT?oc=5"
         },
         {
-          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 15,
-        "negativeShare": 6.7,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-8514ae410085",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-      "headlineZh": "OJK披露催收涉嫌威胁问题",
-      "summaryZh": "OJK披露网贷催收中存在涉嫌威胁的指控，属监管机构介入调查的具体事项。",
-      "rationale": "监管机构披露并介入的具体事项",
-      "independentSourceCount": 1,
-      "domains": [
-        "beritasatu.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e1e00c288b0783f5"
-      ],
-      "articles": [
+          "title": "Viral! Guru SD Diduga Gelapkan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - TINTAHIJAU.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOERMeS1ZQVpVN3kwU19ReEIwMmwwYV9jZ2xxUTEzUDhheEhSVFdRbXFFZHBxV0VULTBydWNXTGszX2JwaWdFMlpHM3FRazZCUDYtOTVsSUhBVWFLd08xbHNTNnZEVk01bnluMFRWWElxQktmSGlzNHVvalZVTUlXSklLWFU5ZHpIeVhZQWdmcVVYNlY2bm9TNk81Zy0xY3BaUTVhNEJ0Yngtc1R4QWxCN18ya3lPQ3d6TkNGWlJoUnB0Zw?oc=5"
+        },
         {
-          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
+          "title": "Guru SD di Surabaya Diduga Gelapkan Data Wali Murid untuk Pinjol, Kerugian Rp2 Miliar | SAPA MALAM - Kompas.tv",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmcxTGtpallfcktrTVhTMlRaTWk1RjYzUUhwZENWWERyd1pDT085TnZzYmRiWnNNUmNRQndFbjN0S2hpRDBSdGw2Y3QwdDRhSldSWmg3UXBlN2tKb0NIS05YeURacUhBZmhBcWs4cHZ6OVZEczFtUldKTWlnT0lrU01xcmQtdzhKSDVFR1dRUk0zNUhVaUNxMms5X1BkbF9qR24wUTdkRUxubjdMTGdJZ3FKRXNvSHVNd0xHbC1nczlReExfUGpOa2RLdmVmd9IB0wFBVV95cUxOZ3ZBSzRUbm4yNkpsaVNiOTFtZV8zYmxaZ1g1ZWl1Y1NZOUF0SnNydjNCNEZocm56OEZ5RlljcE5SSHJ2TU82aWtlaldfWC1sT0JDbnphakRWRlV1d0FYRmxfeWZUQVdfbGNGdVlXczkteHozNHZCUG5Xdkk4aWtuNzNYUmMtU3NFQk1lMzZwNzlfdGwwNXQ1ak5iakNQVXZJNmdsVVhpM1NXRm5fTko2RTR0cHB2anJteHBLZlRaWHA5eE9McUhzNTFKRko4dl93aTU4?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
+        "mentionCount": 20,
+        "negativeShare": 60.0,
         "platforms": [
           "youtube"
         ]
       }
-    },
+    }
+  ],
+  "highRiskPendingEvents": [],
+  "lowEvidenceLeads": [
     {
       "id": "llm-8fc87c52b88e",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "Sri Mulyani"
+        "Sri Mulyani",
+        "OJK"
       ],
       "headline": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
       "headlineZh": "辟谣：斯里穆利亚尼称OJK豁免网贷",
-      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将网贷债务一笔勾销的说法，属不实传闻澄清。",
-      "rationale": "官方辟谣不实传闻",
+      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将豁免网贷债务的说法，属不实传闻。",
+      "rationale": "官方辟谣报道，须留痕",
       "independentSourceCount": 1,
       "domains": [
         "tribratanews.polri.go.id"
@@ -167,174 +103,75 @@
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
+        "mentionCount": 2,
+        "negativeShare": 50.0,
         "platforms": [
           "youtube"
         ]
       },
       "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-714c3ff7c5d9",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [],
-      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-      "headlineZh": "泗水教师涉网贷诈骗37人损失20亿",
-      "summaryZh": "泗水一名教师被指以网贷名义诈骗37名受害者，损失约20亿盾，属具体诈骗案件。",
-      "rationale": "具体诈骗案件，多人受害",
-      "independentSourceCount": 1,
-      "domains": [
-        "surabaya.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "b56087a59e3b51c4"
-      ],
-      "articles": [
-        {
-          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
     }
   ],
   "acknowledgedSuppressedCount": 1,
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 22,
-    "eventGroupCount": 5,
-    "rejectedNonEvents": 11,
+    "candidateCount": 7,
+    "eventGroupCount": 2,
+    "rejectedNonEvents": 3,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 22
+      "ok": 7
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-2e69c9428fac",
-      "eventType": "consumer_harm",
-      "severity": 0.55,
-      "entities": [],
-      "headline": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-      "headlineZh": "巴东居民身份证被邻居冒用网贷",
-      "summaryZh": "巴东一名居民称身份证被邻居用于网贷，损失数十万盾，属具体消费者受害个案。",
-      "rationale": "具体冒用身份网贷受害个案",
-      "independentSourceCount": 1,
-      "domains": [
-        "sumbarkita.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "1fb74ad2138d751d"
-      ],
-      "articles": [
-        {
-          "title": "Data KTP Dipakai Tetangga untuk Pinjol, Warga Padang Rugi Puluhan Juta Rupiah - Sumbarkita.id",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOF9Wb29ZSldKWll5ZlQwNmpjaEZ5dnhYTDJ1aGVLMEZTYmJWTFAzWEJxLUZDaFBXVkM1VkJTZ3lrVjhLbklUQ3JFSWFwOUR0ZjVXb2VfNWRNWE9ySWRrQmJRMUZwbTRQRkpPRUI0MF9OUnJtQ19qNGtpUXh5b21uTlFURXZwWHota1g2MldyeVRtUDRyQlNrSE8weWNsZE0tb0lQNzJrZ3BvaVV0?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-a8516e68f035",
+      "id": "llm-642c20b44cca",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polri",
-        "Bareskrim"
+        "SD Surabaya",
+        "pinjol"
       ],
-      "headline": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
-      "headlineZh": "警方三个月破获网赌与网贷案",
-      "summaryZh": "Bareskrim三个月内破获5起网赌案和1起网贷案，IPW表示赞赏，属警方立案侦办的违规经营事件。",
-      "rationale": "警方立案侦办的具体案件",
-      "independentSourceCount": 1,
+      "headline": "Viral Oknum Guru SD di Surabaya Pakai Data Puluhan Wali Murid untuk Pinjol hingga Rp 2 Miliar, Kini Pelaku Kabur - REQnews.com",
+      "headlineZh": "泗水小学教师涉盗用家长数据网贷",
+      "summaryZh": "泗水一名小学教师被指盗用数十名家长数据申请网贷，损失约20亿盾，嫌疑人已逃逸。",
+      "rationale": "具体涉案事件，警方尚未证实",
+      "independentSourceCount": 3,
       "domains": [
-        "news.detik.com"
+        "kompas.tv",
+        "reqnews.com",
+        "tintahijau.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "6316a2b7c41e1e5d",
-        "e62511405b1e7ec3"
+        "352c1b355bd4e271",
+        "2b96a70180de8871",
+        "6f47f4d90c9dc90d"
       ],
       "articles": [
         {
-          "title": "IPW Apresiasi Polri Bongkar Sindikat Judol dan Pinjol Ilegal - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnhETEZRNUJFRTEtVFdzejJMd0ltZ3M0THYxMHFmWFVIN0ptdkIxcEtoZlJtOU51NFJMNl9EdVNTTGlCMXE0YXJBQXZ3UHhSR3FFN0QxYktpb3dXdXVZVXU0VnBValAyN0lEb3ZxemRuMnduSHRDNkFEYVVMd2NCbzZjOTNjTDZTY19WSms0aExoSEJ1VGc0M2E2RVBIZUhmM0E?oc=5"
+          "title": "Viral Oknum Guru SD di Surabaya Pakai Data Puluhan Wali Murid untuk Pinjol hingga Rp 2 Miliar, Kini Pelaku Kabur - REQnews.com",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZ1BFWEJpNTNhNXdILXI0TEN0YmJ5UlViZ05vOEJPRkgzQnJCR25WVm00Q1ZKajdzUG5LYUZwR1RYMkY1YS0tb3ZLMkJvdlppNHN6bU5sRWtXbGxpMy04U201V0dZMmNHUExqSHRVYmxnbzVDUm1GNUdOc1FpT1daSTJOWFNHWEFQd2VFWXFXMWswM1pySjdHZlBSR1ppdVc1UDVZNWtSckZFZHFTUzVmVnVpSnZqZkt2UVEtaGFJNkhINkhBM1p1My1LQ0JSbmY4bnJZQzd2WWFuckd6a0NaR1M5RE5keEp5TDdYV3V3MG5BYWpT?oc=5"
         },
         {
-          "title": "Timeline Bareskrim Bongkar 5 Kasus Judol dan 1 Pinjol dalam 3 Bulan - detikNews",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFYa3JXSldhLVhudjBsaTQyQURZTGxrUy1jOHUwYzdadU5FQ29ydXBFV0RZQTZrZkJnczV0RjFma2tMa3BIUmtxUHUxRVBNWF9GNzJScjN5dENCdEgyTU5RVXo5dmtrT0plUUloQ3hWcE01cDJZZllaeWx5RTZZVU8xeEJuLVRtTTNyRlVKREpKaWlNNF8wdnRsdHFaNTlqTVowWmpPZ3g4Q03SAbABQVVfeXFMT0Z1TjNXSVh5OUFEOEQ2TDZFWnhFQWpldG1sajFlQ081MzRDbkl1U3hYaFUwbjQ4MnRWbXQ2X3cxakhTREVuREJKbDU4b0FUTThKS2JJNmptaWljbFlxV2VXQ2JOVHZtYWhaRHJkaHNKOTV5MGtYMUhkdHFNdGRiLXRmdzVMU2ozOEhudExaX21MZHV0Qkl4REgzNUNUQUI4QjlSMU85OHBweWxIT3R4Smo?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 2,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 15,
-        "negativeShare": 6.7,
-        "platforms": [
-          "youtube"
-        ]
-      }
-    },
-    {
-      "id": "llm-8514ae410085",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-      "headlineZh": "OJK披露催收涉嫌威胁问题",
-      "summaryZh": "OJK披露网贷催收中存在涉嫌威胁的指控，属监管机构介入调查的具体事项。",
-      "rationale": "监管机构披露并介入的具体事项",
-      "independentSourceCount": 1,
-      "domains": [
-        "beritasatu.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "e1e00c288b0783f5"
-      ],
-      "articles": [
+          "title": "Viral! Guru SD Diduga Gelapkan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - TINTAHIJAU.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOERMeS1ZQVpVN3kwU19ReEIwMmwwYV9jZ2xxUTEzUDhheEhSVFdRbXFFZHBxV0VULTBydWNXTGszX2JwaWdFMlpHM3FRazZCUDYtOTVsSUhBVWFLd08xbHNTNnZEVk01bnluMFRWWElxQktmSGlzNHVvalZVTUlXSklLWFU5ZHpIeVhZQWdmcVVYNlY2bm9TNk81Zy0xY3BaUTVhNEJ0Yngtc1R4QWxCN18ya3lPQ3d6TkNGWlJoUnB0Zw?oc=5"
+        },
         {
-          "title": "OJK Ungkap Dugaan Pengancaman dalam Penagihan Pinjol - BeritaSatu.com",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUmxnSDl1UkJBVXpkOUlYMlpwWUo4Vk5iT3pDQXVCYXN5ejZiVGtMQ05CMmFaTjFQS0JXaG5la1Mzd1V4akNkUUpmeHFzdHBtZUFrZ25vVDhFcW1xQmFBVGpqeWdUOGZEanhDZU4yTVBTTk1QaFZYVk5pbGNCajM5VElvTTItUVF4OUQ2WkJHTjcxRFBlV2VaNVlUZXNLc1E?oc=5"
+          "title": "Guru SD di Surabaya Diduga Gelapkan Data Wali Murid untuk Pinjol, Kerugian Rp2 Miliar | SAPA MALAM - Kompas.tv",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmcxTGtpallfcktrTVhTMlRaTWk1RjYzUUhwZENWWERyd1pDT085TnZzYmRiWnNNUmNRQndFbjN0S2hpRDBSdGw2Y3QwdDRhSldSWmg3UXBlN2tKb0NIS05YeURacUhBZmhBcWs4cHZ6OVZEczFtUldKTWlnT0lrU01xcmQtdzhKSDVFR1dRUk0zNUhVaUNxMms5X1BkbF9qR24wUTdkRUxubjdMTGdJZ3FKRXNvSHVNd0xHbC1nczlReExfUGpOa2RLdmVmd9IB0wFBVV95cUxOZ3ZBSzRUbm4yNkpsaVNiOTFtZV8zYmxaZ1g1ZWl1Y1NZOUF0SnNydjNCNEZocm56OEZ5RlljcE5SSHJ2TU82aWtlaldfWC1sT0JDbnphakRWRlV1d0FYRmxfeWZUQVdfbGNGdVlXczkteHozNHZCUG5Xdkk4aWtuNzNYUmMtU3NFQk1lMzZwNzlfdGwwNXQ1ak5iakNQVXZJNmdsVVhpM1NXRm5fTko2RTR0cHB2anJteHBLZlRaWHA5eE9McUhzNTFKRko4dl93aTU4?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 1,
+      "bodyBackedSourceCount": 3,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
+        "mentionCount": 20,
+        "negativeShare": 60.0,
         "platforms": [
           "youtube"
         ]
@@ -345,13 +182,13 @@
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "Sri Mulyani"
+        "Sri Mulyani",
+        "OJK"
       ],
       "headline": "[HOAKS] Sri Mulyani Sebut OJK Putihkan Pinjol - Tribratanews",
       "headlineZh": "辟谣：斯里穆利亚尼称OJK豁免网贷",
-      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将网贷债务一笔勾销的说法，属不实传闻澄清。",
-      "rationale": "官方辟谣不实传闻",
+      "summaryZh": "警方辟谣网传斯里穆利亚尼称OJK将豁免网贷债务的说法，属不实传闻。",
+      "rationale": "官方辟谣报道，须留痕",
       "independentSourceCount": 1,
       "domains": [
         "tribratanews.polri.go.id"
@@ -372,47 +209,13 @@
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
+        "mentionCount": 2,
+        "negativeShare": 50.0,
         "platforms": [
           "youtube"
         ]
       },
       "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-714c3ff7c5d9",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [],
-      "headline": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-      "headlineZh": "泗水教师涉网贷诈骗37人损失20亿",
-      "summaryZh": "泗水一名教师被指以网贷名义诈骗37名受害者，损失约20亿盾，属具体诈骗案件。",
-      "rationale": "具体诈骗案件，多人受害",
-      "independentSourceCount": 1,
-      "domains": [
-        "surabaya.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "b56087a59e3b51c4"
-      ],
-      "articles": [
-        {
-          "title": "“Lho, Pinjol to, Bu?” Kronologi Dugaan Penipuan Guru di Surabaya, 37 Korban Rugi Rp 2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPejB1R3I0SWpXVm91QXF3SVJ0blgxcEJoWHFqY0d3WlVZYVV5dDFXTUJVOFJDdnYweVhqc1FNeEF4b2FPLVNFWV82VjVrTlctbDloVG5fUGUyT2NwZG44WUt3NG90N3FjYjhpcUc2aWJsdkZCZklYb0Fwa1RQNG1wS1M2T0c1UDVFWW5XYy02T3F0QXBsRzlETlRjYjQ1dUZRT2RMLWp6Vkg1T0ljcVFHMlIzSmYzamw4MGVEcXQ2Yi1RSVlpY2xr?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
-        "platforms": []
-      }
     }
   ],
   "coverage": {
@@ -428,21 +231,21 @@
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 28,
-    "socialItemCount48h": 121
+    "articleCount48h": 12,
+    "socialItemCount48h": 92
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 476,
-    "classifiedCount": 138,
-    "irrelevantDropped": 102,
+    "inputCount": 499,
+    "classifiedCount": 168,
+    "irrelevantDropped": 72,
     "model": "deepseek-chat",
-    "fallbackCount": 236,
+    "fallbackCount": 259,
     "labelCounts": {
-      "NEG": 54,
-      "MIX": 48,
-      "POS": 36
+      "NEG": 84,
+      "MIX": 52,
+      "POS": 32
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
