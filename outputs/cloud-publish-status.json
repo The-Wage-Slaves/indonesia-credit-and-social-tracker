@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-27T07:48:14.463064+00:00",
+  "generatedAt": "2026-12-28T08:52:37.212402+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-27",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-28",
     "risk": true,
     "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **仓促立法/政策骤变｜雅加达Transjakarta公交票价自2027年1月2日起改为每3小时5000印尼盾，并实行与MRT整合票价**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**Pinjol/Pindar 舆情事件**\n\n**警方查处13个非法网贷平台57人涉案**\n印尼国家警察刑侦局查处13个非法网贷平台，将57人列为嫌疑人，并抓获3名中国籍人员。\n证据：1个独立来源，含原始来源。",
-      "**已折叠的低证据线索**\n另有 2 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
+      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜副总统任命前乡村部长Eko Putro Sandjojo为副总统府代理秘书长**\n严重度 0.55｜1个独立来源（antaranews.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜数百起针对Prabowo时期法律的违宪审查申请涌入宪法法院，被批立法草率**\n严重度 0.55｜1个独立来源（bbc.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜选举法案即将审议，DPR要求宪法法院停止追加裁决**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
+      "**已折叠的低证据线索**\n另有 3 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-27:high_pending:amber:success"
+    "decisionId": "daily:2026-12-28:normal:amber:success"
   },
   "feishu": "sent"
 }

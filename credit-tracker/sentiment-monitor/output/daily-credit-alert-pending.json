@@ -1,54 +1,51 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-27",
-  "level": "high_pending",
+  "date": "2026-12-28",
+  "level": "normal",
   "signals": {
-    "newsDailyVolumeRisk": 33.8,
-    "socialDailyVolumeRisk": 29.8,
-    "negativeSocialShare": 47.8,
+    "newsDailyVolumeRisk": 35.8,
+    "socialDailyVolumeRisk": 25.8,
+    "negativeSocialShare": 45.8,
     "negativeSocialPlatforms": [
+      "kaskus",
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=5; prior-7d median=21.0; robust z=-1.08",
-    "socialVolume": "today=15; prior-7d median=45.0; robust z=-1.35"
+    "newsVolume": "today=10; prior-7d median=17.0; robust z=-0.94",
+    "socialVolume": "today=10; prior-7d median=53.0; robust z=-1.61"
   },
   "verifiedRedEvents": [],
-  "highRiskPendingEvents": [
+  "highRiskPendingEvents": [],
+  "lowEvidenceLeads": [
     {
-      "id": "llm-110241e64188",
+      "id": "llm-5db2f995a23a",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
         "Bareskrim Polri"
       ],
-      "headline": "Bareskrim Polri Berhasil Amankan Tiga WNA Asal Cina Terkait Pinjol Ilegal - Tribratanews",
-      "headlineZh": "警方查处13个非法网贷平台57人涉案",
-      "summaryZh": "印尼国家警察刑侦局查处13个非法网贷平台，将57人列为嫌疑人，并抓获3名中国籍人员。",
-      "rationale": "警方立案查处非法网贷",
+      "headline": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
+      "headlineZh": "刑侦局查处威胁泄露客户数据的催收员",
+      "summaryZh": "Bareskrim对威胁散布借款人个人数据的网贷催收员采取执法行动，属警方介入的催收违规案。",
+      "rationale": "警方已采取执法行动",
       "independentSourceCount": 1,
       "domains": [
-        "tribratanews.polri.go.id"
+        "mediajustitia.com"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "993df58efe2e90db",
-        "0bf41987cd90d963"
+        "2acd89a217b4dfba"
       ],
       "articles": [
         {
-          "title": "Bareskrim Polri Berhasil Amankan Tiga WNA Asal Cina Terkait Pinjol Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGNoY083aEJKM2lyRngtX2pjazJkYjMwdXNDYklIUnphdDhRNUZPNEJmUkgtUU9MeUhqOHZHNzVGVXhvZXJfaXhHMm02U0p0eFBuT3pBdllsTW1ZWllWRDNQWnZBYlZWWV9GeS1UWXNaZU9hWFBmeE1pVEM0Ni1zOG45NzU1c3RNV0ZWQlo4SUhBSW9qSHI3THRzQ2RXV3p6bTlsTTFpYWhTMG15NDlqemJYVnc?oc=5"
-        },
-        {
-          "title": "Unloading 13 Illegal Online Loans (Pinjol), Indonesian National Police Set 57 People as Suspects - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGZBQVFkUHRNQ04xcTlaSncwRk03OUF3clhodXc3Q0xvdG5fTmdoQW12eFpWeHdNNS1EalFvWXczbjYybFRqMjV0Wk1qeV9SXy03c3VROTRyRXlDTTFuN2xZOUFUY0pudi1mdWJHZnVxQWEwOHZFSkF1bWg2WlJZcGV5OHhGR1I2eXloRlJILVhwVGE2VEJhLVFRb1FRVG9mS21oTW1oT2RTd3BsUURCSmhmbS1YQU5MYVM4a2R3dGRNS2VETmxpNi0yYm5sYjg?oc=5"
+          "title": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFBZdE1GdGozRE9EQkRvNjVmenJNb0xVRGxuX0lRUjAwSHU1cFlid0pnX3FtQ3VxcXcxUlJCaWRSczVjV18wS21UdGJYdFJSMkY5cjhVYmo0NXluZmJiRlRrTWlBeTdZNnZVclllamY5aE4zZ21FUmhGSmZ2X2owOWJCNjVRSVlsX2dsZTdaYjZKMERla3o3QTRqRV94U0FJMzh4S050MXNIQlUxalBn?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 1,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -58,72 +55,65 @@
         "negativeShare": 0.0,
         "platforms": []
       }
-    }
-  ],
-  "lowEvidenceLeads": [
+    },
     {
-      "id": "llm-e7c233aa929c",
+      "id": "llm-ca88f7f1757b",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "DPR",
-        "OJK"
+        "Polri",
+        "Kapolri"
       ],
-      "headline": "Bikin Rakyat Terjebak Utang Jumbo, DPR Dorong OJK Moratorium Izin Pinjol Baru - Inilah.com",
-      "headlineZh": "国会促OJK暂停发放新网贷牌照",
-      "summaryZh": "国会推动OJK对新网贷牌照实施暂停发放，属议员喊话，尚无OJK确认。",
-      "rationale": "议员公开喊话，未获确认",
+      "headline": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
+      "headlineZh": "警察总长表态禁止网贷恐吓催收",
+      "summaryZh": "警察总长公开表示网贷恐吓催收不可发生，属执法高层表态，影响局部。",
+      "rationale": "警方高层公开表态",
       "independentSourceCount": 1,
       "domains": [
-        "inilah.com"
+        "pusiknas.polri.go.id"
       ],
-      "hasPrimarySource": false,
+      "hasPrimarySource": true,
       "articleIds": [
-        "14bc06ba95a5d08d"
+        "4510b3d7327420e8"
       ],
       "articles": [
         {
-          "title": "Bikin Rakyat Terjebak Utang Jumbo, DPR Dorong OJK Moratorium Izin Pinjol Baru - Inilah.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkVQeFBMMWhqM3kyUWFJelZHRnluZFFDM0U2WC16VENzZ0JzMHFoX3pHLTM2ekRXNUVsaTNhSm9tOGpHOWd1Z0g3czVxd0k1QnVPeFB1SGNaVUpERWJYQWFycldnRnNSaVpBNWtlN1ZWUFY4YUtCU0Ztbm8tZ05ibFc5d29XeWNjVk5QZ3VvanZsZE02aDJQdFU0TmFYeHBl?oc=5"
+          "title": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUNxSjcwQTk1ek82dUlsZ0dOUVVpR05uZHMzQThSZTJIV09pNldycm9oQWhPZ0xYdUczcTE4M0F5cTYwT0FmVlJIcnhDWWJhOFVJejdpNzVKclQ4QWxWaG1weFhMNEFOa0RneUFXNlY3cVlFXzVDUmFNV0xZN1BMaS1Sa01saHUxWnRGTm0xQjdBaTlZYUJxTEZLdUN3NGM?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 100.0,
-        "platforms": [
-          "youtube"
-        ]
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
       }
     },
     {
-      "id": "llm-610649d93ecf",
-      "eventType": "regulatory_action",
+      "id": "llm-6b24b726d3a1",
+      "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
-      "entities": [
-        "DPR",
-        "Polri"
-      ],
-      "headline": "Utang Perdata, Teror Pidana: DPR Desak Polri Sikat Debt Collector Pinjol yang Mengintimidasi - Suara Lidik",
-      "headlineZh": "国会敦促警方打击恐吓型催收",
-      "summaryZh": "国会敦促警方打击以恐吓手段催收的网贷催收人员，属议员喊话。",
-      "rationale": "议员公开喊话，未获确认",
+      "entities": [],
+      "headline": "Guru Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol, Kriminolog Jelaskan Pihak yang Harus Bayar - Kompas.tv",
+      "headlineZh": "教师疑用数十家长数据办网贷",
+      "summaryZh": "一名教师被指利用数十名学生家长数据申请网贷，涉及个人信息滥用，尚无官方证实。",
+      "rationale": "具体涉嫌违规个案",
       "independentSourceCount": 1,
       "domains": [
-        "suaralidik.com"
+        "kompas.tv"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "d278e43141945bc2"
+        "386d812c657c3ab9"
       ],
       "articles": [
         {
-          "title": "Utang Perdata, Teror Pidana: DPR Desak Polri Sikat Debt Collector Pinjol yang Mengintimidasi - Suara Lidik",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGFDT0wwcWptNGJvZlE5amRlX0pkNEpxSlUySmpIVEJfcVBxMGtaNERUaU5pNUhXX1pueDdoejQtY0ZBcWlIZ2lrWEFmRWx0RFN4WFQxQlpHZEswT1VEMTBNVjgycHR6bF92RHdiZEsyZlpRaExyQmgyNEJEWFg2X2p1N1Q5MEVxbDFvV28wN29IV3E0Y0laV3dQY01xakxVZmVyTlF0YTVieFY5bXVkY1EwbGktdWh3YlE?oc=5"
+          "title": "Guru Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol, Kriminolog Jelaskan Pihak yang Harus Bayar - Kompas.tv",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbF9ELUliRXc5YUVqaVhIQldCOWUzeE9vOW93Sk5XODNqNHl1NU9zejQ0UDNxNmVTck1CSzc2SlItZE41MGNFTnBZZk10WFVnRFc4eDltRlQ3YkVGb2lqOVk2YlE3Ml9sZTJaeXhoMk9hZWdEMm1uMFk1LUZYbGlXRWxUMHpGUHlCN294NWxpMDhHaEdiNGZ1VFZNcEc1S2pOSFg2VlVicGVlR29fbDdQcVFaV1R2M0QwLVl3dzdSU0s2LXdtSTd5N1Ita19HN19mWDNZ0gHYAUFVX3lxTFB5OVkwMmZjd05Pbzg0UEM4WkI5Y3NqWWxvTF9WQ1c3NUtiSkphQzVvT0dvRDRDU09pOUc1clJ3Sm8xaUFVTEZfOURMRUJnaU44WXNJWEkwT2RZa1FqOUxoNVlxQWxlX2pUWjdLemRhZXRkd2xvLUFMaDlCUHlXd2U0cUVubFZ1T0dOX1RxcGxxZ2dVV29iUi1paW9sSW5WWEZXaDgtVDVidWZLMjJCYWdNdUN5NndSdmE3ZGFGWW4xLVVyZDUxclZ6Z3VRaWFIZVhxTUtUOEd2Vg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -131,12 +121,10 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
+        "platforms": []
       }
     }
   ],
@@ -144,47 +132,42 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 13,
+    "candidateCount": 19,
     "eventGroupCount": 3,
-    "rejectedNonEvents": 8,
+    "rejectedNonEvents": 9,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 13
+      "ok": 19
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-110241e64188",
+      "id": "llm-5db2f995a23a",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
         "Bareskrim Polri"
       ],
-      "headline": "Bareskrim Polri Berhasil Amankan Tiga WNA Asal Cina Terkait Pinjol Ilegal - Tribratanews",
-      "headlineZh": "警方查处13个非法网贷平台57人涉案",
-      "summaryZh": "印尼国家警察刑侦局查处13个非法网贷平台，将57人列为嫌疑人，并抓获3名中国籍人员。",
-      "rationale": "警方立案查处非法网贷",
+      "headline": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
+      "headlineZh": "刑侦局查处威胁泄露客户数据的催收员",
+      "summaryZh": "Bareskrim对威胁散布借款人个人数据的网贷催收员采取执法行动，属警方介入的催收违规案。",
+      "rationale": "警方已采取执法行动",
       "independentSourceCount": 1,
       "domains": [
-        "tribratanews.polri.go.id"
+        "mediajustitia.com"
       ],
-      "hasPrimarySource": true,
+      "hasPrimarySource": false,
       "articleIds": [
-        "993df58efe2e90db",
-        "0bf41987cd90d963"
+        "2acd89a217b4dfba"
       ],
       "articles": [
         {
-          "title": "Bareskrim Polri Berhasil Amankan Tiga WNA Asal Cina Terkait Pinjol Ilegal - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGNoY083aEJKM2lyRngtX2pjazJkYjMwdXNDYklIUnphdDhRNUZPNEJmUkgtUU9MeUhqOHZHNzVGVXhvZXJfaXhHMm02U0p0eFBuT3pBdllsTW1ZWllWRDNQWnZBYlZWWV9GeS1UWXNaZU9hWFBmeE1pVEM0Ni1zOG45NzU1c3RNV0ZWQlo4SUhBSW9qSHI3THRzQ2RXV3p6bTlsTTFpYWhTMG15NDlqemJYVnc?oc=5"
-        },
-        {
-          "title": "Unloading 13 Illegal Online Loans (Pinjol), Indonesian National Police Set 57 People as Suspects - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGZBQVFkUHRNQ04xcTlaSncwRk03OUF3clhodXc3Q0xvdG5fTmdoQW12eFpWeHdNNS1EalFvWXczbjYybFRqMjV0Wk1qeV9SXy03c3VROTRyRXlDTTFuN2xZOUFUY0pudi1mdWJHZnVxQWEwOHZFSkF1bWg2WlJZcGV5OHhGR1I2eXloRlJILVhwVGE2VEJhLVFRb1FRVG9mS21oTW1oT2RTd3BsUURCSmhmbS1YQU5MYVM4a2R3dGRNS2VETmxpNi0yYm5sYjg?oc=5"
+          "title": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFBZdE1GdGozRE9EQkRvNjVmenJNb0xVRGxuX0lRUjAwSHU1cFlid0pnX3FtQ3VxcXcxUlJCaWRSczVjV18wS21UdGJYdFJSMkY5cjhVYmo0NXluZmJiRlRrTWlBeTdZNnZVclllamY5aE4zZ21FUmhGSmZ2X2owOWJCNjVRSVlsX2dsZTdaYjZKMERla3o3QTRqRV94U0FJMzh4S050MXNIQlUxalBn?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 2,
+      "bodyBackedSourceCount": 1,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -196,68 +179,63 @@
       }
     },
     {
-      "id": "llm-e7c233aa929c",
+      "id": "llm-ca88f7f1757b",
       "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
-        "DPR",
-        "OJK"
+        "Polri",
+        "Kapolri"
       ],
-      "headline": "Bikin Rakyat Terjebak Utang Jumbo, DPR Dorong OJK Moratorium Izin Pinjol Baru - Inilah.com",
-      "headlineZh": "国会促OJK暂停发放新网贷牌照",
-      "summaryZh": "国会推动OJK对新网贷牌照实施暂停发放，属议员喊话，尚无OJK确认。",
-      "rationale": "议员公开喊话，未获确认",
+      "headline": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
+      "headlineZh": "警察总长表态禁止网贷恐吓催收",
+      "summaryZh": "警察总长公开表示网贷恐吓催收不可发生，属执法高层表态，影响局部。",
+      "rationale": "警方高层公开表态",
       "independentSourceCount": 1,
       "domains": [
-        "inilah.com"
+        "pusiknas.polri.go.id"
       ],
-      "hasPrimarySource": false,
+      "hasPrimarySource": true,
       "articleIds": [
-        "14bc06ba95a5d08d"
+        "4510b3d7327420e8"
       ],
       "articles": [
         {
-          "title": "Bikin Rakyat Terjebak Utang Jumbo, DPR Dorong OJK Moratorium Izin Pinjol Baru - Inilah.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkVQeFBMMWhqM3kyUWFJelZHRnluZFFDM0U2WC16VENzZ0JzMHFoX3pHLTM2ekRXNUVsaTNhSm9tOGpHOWd1Z0g3czVxd0k1QnVPeFB1SGNaVUpERWJYQWFycldnRnNSaVpBNWtlN1ZWUFY4YUtCU0Ztbm8tZ05ibFc5d29XeWNjVk5QZ3VvanZsZE02aDJQdFU0TmFYeHBl?oc=5"
+          "title": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUNxSjcwQTk1ek82dUlsZ0dOUVVpR05uZHMzQThSZTJIV09pNldycm9oQWhPZ0xYdUczcTE4M0F5cTYwT0FmVlJIcnhDWWJhOFVJejdpNzVKclQ4QWxWaG1weFhMNEFOa0RneUFXNlY3cVlFXzVDUmFNV0xZN1BMaS1Sa01saHUxWnRGTm0xQjdBaTlZYUJxTEZLdUN3NGM?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
+      "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 100.0,
-        "platforms": [
-          "youtube"
-        ]
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
       }
     },
     {
-      "id": "llm-610649d93ecf",
-      "eventType": "regulatory_action",
+      "id": "llm-6b24b726d3a1",
+      "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
-      "entities": [
-        "DPR",
-        "Polri"
-      ],
-      "headline": "Utang Perdata, Teror Pidana: DPR Desak Polri Sikat Debt Collector Pinjol yang Mengintimidasi - Suara Lidik",
-      "headlineZh": "国会敦促警方打击恐吓型催收",
-      "summaryZh": "国会敦促警方打击以恐吓手段催收的网贷催收人员，属议员喊话。",
-      "rationale": "议员公开喊话，未获确认",
+      "entities": [],
+      "headline": "Guru Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol, Kriminolog Jelaskan Pihak yang Harus Bayar - Kompas.tv",
+      "headlineZh": "教师疑用数十家长数据办网贷",
+      "summaryZh": "一名教师被指利用数十名学生家长数据申请网贷，涉及个人信息滥用，尚无官方证实。",
+      "rationale": "具体涉嫌违规个案",
       "independentSourceCount": 1,
       "domains": [
-        "suaralidik.com"
+        "kompas.tv"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "d278e43141945bc2"
+        "386d812c657c3ab9"
       ],
       "articles": [
         {
-          "title": "Utang Perdata, Teror Pidana: DPR Desak Polri Sikat Debt Collector Pinjol yang Mengintimidasi - Suara Lidik",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGFDT0wwcWptNGJvZlE5amRlX0pkNEpxSlUySmpIVEJfcVBxMGtaNERUaU5pNUhXX1pueDdoejQtY0ZBcWlIZ2lrWEFmRWx0RFN4WFQxQlpHZEswT1VEMTBNVjgycHR6bF92RHdiZEsyZlpRaExyQmgyNEJEWFg2X2p1N1Q5MEVxbDFvV28wN29IV3E0Y0laV3dQY01xakxVZmVyTlF0YTVieFY5bXVkY1EwbGktdWh3YlE?oc=5"
+          "title": "Guru Diduga Gunakan Data Puluhan Wali Murid untuk Pinjol, Kriminolog Jelaskan Pihak yang Harus Bayar - Kompas.tv",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbF9ELUliRXc5YUVqaVhIQldCOWUzeE9vOW93Sk5XODNqNHl1NU9zejQ0UDNxNmVTck1CSzc2SlItZE41MGNFTnBZZk10WFVnRFc4eDltRlQ3YkVGb2lqOVk2YlE3Ml9sZTJaeXhoMk9hZWdEMm1uMFk1LUZYbGlXRWxUMHpGUHlCN294NWxpMDhHaEdiNGZ1VFZNcEc1S2pOSFg2VlVicGVlR29fbDdQcVFaV1R2M0QwLVl3dzdSU0s2LXdtSTd5N1Ita19HN19mWDNZ0gHYAUFVX3lxTFB5OVkwMmZjd05Pbzg0UEM4WkI5Y3NqWWxvTF9WQ1c3NUtiSkphQzVvT0dvRDRDU09pOUc1clJ3Sm8xaUFVTEZfOURMRUJnaU44WXNJWEkwT2RZa1FqOUxoNVlxQWxlX2pUWjdLemRhZXRkd2xvLUFMaDlCUHlXd2U0cUVubFZ1T0dOX1RxcGxxZ2dVV29iUi1paW9sSW5WWEZXaDgtVDVidWZLMjJCYWdNdUN5NndSdmE3ZGFGWW4xLVVyZDUxclZ6Z3VRaWFIZVhxTUtUOEd2Vg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -265,12 +243,10 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
+        "platforms": []
       }
     }
   ],
@@ -279,28 +255,28 @@
       "google_news",
       "media_rss",
       "google_trends",
+      "kaskus",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "gdelt": "'timeline'",
-      "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
+      "gdelt": "HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 16,
-    "socialItemCount48h": 60
+    "articleCount48h": 22,
+    "socialItemCount48h": 46
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 500,
-    "classifiedCount": 159,
-    "irrelevantDropped": 81,
+    "inputCount": 492,
+    "classifiedCount": 181,
+    "irrelevantDropped": 59,
     "model": "deepseek-chat",
-    "fallbackCount": 260,
+    "fallbackCount": 252,
     "labelCounts": {
-      "NEG": 83,
-      "MIX": 55,
+      "NEG": 102,
+      "MIX": 58,
       "POS": 21
     }
   },
