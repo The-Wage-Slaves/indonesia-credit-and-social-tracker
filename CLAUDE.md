@@ -40,13 +40,13 @@ GitHub 私有仓 `The-Wage-Slaves/indonesia-credit-and-social-tracker`（仓库�
 
 - **① 国家宏观数据**：GDP(季度)/BI利率/CPI/USDIDR/失业率，2024年起月度序列（BPS/BI，含"待核"标注）。改 `macroKPI/gdpData/cpiData/rateData/fxData/unempData` 数组。
 - **② 信贷行业数据**：银行/多元金融/P2P 各品类月度贷款余额（总览/银行/MF/P2P/明细 5 子tab）。数据在 `rawData`（Rp Miliar，看板按 FX 折 USD）。源=BI SSKI Tabel17 + OJK PP9 + OJK LPBBTI + RDKB新闻稿(BNPL)。映射见 `PROJECT_BRIEF.md`。
-- **③ 竞对数据**：3.1 财务运营（`p2pRaw`，9家×4指标：放款/余额/累计借款人/活跃借款人）；3.2 APP量级（`app-metrics-{data,panel}.js`，点点数据估算的下载量/月活，两卡各带 公司/国家 切换，**口径注记必须保留**）。
+- **③ 竞对数据**：3.1 财务运营（`p2pRaw`，10家×4指标：放款/余额/累计借款人/活跃借款人）；3.2 APP量级（`app-metrics-{data,panel}.js`，点点数据估算的下载量/月活，两卡各带 公司/国家 切换，**口径注记必须保留**）。
 - **④ 舆情监测**：新闻＋社媒双引擎的线上信贷恐慌指数（周频、pending待审）；新闻密度/负面与社媒声量/负面独立计分，严重事件另设证据门。与稳定性指数的政治舆情是两回事。
 
 **暗门（页脚"✎ 数据管理"）**：手工录月度数据（存 localStorage）；P2P 待确认面板（scraper 产出 `p2p-pending.js` → 逐格核对/补录 → 写入生成新数据列上图，可撤销）；**一键改汇率**（8000–25000，全站 USD 图表即时重算）。永久固化=把 JSON 发给维护者写进 html 的 `rawData/p2pRaw`。
 
 **取数脚本**：
-- `p2p-scraper/scraper.mjs`（9家全自动）：AdaKami/Shopee(Lentera)/Kredifazz/Akulaku/KreditPintar/Easycash/Julo/AdaPundi(点Statistik tab) 走 Playwright 逐家定制提取器；**KrediOne 走官网 JSON 接口** `kredione.id/gateway/idn-om-agency/agency/officialWebsiteData/queryOfficialWebsiteData`。产出进暗门待确认。已移除 Modalku/Investree/Maucash/UangMe/Koinworks。
+- `p2p-scraper/scraper.mjs`（10家全自动）：AdaKami/Shopee(Lentera)/Kredifazz/Akulaku/KreditPintar/Easycash/Julo/AdaPundi(点Statistik tab) 走 Playwright 逐家定制提取器；**KrediOne 与 Findaya(GoPay Pinjam，2026-12-28 加入) 走官网 JSON 接口**（`kredione.id/gateway/.../queryOfficialWebsiteData`、`api-gateway.cashloans.findaya.co.id/public/gtf/tkb`；解析在 `api_sources.mjs`，有 `node --test` 测试）。Findaya 接口不带数据日期，活跃借款人按时点口径（官网未注明是否当年）。产出进暗门待确认。已移除 Modalku/Investree/Maucash/UangMe/Koinworks。
 - `update_credit.py`（月度）：BI Tabel_17.xls 固定URL直抓(SSKI 有~4月时滞)、OJK 旧页监控+新门户 `data.ojk.go.id/SJKPublic` 探测(屏蔽非印尼IP,待攻)、Shopee 快检。
 - **P2P 主表**：`D:\0 工作文档\02 交付件\100 印尼\10 竞品追踪\0- General\P2P DATA_20260618.xlsx`（用户维护，40期）——p2pRaw 曾据此整体重建。
 
@@ -134,7 +134,7 @@ credit-tracker/
   dashboard/credit-dashboard.html            ★信贷看板(单一真源) · rawData/p2pRaw/macroKPI/暗门/FxPanel
   dashboard/app-metrics-{data,panel}.js      APP量级数据+多实例图表组件
   dashboard/p2p-pending.js                   scraper产出的P2P待确认(暗门读)
-  p2p-scraper/scraper.mjs                    9家P2P抓取(8 Playwright + KrediOne API)
+  p2p-scraper/scraper.mjs                    10家P2P抓取(8 Playwright + KrediOne/Findaya API)
   update_credit.py                           月度取数(BI/OJK/Shopee)
   sentiment-monitor/credit_sentiment.py      周度新闻+社媒恐慌指数(pending待审)
   sentiment-monitor/credit_daily_alert.py    信贷日频告警(调下面的裁定层)
