@@ -14,6 +14,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { parseKrediOne, parseFindaya } from './api_sources.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const FX = 15000;
@@ -176,9 +177,15 @@ const PLAYERS = [
   { name: 'Easycash', url: 'https://easycash.id/about/us/company-team' },
   { name: 'Julo', url: 'https://www.julo.co.id/about' },
   { name: 'ADA Pundi', url: 'https://www.adapundi.com/about/achievements', clickText: 'Statistik', extraWait: 6000 },
-  // KrediOne(原360Kredi): 官网数字走JSON接口，直接调取（无需浏览器）。接口无outstanding字段(官网不披露)
+  // 以下走官网JSON接口，直接调取（无需浏览器）；解析函数在 api_sources.mjs（有测试）
+  // KrediOne(原360Kredi): 接口无outstanding字段(官网不披露)
   { name: 'KrediOne', url: 'https://www.kredione.id/',
-    api: 'https://www.kredione.id/gateway/idn-om-agency/agency/officialWebsiteData/queryOfficialWebsiteData' },
+    api: 'https://www.kredione.id/gateway/idn-om-agency/agency/officialWebsiteData/queryOfficialWebsiteData',
+    parse: parseKrediOne },
+  // Findaya(GoPay Pinjam): 2026-12-28 加入。官网首页「Lancar: xx%」悬浮框的数据源
+  { name: 'Findaya (GoPay Pinjam)', url: 'https://www.findaya.co.id/',
+    api: 'https://api-gateway.cashloans.findaya.co.id/public/gtf/tkb',
+    parse: parseFindaya },
 ];
 const MIN_SUCCESS = Math.ceil(PLAYERS.length * 0.6);
 
@@ -246,23 +253,18 @@ async function main() {
           'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126',
           Referer: p.url, Accept: 'application/json' } });
         if (!res.ok) throw new Error(`API HTTP ${res.status}`);
-        const j = (await res.json()).result || {};
-        const raw = {
-          disbCumul: j.fullLoanAmount ?? null, disbYTD: j.yearLoanAmount ?? null,
-          totalBorrowers: j.fullLoanNumber != null ? +j.fullLoanNumber : null,
-          activeBorrowersYTD: j.yearLoanNumber != null ? +j.yearLoanNumber : null,
-          dataDate: j.title || null,
-          note: '官网JSON接口；无outstanding披露；LoanNumber按借款人口径对齐(与Excel序列连续,判断)',
-        };
+        const raw = p.parse(await res.json());
         const parsed = {
           disbCumul_usd: usdBn(raw.disbCumul), disbYTD_usd: usdBn(raw.disbYTD),
-          outstanding_usd: null, totalBorrowers: raw.totalBorrowers, activeBorrowersYTD: raw.activeBorrowersYTD,
+          outstanding_usd: usdBn(raw.outstanding),
+          totalBorrowers: raw.totalBorrowers, activeBorrowersYTD: raw.activeBorrowersYTD,
         };
         const nOK = Object.values(parsed).filter((v) => v != null).length;
         if (nOK >= 2) okCount++;
         console.log(nOK >= 2 ? `✅ ${nOK}项(API)` : '✗ 0项', `(${raw.note.slice(0, 20)}…)`);
         results.push({ name: p.name, url: p.url, dataDate: raw.dataDate, parsed,
-                       tracker_last: matchTracker(last, p.name), note: raw.note });
+                       tracker_last: matchTracker(last, p.name), note: raw.note,
+                       ...(raw.quality ? { quality: raw.quality } : {}) });
       } catch (e) {
         console.log(`❌ API失败 ${e.message.slice(0, 40)}`);
         results.push({ name: p.name, url: p.url, error: 'API: ' + e.message });
