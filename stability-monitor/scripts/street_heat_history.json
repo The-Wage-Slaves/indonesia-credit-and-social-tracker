@@ -1766,5 +1766,91 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "version": 3,
+    "heat": 30.0,
+    "suggested_score": 67,
+    "opposition": {
+      "status": "ok",
+      "rate": 41.8,
+      "detail": "250条中政治条目194条(浓度78%)，反对81/中性88/支持25 → 总反对率 41.8%（分侧: 民间YouTube 55% · 论坛Kaskus 20% · 媒体RSS 11%）"
+    },
+    "sources": {
+      "trends": {
+        "status": "ok",
+        "heat": 34.7,
+        "raw": {
+          "ratio_street": 0.4197416974169742,
+          "ratio_anger": 0.9687059125304606,
+          "per_kw": {
+            "demo hari ini": 1,
+            "demonstrasi": 1,
+            "unjuk rasa": 1,
+            "BBM naik": 2,
+            "aksi massa": 0,
+            "korupsi": 36,
+            "kejaksaan": 27,
+            "Indonesia gelap": 1,
+            "turunkan presiden": 0,
+            "krisis": 19
+          }
+        }
+      },
+      "kaskus": {
+        "status": "ok",
+        "heat": 14.4,
+        "raw": {
+          "n_threads": 25,
+          "n_hits": 2,
+          "share": 7.189373355759693,
+          "examples": [
+            "Bapak Aing KDM! Buntut Bonceng Emak-emak Nggak Pake Helm, Minta Ditilang Polisi",
+            "Polri Sebut Kematian Steven Stefanus Akibat Bunuh Diri"
+          ]
+        }
+      },
+      "youtube": {
+        "status": "ok",
+        "heat": 47.5,
+        "raw": {
+          "n_searched": 149,
+          "n_big": 19
+        }
+      },
+      "gdelt_vol": {
+        "status": "ok",
+        "heat": 51.6,
+        "raw": {
+          "avg7": 0.006442857142857143,
+          "baseline": 0.006247826086956522,
+          "ratio": 1.0312158266229248
+        }
+      },
+      "gdelt_tone": {
+        "status": "ok",
+        "heat": 50.4,
+        "raw": {
+          "avg_tone7": -3.0359285714285713
+        }
+      },
+      "rss": {
+        "status": "ok",
+        "heat": 4.5,
+        "raw": {
+          "total": 442,
+          "matched": 2,
+          "share": 0.4524886877828055,
+          "examples": [
+            "[CNN Indonesia Nasional] MUI soal LDII Protes Dicap Sesat: Kami Nilai Faktual, Bukan Masa Lalu",
+            "[CNN Indonesia Nasional] PN Surabaya Perketat Keamanan Sidang Silva Buntut Ricuh Hotman dan Ormas"
+          ],
+          "dead_feeds": [
+            "Fintech News Singapore"
+          ]
+        }
+      }
+    }
   }
 ]
