@@ -1,5 +1,5 @@
 const P2P_PENDING = {
-  "date": "2026-12-22",
+  "date": "2026-12-29",
   "players": [
     {
       "name": "AdaKami",
@@ -12,12 +12,12 @@ const P2P_PENDING = {
     },
     {
       "name": "Lentera Dana (Shopee Loan)",
-      "dataDate": "21 Desember 2026",
+      "dataDate": "28 Desember 2026",
       "note": null,
-      "disb": 7.283,
+      "disb": 7.432,
       "out": null,
-      "tot": 20012890,
-      "act": 9905076
+      "tot": 20129586,
+      "act": 10044162
     },
     {
       "name": "Kredifazz",
@@ -34,7 +34,7 @@ const P2P_PENDING = {
       "note": "官网仅披露累计口径(无YTD/outstanding)",
       "disb": null,
       "out": null,
-      "tot": 25997120,
+      "tot": 26005228,
       "act": null
     },
     {
@@ -81,6 +81,15 @@ const P2P_PENDING = {
       "out": null,
       "tot": 2601986,
       "act": 813511
+    },
+    {
+      "name": "Findaya (GoPay Pinjam)",
+      "dataDate": null,
+      "note": "官网首页悬浮框(接口 public/gtf/tkb，不带数据日期)；活跃借款人为时点口径，官网未注明是否当年(判断)",
+      "disb": 1.684,
+      "out": 0.441,
+      "tot": 9528520,
+      "act": 1360485
     }
   ]
 };

@@ -1,7 +1,7 @@
 window.MACRO_PENDING = {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-29",
   "reviewRequired": true,
   "methodology": {
     "cadence": "monthly",
@@ -42,28 +42,6 @@ window.MACRO_PENDING = {
     }
   },
   "observations": {
-    "bi_rate": {
-      "indicator": "bi_rate",
-      "label": "BI 基准利率",
-      "period": "2026.12",
-      "value": 6.25,
-      "unit": "%",
-      "source": "Bank Indonesia",
-      "source_url": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx",
-      "released": "2026-12-16",
-      "note": "当月最新一次 BI 决议值；正式序列按月末生效值确认。"
-    },
-    "usd_idr": {
-      "indicator": "usd_idr",
-      "label": "USD/IDR（JISDOR）",
-      "period": "2026.12",
-      "value": 18440.0,
-      "unit": "IDR/USD",
-      "source": "Bank Indonesia JISDOR",
-      "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-      "released": "2026-12-22",
-      "note": "2026-12-22 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
-    },
     "cpi": {
       "indicator": "cpi",
       "label": "CPI 通胀",
@@ -71,7 +49,7 @@ window.MACRO_PENDING = {
       "value": 3.01,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADh8-5xIbUALD7sEcsjo4w1-Af61m8f3CzH3F8oKdqlMKg9gCiFMA6OULEkLERSa_FADdEBs4xdRp9wRH8HlCinzw5e6XX6gs1ZdpTwDYhHrbvwG_XfTBFxG1yPaJnJFF0iQNfw0jPjq3sBDk3Gcj2zKFGQ5ZySQpEWA1rPndQ05nZQSPe3iiP6q0UDHejsqYsUIrxxmdjDjAIpIT6xC-_B8JmipkDxZSy1WX38dYn15KBG8z6p1lR_j4Y3PDMtLICiSmkwJB7GhAqw2e0lrQcy0PD1QUwOm-QBg",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADHpZrUtxd0ovAQ-MyhCpvTbtsUq63OOV1FFZcyeEE2nF-0X3JhStiBUZARai6JMkaUVlWsXg2ZdDKV7cYIDIZzwjr1Wq6QR0HkbHbgHMG69Xd4u32tNxXhOm71DtDNwBubaTwZNYooZKJpF4bWD2U8WEzrNYj03nWzu7JcHdYbcsoFQiuVyJ5Maoet_MHliAH8oiQup0p7FDNyW1otirRM91rwu4LCoq4QQkjkYdi30mBVfIhDoKyrMpc1ekgNcBkdMuOEOw-C3VvdJKhEtUmU5tBh9AokPeY_w",
       "released": "2026-12-01",
       "note": "全国 CPI 同比（year-on-year）。"
     },
@@ -82,7 +60,7 @@ window.MACRO_PENDING = {
       "value": 5.47,
       "unit": "% YoY",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQAD7xeNlf4J27ZEWWA_Kgi-cBgltWVB3rhB-VTc8CI6KglvDX7tx06MumuDHwLHMQABoKaw-hqWNsFDP7L5djuO_QAFqtQV4a9-6oX8D5wGHLzpEAIKzq0dvgzQVVY9zN-751faHRUzRXx3sRCDsv3Ciw3rlZxNI2waaPpNQM10Je7lDhJSAjESE103x2Ms1-VNByXzy3BYrbrhv4AEKYfyitt5A7tUIjRqIhtm_PDGrb15wSegXkM-ylsOIBbQ1DpO0U4i5SESflc",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADaVfbGocnSejIx5ufZz_Em71R0iTpI-5opKbKYQxFBkcUU9AZPuONT0JAsQge6t3DHaxojj3VWN4Giuc5tJ_knUqWFGRJMJPK6fmDQ5sP2vDaKhJizumhuocyo8x-rxr_ubkw3pkJz7sIjrysUluXc-yLsa9TYop4uwyLC_iWznl4F6rWMYXrhJqg0DFJ9ljh29Jm7naSiQqNVBH23uZEWhQp25e8nMnFaRMM20WXJ7LLDnpZ4HzG2gI83xGim0KmUYwO1I3oFKA",
       "released": "2026-11-05",
       "note": "全国实际 GDP 同比增速。"
     },
@@ -93,52 +71,12 @@ window.MACRO_PENDING = {
       "value": 4.75,
       "unit": "%",
       "source": "BPS",
-      "source_url": "https://webapi.bps.go.id/download.php?f=AQADTNVaxj5KHS6PBoQUfZKYciVCPoC_ZfOXoqx5RltNnMXK7XzZzqK2V3MmvP9oJFM7kw5-iSlm1k2Rw3mP3gMeHXke13ceIiBG9FCY8jRdwInbR00sMrZjbVqLEZxIq-zNRusxVB7xJEtzROAQlNa29wSHgRDMGhFPRC2WfgcealLzBydcgRP10UbB4E-3Z6BQE1kuwUM8GoyOywLo7NxNEcZv3wKOU_URFyDfrdgPQrlCKXm3F1U7jh-XWjkfv5oYCrfPNZym8uQe_bkBWTna5tw",
+      "source_url": "https://webapi.bps.go.id/download.php?f=AQADPPNb9HLDZztvzb6GeSwsuIqxOV79REnCFAMiZ_rBhYwxtp886CAUui-QtFFX3LzdkAc4XhLoIK2fbCx24YIu9bas5IpLe3wGRlI-NbpqsPJUg2q3SD9DhnGyG4ejsYHm4yZhMKSuhm8nM5GAM03dfB4STviZaYndU5-ZjVpECNLRnO6ZOB1gWd6RmRLCzCb6id-XFZ5_D-0n41uNZZMTCqdm1TWEBiNHjFZqVe1EmRAMdWvzPrtv1GxgEtFLyJmDTnj_dsppFKUEk2gGhAkKTzE",
       "released": "2026-11-05",
       "note": "Sakernas 全国公开失业率。"
     }
   },
   "changes": [
-    {
-      "indicator": "bi_rate",
-      "label": "BI 基准利率",
-      "confirmed": {
-        "period": "26.11",
-        "value": 6.0
-      },
-      "candidate": {
-        "indicator": "bi_rate",
-        "label": "BI 基准利率",
-        "period": "2026.12",
-        "value": 6.25,
-        "unit": "%",
-        "source": "Bank Indonesia",
-        "source_url": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx",
-        "released": "2026-12-16",
-        "note": "当月最新一次 BI 决议值；正式序列按月末生效值确认。"
-      },
-      "reason": "new_period"
-    },
-    {
-      "indicator": "usd_idr",
-      "label": "USD/IDR（JISDOR）",
-      "confirmed": {
-        "period": "26.10",
-        "value": 18138.0
-      },
-      "candidate": {
-        "indicator": "usd_idr",
-        "label": "USD/IDR（JISDOR）",
-        "period": "2026.12",
-        "value": 18440.0,
-        "unit": "IDR/USD",
-        "source": "Bank Indonesia JISDOR",
-        "source_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
-        "released": "2026-12-22",
-        "note": "2026-12-22 最近工作日官方 JISDOR；供宏观板块使用，不改变信贷行业固定 FX=15,000 口径。"
-      },
-      "reason": "new_period"
-    },
     {
       "indicator": "cpi",
       "label": "CPI 通胀",
@@ -153,7 +91,7 @@ window.MACRO_PENDING = {
         "value": 3.01,
         "unit": "% YoY",
         "source": "BPS",
-        "source_url": "https://webapi.bps.go.id/download.php?f=AQADh8-5xIbUALD7sEcsjo4w1-Af61m8f3CzH3F8oKdqlMKg9gCiFMA6OULEkLERSa_FADdEBs4xdRp9wRH8HlCinzw5e6XX6gs1ZdpTwDYhHrbvwG_XfTBFxG1yPaJnJFF0iQNfw0jPjq3sBDk3Gcj2zKFGQ5ZySQpEWA1rPndQ05nZQSPe3iiP6q0UDHejsqYsUIrxxmdjDjAIpIT6xC-_B8JmipkDxZSy1WX38dYn15KBG8z6p1lR_j4Y3PDMtLICiSmkwJB7GhAqw2e0lrQcy0PD1QUwOm-QBg",
+        "source_url": "https://webapi.bps.go.id/download.php?f=AQADHpZrUtxd0ovAQ-MyhCpvTbtsUq63OOV1FFZcyeEE2nF-0X3JhStiBUZARai6JMkaUVlWsXg2ZdDKV7cYIDIZzwjr1Wq6QR0HkbHbgHMG69Xd4u32tNxXhOm71DtDNwBubaTwZNYooZKJpF4bWD2U8WEzrNYj03nWzu7JcHdYbcsoFQiuVyJ5Maoet_MHliAH8oiQup0p7FDNyW1otirRM91rwu4LCoq4QQkjkYdi30mBVfIhDoKyrMpc1ekgNcBkdMuOEOw-C3VvdJKhEtUmU5tBh9AokPeY_w",
         "released": "2026-12-01",
         "note": "全国 CPI 同比（year-on-year）。"
       },
@@ -162,12 +100,12 @@ window.MACRO_PENDING = {
   ],
   "sourceHealth": {
     "Bank Indonesia policy rate": {
-      "status": "ok",
-      "detail": "official source parsed"
+      "status": "failed",
+      "detail": "Bank Indonesia policy-rate table was not recognized"
     },
     "Bank Indonesia JISDOR": {
-      "status": "ok",
-      "detail": "official source parsed"
+      "status": "failed",
+      "detail": "Bank Indonesia JISDOR table was not recognized"
     },
     "BPS WebAPI": {
       "status": "ok",
