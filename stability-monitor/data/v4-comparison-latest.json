@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "status": "review-only-shadow",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-29",
   "official": {
     "methodology": "V3",
-    "composite": 43.6,
+    "composite": 43.8,
     "displayScore": 44,
     "pillarWeights": {
       "fiscal": 0.2,
@@ -16,14 +16,14 @@
     "scores": {
       "fiscal": 48.0,
       "currency": 47.0,
-      "institutions": 34.0,
+      "institutions": 35.0,
       "social": 55.0,
       "coercive": 34.0
     }
   },
   "reweightedBaseline": {
     "methodology": "V3 scores with proposed V4 pillar weights",
-    "composite": 46.0,
+    "composite": 46.2,
     "pillarWeights": {
       "fiscal": 0.25,
       "currency": 0.25,
@@ -34,8 +34,8 @@
   },
   "shadow": {
     "methodology": "V4",
-    "composite": 46.1,
-    "delta": 0.1,
+    "composite": 46.2,
+    "delta": 0.0,
     "pillarWeights": {
       "fiscal": 0.25,
       "currency": 0.25,
@@ -46,10 +46,10 @@
     "publicationStatus": "provisional-shadow"
   },
   "measurement": {
-    "confidence": 0.547,
+    "confidence": 0.543,
     "label": "evidence quality index; not a probability of correctness",
     "availabilityQuality": 0.741,
-    "freshnessQuality": 0.622,
+    "freshnessQuality": 0.613,
     "sourceDirectness": 0.759,
     "rawTraceabilityWeight": 0.688,
     "lowConfidenceWeight": 0.17,
@@ -111,9 +111,9 @@
       "coverage": 1.0,
       "missingWeight": 0.0,
       "lowConfidenceWeight": 0.1,
-      "measurementConfidence": 0.599,
+      "measurementConfidence": 0.592,
       "availabilityQuality": 0.815,
-      "freshnessQuality": 0.615,
+      "freshnessQuality": 0.598,
       "sourceDirectness": 0.79,
       "rawTraceabilityWeight": 0.9,
       "nonOrdinalPlannedWeight": 0.9,
@@ -137,8 +137,8 @@
           ],
           "evidenceClass": "statistical",
           "availability": "medium",
-          "evidenceQuality": 0.371,
-          "freshnessQuality": 0.392,
+          "evidenceQuality": 0.358,
+          "freshnessQuality": 0.363,
           "sourceDirectness": 0.65,
           "observationIds": [
             "fiscal_public_finance_2026q1"
@@ -191,8 +191,8 @@
           ],
           "evidenceClass": "statistical",
           "availability": "medium",
-          "evidenceQuality": 0.357,
-          "freshnessQuality": 0.361,
+          "evidenceQuality": 0.34,
+          "freshnessQuality": 0.322,
           "sourceDirectness": 0.65,
           "observationIds": [
             "funding_mismatch_2026_05"
@@ -244,8 +244,8 @@
       "id": "currency",
       "label": "货币与市场信心",
       "v3Score": 47.0,
-      "v4ShadowScore": 45.9,
-      "delta": -1.1,
+      "v4ShadowScore": 46.3,
+      "delta": -0.7,
       "coverage": 0.85,
       "missingWeight": 0.15,
       "lowConfidenceWeight": 0.0,
@@ -293,7 +293,7 @@
           "scoreInputs": [
             {
               "metric": "IDR_vs_Asian5_deviation_from_250d_mean",
-              "value": "+3.6 percent (cutoff 2026-12-21)",
+              "value": "+3.7 percent (cutoff 2026-12-28)",
               "unit": "percent",
               "transform": "clamp(55 - 5 x deviation, 5, 75)",
               "score": 37,
@@ -306,7 +306,7 @@
           "freshnessQuality": 1.0,
           "sourceDirectness": 1.0,
           "observationIds": [
-            "fx_idr_2026_12_22"
+            "fx_idr_2026_12_29"
           ],
           "basis": "使用同日汇率读数，未来改为自身历史分位与波动率；不重复计入外储。",
           "missingReason": null
@@ -331,15 +331,15 @@
           "id": "market_access",
           "label": "资本流动与市场准入",
           "weight": 0.25,
-          "score": 39.5,
+          "score": 41.0,
           "scoreMethod": "evidence_weighted",
           "scoreInputs": [
             {
               "metric": "local_assets_and_market_access_composite",
-              "value": "MSCI Indonesia / MSCI EM -16.3 percent vs 250-day mean; sovereign pricing carried at 40",
+              "value": "MSCI Indonesia / MSCI EM -13.5 percent vs 250-day mean; sovereign pricing carried at 40",
               "unit": "mixed market measures",
               "transform": "migration_anchor_pending_same-window_flow_and_spread_series",
-              "score": 39.5,
+              "score": 41,
               "weight": 1
             }
           ],
@@ -349,7 +349,7 @@
           "freshnessQuality": 1.0,
           "sourceDirectness": 0.65,
           "observationIds": [
-            "market_access_2026_12_22"
+            "market_access_2026_12_29"
           ],
           "basis": "V3股市/外资流向与主权风险定价的迁移均值；外储不进入本项。",
           "missingReason": null
@@ -359,15 +359,15 @@
     {
       "id": "institutions",
       "label": "制度与政策可预见性",
-      "v3Score": 34.0,
+      "v3Score": 35.0,
       "v4ShadowScore": 36.9,
-      "delta": 2.9,
+      "delta": 1.9,
       "coverage": 1.0,
       "missingWeight": 0.0,
       "lowConfidenceWeight": 0.1,
-      "measurementConfidence": 0.421,
+      "measurementConfidence": 0.419,
       "availabilityQuality": 0.715,
-      "freshnessQuality": 0.457,
+      "freshnessQuality": 0.447,
       "sourceDirectness": 0.79,
       "rawTraceabilityWeight": 0.25,
       "nonOrdinalPlannedWeight": 0.9,
@@ -463,8 +463,8 @@
           "scoreInputs": [],
           "evidenceClass": "ordinal",
           "availability": "low",
-          "evidenceQuality": 0.242,
-          "freshnessQuality": 0.443,
+          "evidenceQuality": 0.218,
+          "freshnessQuality": 0.343,
           "sourceDirectness": 0.85,
           "observationIds": [
             "elite_continuity_2026_10"
@@ -478,8 +478,8 @@
       "id": "social",
       "label": "社会与街头",
       "v3Score": 55.0,
-      "v4ShadowScore": 49.5,
-      "delta": -5.5,
+      "v4ShadowScore": 49.2,
+      "delta": -5.8,
       "coverage": 1.0,
       "missingWeight": 0.0,
       "lowConfidenceWeight": 0.4,
@@ -549,15 +549,15 @@
           "id": "online_grievance",
           "label": "线上不满与议题关注",
           "weight": 0.25,
-          "score": 57.0,
+          "score": 56.0,
           "scoreMethod": "evidence_weighted",
           "scoreInputs": [
             {
               "metric": "street_heat_and_opposition_proxy",
-              "value": "heat 28.7; opposition 49.5 percent",
+              "value": "heat 30.0; opposition 41.8 percent",
               "unit": "crawler composite",
               "transform": "60pct_heat_score_plus_40pct_opposition_score",
-              "score": 57,
+              "score": 56,
               "weight": 1
             }
           ],
@@ -567,7 +567,7 @@
           "freshnessQuality": 1.0,
           "sourceDirectness": 0.7,
           "observationIds": [
-            "online_grievance_2026_12_22"
+            "online_grievance_2026_12_29"
           ],
           "basis": "2026-08-11云端实采：热度稳定分65、反对率分55，60/40合成61；覆盖缺口与crawler低置信标签保留。",
           "missingReason": null
@@ -601,9 +601,9 @@
       "coverage": 1.0,
       "missingWeight": 0.0,
       "lowConfidenceWeight": 0.3,
-      "measurementConfidence": 0.333,
+      "measurementConfidence": 0.319,
       "availabilityQuality": 0.645,
-      "freshnessQuality": 0.308,
+      "freshnessQuality": 0.278,
       "sourceDirectness": 0.79,
       "rawTraceabilityWeight": 0.0,
       "nonOrdinalPlannedWeight": 0.7,
@@ -636,8 +636,8 @@
           "scoreInputs": [],
           "evidenceClass": "event_count",
           "availability": "medium",
-          "evidenceQuality": 0.454,
-          "freshnessQuality": 0.443,
+          "evidenceQuality": 0.409,
+          "freshnessQuality": 0.343,
           "sourceDirectness": 0.85,
           "observationIds": [
             "military_role_boundary_2026_10"
@@ -684,7 +684,7 @@
       ]
     }
   ],
-  "evidenceFile": "evidence/2026-12-22.json",
+  "evidenceFile": "evidence/2026-12-29.json",
   "caveats": [
     "V3 remains the official production methodology; V4 is a same-date shadow comparison only.",
     "The V4 methodology delta compares V4 with the same V3 pillar scores under the proposed V4 pillar weights; the official equal-weight V3 composite is shown separately.",
