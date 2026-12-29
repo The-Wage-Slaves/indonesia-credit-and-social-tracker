@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-28T08:52:37.212402+00:00",
+  "generatedAt": "2026-12-29T08:52:37.518999+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-28",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-29",
     "risk": true,
     "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
       "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜副总统任命前乡村部长Eko Putro Sandjojo为副总统府代理秘书长**\n严重度 0.55｜1个独立来源（antaranews.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜数百起针对Prabowo时期法律的违宪审查申请涌入宪法法院，被批立法草率**\n严重度 0.55｜1个独立来源（bbc.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜选举法案即将审议，DPR要求宪法法院停止追加裁决**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**已折叠的低证据线索**\n另有 3 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜国家警察总长苏尤迪大规模调整警界高层，包括撤换警察学院院长等要职**\n严重度 0.55｜2个独立来源（cnnindonesia.com、liputan6.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜选举法修订草案拟重新调整选举委员会（KPU）委员构成**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **市场失序(汇股债)｜印尼盾持续走弱至约18,480/美元，IHSG跌至5,173点**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🟠 **表外/或有负债扩张｜财政部长允许将国家没收资产用作国企资本，并统一Danantara与政府财务报告**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：fiscal",
+      "**已辟谣、已降级**\n辟谣：所谓OJK删除网贷债务链接；辟谣：OJK对网贷违约客户豁免债务。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
+      "**已折叠的低证据线索**\n另有 4 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-28:normal:amber:success"
+    "decisionId": "daily:2026-12-29:normal:amber:success"
   },
   "feishu": "sent"
 }
