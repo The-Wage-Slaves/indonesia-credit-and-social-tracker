@@ -1,71 +1,50 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "level": "normal",
   "signals": {
-    "newsDailyVolumeRisk": 34.8,
-    "socialDailyVolumeRisk": 20.3,
-    "negativeSocialShare": 18.5,
+    "newsDailyVolumeRisk": 37.9,
+    "socialDailyVolumeRisk": 15.6,
+    "negativeSocialShare": 10.4,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=10; prior-7d median=19.0; robust z=-1.01",
-    "socialVolume": "today=4; prior-7d median=48.0; robust z=-1.98"
+    "newsVolume": "today=11; prior-7d median=17.0; robust z=-0.81",
+    "socialVolume": "today=15; prior-7d median=49.0; robust z=-2.29"
   },
   "verifiedRedEvents": [],
   "highRiskPendingEvents": [],
   "lowEvidenceLeads": [
     {
-      "id": "llm-e8bc5aeeb163",
-      "eventType": "regulatory_action",
+      "id": "llm-5cdfab7b8cec",
+      "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "DPR",
-        "Mafirion",
-        "PKB"
+        "小学教师"
       ],
-      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-      "headlineZh": "议员Mafirion要求OJK停运全部网贷",
-      "summaryZh": "议员Mafirion及PKB派系公开要求OJK停止全部网贷运营、否则永久关停，属议员喊话，总统府未确认。",
-      "rationale": "议员公开要求关停网贷",
-      "independentSourceCount": 4,
+      "headline": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
+      "headlineZh": "小学教师骗家长20亿用于网贷",
+      "summaryZh": "一名小学教师以拆东墙补西墙方式骗取家长约20亿盾用于网贷，属具体涉刑个案。",
+      "rationale": "具体涉刑个案，值得留痕",
+      "independentSourceCount": 1,
       "domains": [
-        "elshinta.com",
-        "fraksipkb.com",
-        "kedaipena.com",
-        "rentak.id"
+        "merdeka.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "fd752a8c058b5d1a",
-        "907de475d466ac62",
-        "857c8a004d3bb016",
-        "48688e6d60a1197f"
+        "513456ee0988ad61"
       ],
       "articles": [
         {
-          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
-        },
-        {
-          "title": "Legislator desak OJK hentikan operasional pinjol, ancam tutup permanen - Elshinta",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGVRSHU1SWlvUGxFY3ZSLTJtbzhJbHFqRGRzaXN2ZjBjVlBPR2RGZnF6SmhGQjhJUGVpT1hBSUdrSkxHV1VmUlZzZXBrWE42TUgyMnFZd3V3alU1NV9EVE5DNnJReXBKcUVERTh0WXpnMTRGNmlDS1NTVW1MN29WZldmMlI1bnVCMldHQkZxZ2hySEhrTjhyZGF2YUhwYk94V2k2aEtobkpSNDFvSF9jYWE4ZmlYV1E?oc=5"
-        },
-        {
-          "title": "Mafirion: Hentikan Seluruh Operasional Pinjol, Jika Menyengsarakan Rakyat Tutup Permanen! - FPKB DPR RI",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUJfaHBfY1BFQV8xQklybWZZblNqT2lOdXhGLTVrbkp2VUZITWlNWUdLOTU5UDBVcTh6N016TVYwRlhpV1hlVFphUjlJbm9yVk9WeGRHLWdsOHFoMEZaaDhfR215TElwUDhiT2NETTlNSWk3U0xLdjBBSlUxazZMUjdseW1HdXNadkFOUEdTZmRUaUpGUUY5WUNVcWlpdXBDanlRTjVWMTlNaHRqSENNY0ZQQk80RjR2SW00U254Z3Z3Zw?oc=5"
-        },
-        {
-          "title": "Tutup Permanen Seluruh Operasional Pinjol Bila Hanya Sengsarakan Rakyat - Kedai Pena",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3ZrM0RWNjFDdmpaNDh2S01uVlFnZ1lFc2ZERWh0Z3NDbmp0LWczOHo1S2VFUTFCZEt3TDZkTWc3N0VjMlpsNm11b2JnNldJOHcxTEUyMDB4TFFHWjE5UDdETzBJTkdKY2JSTWh5NEVXQmFlbVhUZ2xDZFFZd0daOGY2S1JjQ290UTMwX0NpN2lweVpEYU1LNGlOemF3bTA?oc=5"
+          "title": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODU5YlRTSWlNR3pZRlBKd01uSW9zSGpzNEV1NHByM1U3Z0JzOHZGeVlaUllDdUhGbzJGZE5LWWhKMklRa0M5bHk3OVNyWUJSYmptT1Z4OFczNG9XZFllTWtCQS1NeEhQeWdWYTdTa01KNVVEMlM0TkFpWlZGZDZiR24xbWhSYU9nblhEZmtEQU9pY3hRNzhxcmxCNU0zS3ZfSUpuMmZFaU5fckE0NTRBS0VMR29aVldSZVVV?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 4,
+      "bodyBackedSourceCount": 1,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
@@ -77,162 +56,50 @@
       }
     },
     {
-      "id": "llm-5db2f995a23a",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
-      "headlineZh": "刑侦局查处威胁散布客户数据的催收",
-      "summaryZh": "Bareskrim警方对威胁散布借款人个人数据的网贷催收人员采取行动，属警方介入的催收违规案。",
-      "rationale": "警方对催收违规采取行动",
+      "id": "llm-5a9387241280",
+      "eventType": "credit_quality_stress",
+      "severity": 0.55,
+      "entities": [],
+      "headline": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
+      "headlineZh": "Pindar债务达106万亿坏账上升",
+      "summaryZh": "报道称Pindar未偿债务达106万亿盾且不良贷款上升，反映资产质量承压。",
+      "rationale": "资产质量数据，值得记录",
       "independentSourceCount": 1,
       "domains": [
-        "mediajustitia.com"
+        "suaralandak.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2acd89a217b4dfba"
+        "acfea58a046f24f9"
       ],
       "articles": [
         {
-          "title": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFBZdE1GdGozRE9EQkRvNjVmenJNb0xVRGxuX0lRUjAwSHU1cFlid0pnX3FtQ3VxcXcxUlJCaWRSczVjV18wS21UdGJYdFJSMkY5cjhVYmo0NXluZmJiRlRrTWlBeTdZNnZVclllamY5aE4zZ21FUmhGSmZ2X2owOWJCNjVRSVlsX2dsZTdaYjZKMERla3o3QTRqRV94U0FJMzh4S050MXNIQlUxalBn?oc=5"
+          "title": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95ZWMteFpsSG5SQ0NLdkFkYXpadGtLRXBoZDhubWxvTHhmRmI5MnVoeTBlQ3JzSWRxZEhpMElWbHFLUTVaT3lSTWV6WjZhaWczcGJXaENyZldBb243UkxmNnZqRVRjNWJ3c1Y0?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-2d41f3f8f59d",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK: 1.529 Aktivitas Keuangan Ilegal Dihentikan Januari–November 2026, Pinjol Terbanyak - BERNAS.id",
-      "headlineZh": "OJK称已取缔1529项非法金融活动",
-      "summaryZh": "OJK公布2026年1至11月取缔1529项非法金融活动，其中网贷最多，属监管执法通报。",
-      "rationale": "监管执法通报",
-      "independentSourceCount": 1,
-      "domains": [
-        "bernas.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "d8094d112ca21760"
-      ],
-      "articles": [
-        {
-          "title": "OJK: 1.529 Aktivitas Keuangan Ilegal Dihentikan Januari–November 2026, Pinjol Terbanyak - BERNAS.id",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkFpb0JCWjE0N2VhNjZiS2x6SVJxdEZKc2V2bzJ3MXBseGwwRkdKVnJGOTBjb3o2dVB1aVZRX1BDVHRWOWZrTWt2QTNMVnRrSDZ1cFJScjZBRzZLMVVPMG8tWV9ESFVEVl9nT3dpXzY1cEVzcXVfbmNSbUtXZ3NzUDlFUXlJN2d3M2gyckJuN1BSZUowR016Y18tZVkxd2NWQmtCWmFpNkZOQTBHcXoybVVVMk1QQ0hz?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-ca88f7f1757b",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Polri",
-        "Kapolri"
-      ],
-      "headline": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
-      "headlineZh": "警察总长称网贷恐吓催收不可发生",
-      "summaryZh": "警察总长就网贷恐吓催收表态称不可发生，属警方高层公开表态。",
-      "rationale": "警方高层公开表态",
-      "independentSourceCount": 1,
-      "domains": [
-        "pusiknas.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "4510b3d7327420e8"
-      ],
-      "articles": [
-        {
-          "title": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUNxSjcwQTk1ek82dUlsZ0dOUVVpR05uZHMzQThSZTJIV09pNldycm9oQWhPZ0xYdUczcTE4M0F5cTYwT0FmVlJIcnhDWWJhOFVJejdpNzVKclQ4QWxWaG1weFhMNEFOa0RneUFXNlY3cVlFXzVDUmFNV0xZN1BMaS1Sa01saHUxWnRGTm0xQjdBaTlZYUJxTEZLdUN3NGM?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
         "platforms": []
       }
     },
     {
       "id": "llm-ffa4ada6c3ac",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "[HOAKS] Link Hapus Utang Pinjol dari OJK - Tribratanews",
-      "headlineZh": "辟谣：所谓OJK删除网贷债务链接",
-      "summaryZh": "警方辟谣称所谓OJK提供删除网贷债务的链接为虚假信息，提醒公众勿信。",
-      "rationale": "官方辟谣虚假链接",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "72a21e92cdcd48c0"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] Link Hapus Utang Pinjol dari OJK - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjZ1UWFQNlJMbzZSOWhNWEwyMk42bVZnWjZLTFlGNmlLaTFDazZSYmd4eXpfOURmdi1oMUFjSmV6V3hibk5pOUFYNHdxRmVObElQdEZvTWR4N0R2aEU2RVZkSkltbVJnZHNVd3J1dG5INjBndWViU09PN0NpZVdGTTlmNS1SUQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-ffa4ada6c3ac",
-      "eventType": "fraud_or_illegal_practice",
+      "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK"
       ],
       "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK对网贷违约客户豁免债务",
-      "summaryZh": "警方辟谣称OJK对网贷违约客户进行债务豁免的传闻不实。",
-      "rationale": "官方辟谣虚假传闻",
+      "headlineZh": "辟谣：OJK未对网贷违约者豁免",
+      "summaryZh": "警方辟谣网传OJK对网贷违约客户实施债务豁免，此前传闻不实。",
+      "rationale": "官方辟谣，须留痕",
       "independentSourceCount": 1,
       "domains": [
         "tribratanews.polri.go.id"
@@ -253,74 +120,94 @@
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       },
       "demotedReason": "debunked"
+    },
+    {
+      "id": "llm-35ddf90117a0",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "OJK",
+        "Mafirion"
+      ],
+      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
+      "headlineZh": "Mafirion要求OJK停运全部网贷",
+      "summaryZh": "Mafirion公开要求OJK停止全部网贷运营而非仅停发新牌照，属公开呼吁。",
+      "rationale": "公开呼吁监管行动，值得记录",
+      "independentSourceCount": 1,
+      "domains": [
+        "rentak.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "fd752a8c058b5d1a"
+      ],
+      "articles": [
+        {
+          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 1,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
     }
   ],
   "acknowledgedSuppressedCount": 1,
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 31,
-    "eventGroupCount": 6,
-    "rejectedNonEvents": 17,
+    "candidateCount": 26,
+    "eventGroupCount": 4,
+    "rejectedNonEvents": 14,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 31
+      "ok": 26
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-e8bc5aeeb163",
-      "eventType": "regulatory_action",
+      "id": "llm-5cdfab7b8cec",
+      "eventType": "fraud_or_illegal_practice",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "DPR",
-        "Mafirion",
-        "PKB"
+        "小学教师"
       ],
-      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-      "headlineZh": "议员Mafirion要求OJK停运全部网贷",
-      "summaryZh": "议员Mafirion及PKB派系公开要求OJK停止全部网贷运营、否则永久关停，属议员喊话，总统府未确认。",
-      "rationale": "议员公开要求关停网贷",
-      "independentSourceCount": 4,
+      "headline": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
+      "headlineZh": "小学教师骗家长20亿用于网贷",
+      "summaryZh": "一名小学教师以拆东墙补西墙方式骗取家长约20亿盾用于网贷，属具体涉刑个案。",
+      "rationale": "具体涉刑个案，值得留痕",
+      "independentSourceCount": 1,
       "domains": [
-        "elshinta.com",
-        "fraksipkb.com",
-        "kedaipena.com",
-        "rentak.id"
+        "merdeka.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "fd752a8c058b5d1a",
-        "907de475d466ac62",
-        "857c8a004d3bb016",
-        "48688e6d60a1197f"
+        "513456ee0988ad61"
       ],
       "articles": [
         {
-          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
-        },
-        {
-          "title": "Legislator desak OJK hentikan operasional pinjol, ancam tutup permanen - Elshinta",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGVRSHU1SWlvUGxFY3ZSLTJtbzhJbHFqRGRzaXN2ZjBjVlBPR2RGZnF6SmhGQjhJUGVpT1hBSUdrSkxHV1VmUlZzZXBrWE42TUgyMnFZd3V3alU1NV9EVE5DNnJReXBKcUVERTh0WXpnMTRGNmlDS1NTVW1MN29WZldmMlI1bnVCMldHQkZxZ2hySEhrTjhyZGF2YUhwYk94V2k2aEtobkpSNDFvSF9jYWE4ZmlYV1E?oc=5"
-        },
-        {
-          "title": "Mafirion: Hentikan Seluruh Operasional Pinjol, Jika Menyengsarakan Rakyat Tutup Permanen! - FPKB DPR RI",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUJfaHBfY1BFQV8xQklybWZZblNqT2lOdXhGLTVrbkp2VUZITWlNWUdLOTU5UDBVcTh6N016TVYwRlhpV1hlVFphUjlJbm9yVk9WeGRHLWdsOHFoMEZaaDhfR215TElwUDhiT2NETTlNSWk3U0xLdjBBSlUxazZMUjdseW1HdXNadkFOUEdTZmRUaUpGUUY5WUNVcWlpdXBDanlRTjVWMTlNaHRqSENNY0ZQQk80RjR2SW00U254Z3Z3Zw?oc=5"
-        },
-        {
-          "title": "Tutup Permanen Seluruh Operasional Pinjol Bila Hanya Sengsarakan Rakyat - Kedai Pena",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3ZrM0RWNjFDdmpaNDh2S01uVlFnZ1lFc2ZERWh0Z3NDbmp0LWczOHo1S2VFUTFCZEt3TDZkTWc3N0VjMlpsNm11b2JnNldJOHcxTEUyMDB4TFFHWjE5UDdETzBJTkdKY2JSTWh5NEVXQmFlbVhUZ2xDZFFZd0daOGY2S1JjQ290UTMwX0NpN2lweVpEYU1LNGlOemF3bTA?oc=5"
+          "title": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODU5YlRTSWlNR3pZRlBKd01uSW9zSGpzNEV1NHByM1U3Z0JzOHZGeVlaUllDdUhGbzJGZE5LWWhKMklRa0M5bHk3OVNyWUJSYmptT1Z4OFczNG9XZFllTWtCQS1NeEhQeWdWYTdTa01KNVVEMlM0TkFpWlZGZDZiR24xbWhSYU9nblhEZmtEQU9pY3hRNzhxcmxCNU0zS3ZfSUpuMmZFaU5fckE0NTRBS0VMR29aVldSZVVV?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 4,
+      "bodyBackedSourceCount": 1,
       "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
@@ -332,162 +219,50 @@
       }
     },
     {
-      "id": "llm-5db2f995a23a",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.75,
-      "entities": [
-        "Bareskrim Polri"
-      ],
-      "headline": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
-      "headlineZh": "刑侦局查处威胁散布客户数据的催收",
-      "summaryZh": "Bareskrim警方对威胁散布借款人个人数据的网贷催收人员采取行动，属警方介入的催收违规案。",
-      "rationale": "警方对催收违规采取行动",
+      "id": "llm-5a9387241280",
+      "eventType": "credit_quality_stress",
+      "severity": 0.55,
+      "entities": [],
+      "headline": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
+      "headlineZh": "Pindar债务达106万亿坏账上升",
+      "summaryZh": "报道称Pindar未偿债务达106万亿盾且不良贷款上升，反映资产质量承压。",
+      "rationale": "资产质量数据，值得记录",
       "independentSourceCount": 1,
       "domains": [
-        "mediajustitia.com"
+        "suaralandak.co.id"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "2acd89a217b4dfba"
+        "acfea58a046f24f9"
       ],
       "articles": [
         {
-          "title": "Bareskrim Tindak Penagih Pinjol yang Ancam Sebarkan Data Pribadi Nasabah - Media Justitia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFBZdE1GdGozRE9EQkRvNjVmenJNb0xVRGxuX0lRUjAwSHU1cFlid0pnX3FtQ3VxcXcxUlJCaWRSczVjV18wS21UdGJYdFJSMkY5cjhVYmo0NXluZmJiRlRrTWlBeTdZNnZVclllamY5aE4zZ21FUmhGSmZ2X2owOWJCNjVRSVlsX2dsZTdaYjZKMERla3o3QTRqRV94U0FJMzh4S050MXNIQlUxalBn?oc=5"
+          "title": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95ZWMteFpsSG5SQ0NLdkFkYXpadGtLRXBoZDhubWxvTHhmRmI5MnVoeTBlQ3JzSWRxZEhpMElWbHFLUTVaT3lSTWV6WjZhaWczcGJXaENyZldBb243UkxmNnZqRVRjNWJ3c1Y0?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
+      "veracity": "unverified",
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-2d41f3f8f59d",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "OJK: 1.529 Aktivitas Keuangan Ilegal Dihentikan Januari–November 2026, Pinjol Terbanyak - BERNAS.id",
-      "headlineZh": "OJK称已取缔1529项非法金融活动",
-      "summaryZh": "OJK公布2026年1至11月取缔1529项非法金融活动，其中网贷最多，属监管执法通报。",
-      "rationale": "监管执法通报",
-      "independentSourceCount": 1,
-      "domains": [
-        "bernas.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "d8094d112ca21760"
-      ],
-      "articles": [
-        {
-          "title": "OJK: 1.529 Aktivitas Keuangan Ilegal Dihentikan Januari–November 2026, Pinjol Terbanyak - BERNAS.id",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkFpb0JCWjE0N2VhNjZiS2x6SVJxdEZKc2V2bzJ3MXBseGwwRkdKVnJGOTBjb3o2dVB1aVZRX1BDVHRWOWZrTWt2QTNMVnRrSDZ1cFJScjZBRzZLMVVPMG8tWV9ESFVEVl9nT3dpXzY1cEVzcXVfbmNSbUtXZ3NzUDlFUXlJN2d3M2gyckJuN1BSZUowR016Y18tZVkxd2NWQmtCWmFpNkZOQTBHcXoybVVVMk1QQ0hz?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-ca88f7f1757b",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "Polri",
-        "Kapolri"
-      ],
-      "headline": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
-      "headlineZh": "警察总长称网贷恐吓催收不可发生",
-      "summaryZh": "警察总长就网贷恐吓催收表态称不可发生，属警方高层公开表态。",
-      "rationale": "警方高层公开表态",
-      "independentSourceCount": 1,
-      "domains": [
-        "pusiknas.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "4510b3d7327420e8"
-      ],
-      "articles": [
-        {
-          "title": "Soroti Intimidasi Pinjol, Kapolri: Tidak Boleh Terjadi - Pusiknas Bareskrim Polri",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUNxSjcwQTk1ek82dUlsZ0dOUVVpR05uZHMzQThSZTJIV09pNldycm9oQWhPZ0xYdUczcTE4M0F5cTYwT0FmVlJIcnhDWWJhOFVJejdpNzVKclQ4QWxWaG1weFhMNEFOa0RneUFXNlY3cVlFXzVDUmFNV0xZN1BMaS1Sa01saHUxWnRGTm0xQjdBaTlZYUJxTEZLdUN3NGM?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
+        "status": "no_entities",
+        "mentionCount": null,
+        "negativeShare": null,
         "platforms": []
       }
     },
     {
       "id": "llm-ffa4ada6c3ac",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "[HOAKS] Link Hapus Utang Pinjol dari OJK - Tribratanews",
-      "headlineZh": "辟谣：所谓OJK删除网贷债务链接",
-      "summaryZh": "警方辟谣称所谓OJK提供删除网贷债务的链接为虚假信息，提醒公众勿信。",
-      "rationale": "官方辟谣虚假链接",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "72a21e92cdcd48c0"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] Link Hapus Utang Pinjol dari OJK - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjZ1UWFQNlJMbzZSOWhNWEwyMk42bVZnWjZLTFlGNmlLaTFDazZSYmd4eXpfOURmdi1oMUFjSmV6V3hibk5pOUFYNHdxRmVObElQdEZvTWR4N0R2aEU2RVZkSkltbVJnZHNVd3J1dG5INjBndWViU09PN0NpZVdGTTlmNS1SUQ?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-ffa4ada6c3ac",
-      "eventType": "fraud_or_illegal_practice",
+      "eventType": "regulatory_action",
       "severity": 0.55,
       "entities": [
         "OJK"
       ],
       "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK对网贷违约客户豁免债务",
-      "summaryZh": "警方辟谣称OJK对网贷违约客户进行债务豁免的传闻不实。",
-      "rationale": "官方辟谣虚假传闻",
+      "headlineZh": "辟谣：OJK未对网贷违约者豁免",
+      "summaryZh": "警方辟谣网传OJK对网贷违约客户实施债务豁免，此前传闻不实。",
+      "rationale": "官方辟谣，须留痕",
       "independentSourceCount": 1,
       "domains": [
         "tribratanews.polri.go.id"
@@ -508,41 +283,82 @@
       "machineClassified": true,
       "social": {
         "status": "ok",
-        "mentionCount": 0,
+        "mentionCount": 1,
         "negativeShare": 0.0,
-        "platforms": []
+        "platforms": [
+          "youtube"
+        ]
       },
       "demotedReason": "debunked"
+    },
+    {
+      "id": "llm-35ddf90117a0",
+      "eventType": "regulatory_action",
+      "severity": 0.55,
+      "entities": [
+        "OJK",
+        "Mafirion"
+      ],
+      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
+      "headlineZh": "Mafirion要求OJK停运全部网贷",
+      "summaryZh": "Mafirion公开要求OJK停止全部网贷运营而非仅停发新牌照，属公开呼吁。",
+      "rationale": "公开呼吁监管行动，值得记录",
+      "independentSourceCount": 1,
+      "domains": [
+        "rentak.id"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "fd752a8c058b5d1a"
+      ],
+      "articles": [
+        {
+          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 1,
+      "veracity": "unverified",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 1,
+        "negativeShare": 0.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
     }
   ],
   "coverage": {
     "successfulChannels": [
       "google_news",
-      "media_rss",
       "google_trends",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
+      "media_rss": "Collector ran successfully but found no relevant records.",
       "gdelt": "HTTP Error 429: Too Many Requests",
       "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 34,
-    "socialItemCount48h": 17
+    "articleCount48h": 28,
+    "socialItemCount48h": 81
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 494,
-    "classifiedCount": 173,
-    "irrelevantDropped": 67,
+    "inputCount": 517,
+    "classifiedCount": 166,
+    "irrelevantDropped": 74,
     "model": "deepseek-chat",
-    "fallbackCount": 254,
+    "fallbackCount": 277,
     "labelCounts": {
-      "NEG": 93,
-      "MIX": 58,
-      "POS": 22
+      "NEG": 94,
+      "MIX": 54,
+      "POS": 18
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
