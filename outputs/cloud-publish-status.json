@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T08:40:59.491533+00:00",
+  "generatedAt": "2026-12-31T08:38:03.097245+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2026-12-30",
+    "title": "【日频异常触发】风险警报｜待确认｜2026-12-31",
     "risk": true,
-    "level": "red",
+    "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
-      "**风险状态**\nPinjol/Pindar 舆情：NORMAL；制度/政治骤变：RED。",
-      "**制度/政治骤变**\n\n🔴 **仓促立法/政策骤变｜政府公布KPU与Bawaslu遴选委员会后，国会加速推进选举法修订**\n严重度 0.75｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🔺 **军警冲突/安全事件｜Wamena骚乱中民众保护并救出外来群体**\n严重度 0.75｜1个独立来源（bbc.com）｜影响支柱：coercive\n\n🟠 **关键官员更替/清洗｜农业部长Amran被要求尽快由Prabowo指定继任者**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **关键官员更替/清洗｜国家警察人事调整，Brimob指挥官与Akpol校长等被更换**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**已辟谣、已降级**\n辟谣：OJK未对网贷违约者豁免。报道显示当事人承认不实或已被澄清，本次不再按风险事件推送；若此前推送过，请以此为准。",
-      "**已折叠的低证据线索**\n另有 3 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：HIGH_PENDING。",
+      "**制度/政治骤变**\n\n🔺 **市场失序(汇股债)｜OJK披露2026年IHSG全年暴跌40.28%，市场失序引发关注**\n严重度 0.75｜1个独立来源（cnnindonesia.com）｜影响支柱：currency\n\n🟠 **司法/执法工具化｜Bareskrim与OJK联合查处DSSA股票操纵案，涉案资金达10万亿盾**\n严重度 0.55｜2个独立来源（antaranews.com、cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **司法/执法工具化｜OJK对BCA Sekuritas罚款22亿盾并冻结其董事总经理执照**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **关键官员更替/清洗｜KPU-Bawaslu选举委员遴选委员会开放候选人登记**\n严重度 0.55｜2个独立来源（antaranews.com、liputan6.com）｜影响支柱：institutions",
+      "**Pinjol/Pindar 舆情事件**\n\n**泗水小学教师盗用家长数据网贷被捕**\n泗水一名小学教师涉嫌盗用37名家长身份数据申请网贷，造成约22亿盾损失，已被警方逮捕。\n证据：6个独立来源。",
+      "**已折叠的低证据线索**\n另有 5 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2026-12-30:normal:red:success"
+    "decisionId": "daily:2026-12-31:high_pending:high_pending:success"
   },
   "feishu": "sent"
 }

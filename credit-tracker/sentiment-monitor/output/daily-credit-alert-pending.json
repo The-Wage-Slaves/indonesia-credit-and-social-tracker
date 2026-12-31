@@ -1,47 +1,211 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2026-12-30",
-  "level": "normal",
+  "date": "2026-12-31",
+  "level": "high_pending",
   "signals": {
-    "newsDailyVolumeRisk": 37.9,
-    "socialDailyVolumeRisk": 15.6,
-    "negativeSocialShare": 10.4,
+    "newsDailyVolumeRisk": 46.0,
+    "socialDailyVolumeRisk": 17.6,
+    "negativeSocialShare": 31.6,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=11; prior-7d median=17.0; robust z=-0.81",
-    "socialVolume": "today=15; prior-7d median=49.0; robust z=-2.29"
+    "newsVolume": "today=13; prior-7d median=15.0; robust z=-0.27",
+    "socialVolume": "today=10; prior-7d median=42.0; robust z=-2.16"
   },
   "verifiedRedEvents": [],
-  "highRiskPendingEvents": [],
-  "lowEvidenceLeads": [
+  "highRiskPendingEvents": [
     {
-      "id": "llm-5cdfab7b8cec",
+      "id": "llm-06e81d51f11a",
       "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
+      "severity": 0.75,
       "entities": [
-        "小学教师"
+        "Polrestabes Surabaya",
+        "Sekolah Dasar Surabaya"
       ],
-      "headline": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
-      "headlineZh": "小学教师骗家长20亿用于网贷",
-      "summaryZh": "一名小学教师以拆东墙补西墙方式骗取家长约20亿盾用于网贷，属具体涉刑个案。",
-      "rationale": "具体涉刑个案，值得留痕",
-      "independentSourceCount": 1,
+      "headline": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
+      "headlineZh": "泗水小学教师盗用家长数据网贷被捕",
+      "summaryZh": "泗水一名小学教师涉嫌盗用37名家长身份数据申请网贷，造成约22亿盾损失，已被警方逮捕。",
+      "rationale": "警方立案逮捕的具体案件",
+      "independentSourceCount": 6,
       "domains": [
-        "merdeka.com"
+        "cnnindonesia.com",
+        "detik.com",
+        "kompas.tv",
+        "merdeka.com",
+        "news.detik.com",
+        "surabaya.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "513456ee0988ad61"
+        "34edfaf7307d9e27",
+        "0047c05141546920",
+        "5a360fd104806080",
+        "85be050ce094765a",
+        "f5467ec75705ca29",
+        "487e9d6f93d0a4e9",
+        "513456ee0988ad61",
+        "922423a5c7783d20",
+        "1505abea0ed20614",
+        "8c61057b4bb11070",
+        "8a1cb3c26776c63b"
       ],
       "articles": [
         {
-          "title": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODU5YlRTSWlNR3pZRlBKd01uSW9zSGpzNEV1NHByM1U3Z0JzOHZGeVlaUllDdUhGbzJGZE5LWWhKMklRa0M5bHk3OVNyWUJSYmptT1Z4OFczNG9XZFllTWtCQS1NeEhQeWdWYTdTa01KNVVEMlM0TkFpWlZGZDZiR24xbWhSYU9nblhEZmtEQU9pY3hRNzhxcmxCNU0zS3ZfSUpuMmZFaU5fckE0NTRBS0VMR29aVldSZVVV?oc=5"
+          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
+          "link": "https://www.cnnindonesia.com/nasional/20261231064208-12-1444680/guru-sd-surabaya-pakai-data-wali-murid-buat-pinjol-kuras-duit-rp2-m"
+        },
+        {
+          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
+        },
+        {
+          "title": "Guru SD di Surabaya yang Diduga Gunakan Data Wali Murid untuk Pinjol Masih Berstatus PNS - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmlKekNLaC1IdmN1a2VabUNYM1dIMm1mU1p4OEI2ZjdxY0lUbFZIMTFzYnV2VUdTTG9XMXpIUDB2NEpwT3l4ZUl5NHBEczhLQm1uVTVJaDNremRjaU03MC1aNkc1ZjFJNllKbmdvX1d5bGdqekhGVmdNTVBBQ1lfZkNvc3ZLWmxtQlRIZDhZUHJ6THVNMktuZS1NOHBEenlPYnhfd2hkeEEwa09tel9nUm00S1BYY0E0SVQxQ3R6UmxUUFBvdElR?oc=5"
+        },
+        {
+          "title": "Kronologi Guru SD di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Korban Capai Rp 2,2 Miliar - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdzRpR3BkdElTbkRidmZDSnczRGlhc19vRmNDR2JZQ0Rudl9zRHpVOElNMFFsR2NFUXdjUVduUUM3WEhjNk1SSm9qdThUYzNiVk5mUEg2MG5PQlVuV09PSkJfOUFEbHdzQW1RVEtmOXlaX25WamVSZWlVejE5QWpIQUlSbmJVUUEzLVNmcVJNbE5zZi1Td0lxQm5jeTM2WEk0OHdQa3NJSV9Gd1ZLNEJ3X2ZEb3pBVHhLQnpTd2JWYTZJbS1nT3hZeFB1NjI5YllGZHB0UG4xMWJCU3RnbUUybV9qVXNlQQ?oc=5"
+        },
+        {
+          "title": "Siasat Guru SD Surabaya Pakai Data Wali Murid untuk Pinjol hingga Rp 2 M - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDNfdGdWTFUtM2dfTmZ1d0VBMl9UZkppU1AzRDBkU1cwWE1KcTBPYnhydjV1LTVOcnd6UnpmTWw0eUpQa0ZyWGpjYkJFb0Z6SkVpOTljSWpGY3VacDBxNEVRZ0hRcDFqeV85N18yOGNOeUJmczVfQ1lPbVNSaGRQdmJvWXZldTZRR2VMcXY3T2s3ZDlnRkZTbW9nbHJnWmJjOExpSE84ank3T2dYRndZMmkzNnl2UTZ4ay12ZHIwWXl1cDFoWEs1b9IBzgFBVV95cUxNQVNvamJ3aklCWWdHd25vQ2o5UGFudVhNbjl6aGJTaERKVHhheW8xTmtTejVhUFZoZzdvb21mUkg1MkxudXpTUmxvTFJuUjNyXzBad0J3VkNJZDlCaW1fLW5LSlVhM3NIYk9RZndBdkV4ZzZNZGV2X2kzMlNkXzMwN1plZ3FUQjdNbXBsUU5kMXVCV05UQk5rRVZCdS16NU1vdHZPWEpoVGtfaGx6WnpTaU5yc2theldreUdiMzNWSllISkhCQ1VTRGdvLVprZw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 11,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    }
+  ],
+  "lowEvidenceLeads": [
+    {
+      "id": "llm-8e17ed5b4939",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
+      "entities": [
+        "Menko PM",
+        "Pemerintah"
+      ],
+      "headline": "Menko Muhaimin Soroti Jeratan Pinjol dan Judol, Desak Pembenahan Ekosistem Pembiayaan - Kompas.com",
+      "headlineZh": "统筹部长呼吁整治网贷与网赌生态",
+      "summaryZh": "经济统筹部长在公开场合呼吁整治网贷与网赌交织问题，属座谈会式一般表态，无具体措施。",
+      "rationale": "部长一般性表态，非具体措施",
+      "independentSourceCount": 2,
+      "domains": [
+        "cnnindonesia.com",
+        "nasional.kompas.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "dff6dc95428ee9af",
+        "a44a39237d5cb28d",
+        "a672fc06f856a779"
+      ],
+      "articles": [
+        {
+          "title": "Menko Muhaimin Soroti Jeratan Pinjol dan Judol, Desak Pembenahan Ekosistem Pembiayaan - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY290N2xUeWtVWk11dkVaOHNqN3d6VVhwcU55UDA4Ti1HVy1zT0VXRHlIU0VBeklYYmVwYnV2clRqR1VwNUlOQlJ3YzJXMm9qVjhPQ0xGT3ZiUGcxaC1yQzBhREhockxfVWU4TjU0QWJjUEE3MDE3OE9Ob0ZBT05tTkRSUnRfMTFTYjZ3Nm1wX2w4TGk2ZEdSVGVETkxCTHFfZW5lZnkyWG42c0FaUWNSeEs2WGNGbVJJVm1JeXhobjdlWFUt?oc=5"
+        },
+        {
+          "title": "Menko PM Ajak Serius Tangani Praktik Pinjol yang Kerap Berujung Judol",
+          "link": "https://www.cnnindonesia.com/nasional/20261230161425-25-1444521/menko-pm-ajak-serius-tangani-praktik-pinjol-yang-kerap-berujung-judol"
+        },
+        {
+          "title": "Menko PM Ajak Serius Tangani Praktik Pinjol yang Kerap Berujung Judol - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDg3aXl4eTJsWUNtT2FqUThLQ2FmMWJYdHZUSWZEVFppVVpjMGExSlM0NC1LQkx4eG9UOEdveHZvenhNdTJva0MwZDJCbFVLRm50dUEtTElCSWhPTlBOeEpFMkE4RnNleEF0d3lyREp1U2ZieXplTVE4emVjb05SUkN3NnpCMEJYMEZPRHhpWnA4ZkFMc1lmanNmbVk2aU1YMlB0Uk00RHYzZ3BFZlZUdzNZSFY0WDJwaFd3NGlRNDl2VHp6ZHNpbl9ycmkzZ9IB0wFBVV95cUxOMl9zejZOaVFLLXFLZ1gwMFlKd2QxNG1QaVlNbUpKWU5xNFVEaWRJMTZBVnl5TWFEakRmMk11ZGhadGVLYW5lRXE5YjlKNjNEeVJXcmx3UU8xeFdRY1RwNEZqODZyT2JtcmkzcFY5YThtVUV1dGFEWXZtby1sd3Zfb0FOMTlrMXN4dmJVVnpCeFNtXzZQTl90WnRyS2tNbTJQa3Zmd281VzdXTEM5aUR5VnFTNHFodkRBMUlaNGJRR3BvckJRYTRXY3ZHc2dnLTZCcGtF?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
+      "watchedEntity": true,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 1,
+        "negativeShare": 100.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-fca726b240fa",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "OJK",
+        "Jatim"
+      ],
+      "headline": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
+      "headlineZh": "东爪哇非法网贷投诉逾五千件",
+      "summaryZh": "东爪哇非法网贷投诉达5232件，居全国前五，OJK提醒民众警惕网络诈骗。",
+      "rationale": "官方投诉数据与警示",
+      "independentSourceCount": 2,
+      "domains": [
+        "beritalima.com",
+        "kanalsatu.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "7447fc43ce22f827",
+        "bdd8f5fbf9207273"
+      ],
+      "articles": [
+        {
+          "title": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEJ2UGJXdUxuR21CeHVUM0o0N19TUTNoTy1VSWpOd09sLXU2UEpOMHVvVWRfMENkb0Zqb2oya3NEbWVKVjlxVW9VZjN5S0pidkI0NFhDR1BQdi1PSzdlcDNSSmcwVXRkTzJOZ1I0YmdkbnlDWGxDcDFhQTRlM3U0UTJqZVFObHFtc0w2SVdrVEstbnpCNVNtNXF2Q29oYTJ0Z05teFIxYzEwMlFDTWRibE4wZWZMUQ?oc=5"
+        },
+        {
+          "title": "Pinjol Ilegal Dominasi 5.232 Pengaduan di Jatim, OJK Ingatkan Warga Waspada Penipuan Online - Beritalima.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanZkZDlyM0JuYWRkUkZxOGNrbGFsdkw4TFpDQVc1X1FFUGFvRVEyZktzVWpoQm5uUUFfX2tJeWJRVEo5MmFQalJIdm5laUlUOTlVZDlxZHVBNDRvaHlZY1NYMWZzUTBBV3NMRmNZY3VDQW51QVBobzBzNXZWaFFrUUkzWllrTEViWVZmeHRuSTZBUjQ3LVBwdVNQekVwUGN0SkFvQjBjM0dRdUxsRm9KR1B1dFE?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 2,
+        "negativeShare": 50.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-7bc36c730a59",
+      "eventType": "consumer_harm",
+      "severity": 0.9,
+      "entities": [
+        "Lapas Siak"
+      ],
+      "headline": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
+      "headlineZh": "锡亚克监狱职员疑因网贷自杀",
+      "summaryZh": "锡亚克监狱一名职员疑似因网贷压力轻生，生前曾给母亲发消息，尚无官方证实。",
+      "rationale": "致死案件，待官方确认",
+      "independentSourceCount": 1,
+      "domains": [
+        "regional.kompas.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "a95877b9ffb4f060"
+      ],
+      "articles": [
+        {
+          "title": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE1BRGxCeF82eG4wLU5hLVJWeVJTUnh0alNxVW1zTDdCSXZQNDhtNmlGeUVRZFZ2aFFlREVkYlY5cVV2OFZpOGJPM2pUX2kybUt3Wm9kSVZQOEtQVmlCbTllSjdrM0pqcDU4UXlKSlNWLTRvcDJGS3dlN09rd1JvU2pkdVFlWTRpMnkzQ1B3RUtYOWc4eVFuMmhPeFlmNDU0c0xHT3U1RjBiMFhmNHRlVFUzd0JXTEVsRVVYNg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -56,14 +220,59 @@
       }
     },
     {
-      "id": "llm-5a9387241280",
+      "id": "llm-996658cc9431",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
+      "entities": [
+        "Lapas Banda Naira",
+        "Ditjenpas"
+      ],
+      "headline": "Cegah Judi Online dan Pinjol, Lapas Banda Naira Sidak Handphone Petugas - Direktorat Jenderal Pemasyarakatan",
+      "headlineZh": "班达奈拉监狱突击检查职员手机",
+      "summaryZh": "班达奈拉监狱突击检查职员手机，防范网赌与网贷，属机构内部常规执法。",
+      "rationale": "机构内部检查，影响局部",
+      "independentSourceCount": 2,
+      "domains": [
+        "ditjenpas.go.id",
+        "kompasiana.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "83692dda18b2c2ff",
+        "d88468290889018d"
+      ],
+      "articles": [
+        {
+          "title": "Cegah Judi Online dan Pinjol, Lapas Banda Naira Sidak Handphone Petugas - Direktorat Jenderal Pemasyarakatan",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3JRSTViSnpZR1VILU9VaEFYdFVJTjViNHlxNHZ4cm9JSXo2eUZoWlpJQ1RmaEs0TXd4c0E4ZWNwLTNlZFowX0FJZElfSVp1eUROWmI5YUtkZFJndHN3ZXJNbmxCTWw0UXRxVmN3YmtwdW1PVkw0eWVqLWZ0TlE5N0U5RVpscEpjRmF1ZVFUc3JUSERQX0xSTXlwTzBvZHc?oc=5"
+        },
+        {
+          "title": "Cegah Judi Online dan Pinjol, Lapas Bandanaira Sidak Handphone Petugas - Kompasiana.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQzZEc0ZXVHZRM3haUE9ZRHNBOHdTXzZIWlVCbW9FZFFLYjZJd2o0WElGRGwwNl8xSXJiX3RjeHk5WVFYcVpab244RWMzZGgyMGtzM1BBUy1lWDlGVGI3VzFMem14THFLLUxnSWs3ZEo3MmE4SEZCSUhpNFU3TWlUaE5CUmlRS20zNVVCUklyRFBDT3NGWm5ua3NIbjN0YlZuU3E2V2VwM1JwR0d2dlNZaUo4dUlnT1pjMTRtOG0zMkZVVVRyR3hzR3k3YnIwRzh6b21JT2hYQURCbTlIN280ZnNETQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-243c38750436",
       "eventType": "credit_quality_stress",
       "severity": 0.55,
-      "entities": [],
+      "entities": [
+        "Pindar"
+      ],
       "headline": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
-      "headlineZh": "Pindar债务达106万亿坏账上升",
-      "summaryZh": "报道称Pindar未偿债务达106万亿盾且不良贷款上升，反映资产质量承压。",
-      "rationale": "资产质量数据，值得记录",
+      "headlineZh": "网贷余额破106万亿盾坏账上升",
+      "summaryZh": "报道称网贷未偿余额突破106万亿盾同时坏账上升，反映资产质量承压。",
+      "rationale": "资产质量数据，待核实",
       "independentSourceCount": 1,
       "domains": [
         "suaralandak.co.id"
@@ -83,88 +292,10 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
         "platforms": []
-      }
-    },
-    {
-      "id": "llm-ffa4ada6c3ac",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK未对网贷违约者豁免",
-      "summaryZh": "警方辟谣网传OJK对网贷违约客户实施债务豁免，此前传闻不实。",
-      "rationale": "官方辟谣，须留痕",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "482c6f5cc6e4838f"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHNGWFVteEhuMUFxaTBkOWZGMFpoOEE0dW5uZTZBQjdIM05LQUtpUXhiRXVDSVJJOTQ5elFjbXI4LXRNNjNHdTBuTi1aN1JGVDZNNzhvS1M0ODh2cUVPV0RtblFEMlhNamZlbW9DQkQ1eFlPeWVmZ0tGd2lodFo4am1QcnoxaFNoQndWSHdmcnNwTXZuWjJaS1NTbw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-35ddf90117a0",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK",
-        "Mafirion"
-      ],
-      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-      "headlineZh": "Mafirion要求OJK停运全部网贷",
-      "summaryZh": "Mafirion公开要求OJK停止全部网贷运营而非仅停发新牌照，属公开呼吁。",
-      "rationale": "公开呼吁监管行动，值得记录",
-      "independentSourceCount": 1,
-      "domains": [
-        "rentak.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "fd752a8c058b5d1a"
-      ],
-      "articles": [
-        {
-          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
       }
     }
   ],
@@ -172,39 +303,202 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 26,
-    "eventGroupCount": 4,
-    "rejectedNonEvents": 14,
+    "candidateCount": 35,
+    "eventGroupCount": 6,
+    "rejectedNonEvents": 15,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 26
+      "ok": 35
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-5cdfab7b8cec",
-      "eventType": "fraud_or_illegal_practice",
-      "severity": 0.55,
+      "id": "llm-8e17ed5b4939",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
       "entities": [
-        "小学教师"
+        "Menko PM",
+        "Pemerintah"
       ],
-      "headline": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
-      "headlineZh": "小学教师骗家长20亿用于网贷",
-      "summaryZh": "一名小学教师以拆东墙补西墙方式骗取家长约20亿盾用于网贷，属具体涉刑个案。",
-      "rationale": "具体涉刑个案，值得留痕",
-      "independentSourceCount": 1,
+      "headline": "Menko Muhaimin Soroti Jeratan Pinjol dan Judol, Desak Pembenahan Ekosistem Pembiayaan - Kompas.com",
+      "headlineZh": "统筹部长呼吁整治网贷与网赌生态",
+      "summaryZh": "经济统筹部长在公开场合呼吁整治网贷与网赌交织问题，属座谈会式一般表态，无具体措施。",
+      "rationale": "部长一般性表态，非具体措施",
+      "independentSourceCount": 2,
       "domains": [
-        "merdeka.com"
+        "cnnindonesia.com",
+        "nasional.kompas.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "513456ee0988ad61"
+        "dff6dc95428ee9af",
+        "a44a39237d5cb28d",
+        "a672fc06f856a779"
       ],
       "articles": [
         {
-          "title": "Gali Lubang Tutup Lubang Guru SD Tipu Wali Murid untuk Pinjol Rp2 Miliar - Merdeka",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODU5YlRTSWlNR3pZRlBKd01uSW9zSGpzNEV1NHByM1U3Z0JzOHZGeVlaUllDdUhGbzJGZE5LWWhKMklRa0M5bHk3OVNyWUJSYmptT1Z4OFczNG9XZFllTWtCQS1NeEhQeWdWYTdTa01KNVVEMlM0TkFpWlZGZDZiR24xbWhSYU9nblhEZmtEQU9pY3hRNzhxcmxCNU0zS3ZfSUpuMmZFaU5fckE0NTRBS0VMR29aVldSZVVV?oc=5"
+          "title": "Menko Muhaimin Soroti Jeratan Pinjol dan Judol, Desak Pembenahan Ekosistem Pembiayaan - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY290N2xUeWtVWk11dkVaOHNqN3d6VVhwcU55UDA4Ti1HVy1zT0VXRHlIU0VBeklYYmVwYnV2clRqR1VwNUlOQlJ3YzJXMm9qVjhPQ0xGT3ZiUGcxaC1yQzBhREhockxfVWU4TjU0QWJjUEE3MDE3OE9Ob0ZBT05tTkRSUnRfMTFTYjZ3Nm1wX2w4TGk2ZEdSVGVETkxCTHFfZW5lZnkyWG42c0FaUWNSeEs2WGNGbVJJVm1JeXhobjdlWFUt?oc=5"
+        },
+        {
+          "title": "Menko PM Ajak Serius Tangani Praktik Pinjol yang Kerap Berujung Judol",
+          "link": "https://www.cnnindonesia.com/nasional/20261230161425-25-1444521/menko-pm-ajak-serius-tangani-praktik-pinjol-yang-kerap-berujung-judol"
+        },
+        {
+          "title": "Menko PM Ajak Serius Tangani Praktik Pinjol yang Kerap Berujung Judol - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDg3aXl4eTJsWUNtT2FqUThLQ2FmMWJYdHZUSWZEVFppVVpjMGExSlM0NC1LQkx4eG9UOEdveHZvenhNdTJva0MwZDJCbFVLRm50dUEtTElCSWhPTlBOeEpFMkE4RnNleEF0d3lyREp1U2ZieXplTVE4emVjb05SUkN3NnpCMEJYMEZPRHhpWnA4ZkFMc1lmanNmbVk2aU1YMlB0Uk00RHYzZ3BFZlZUdzNZSFY0WDJwaFd3NGlRNDl2VHp6ZHNpbl9ycmkzZ9IB0wFBVV95cUxOMl9zejZOaVFLLXFLZ1gwMFlKd2QxNG1QaVlNbUpKWU5xNFVEaWRJMTZBVnl5TWFEakRmMk11ZGhadGVLYW5lRXE5YjlKNjNEeVJXcmx3UU8xeFdRY1RwNEZqODZyT2JtcmkzcFY5YThtVUV1dGFEWXZtby1sd3Zfb0FOMTlrMXN4dmJVVnpCeFNtXzZQTl90WnRyS2tNbTJQa3Zmd281VzdXTEM5aUR5VnFTNHFodkRBMUlaNGJRR3BvckJRYTRXY3ZHc2dnLTZCcGtF?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 3,
+      "veracity": "confirmed",
+      "watchedEntity": true,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 1,
+        "negativeShare": 100.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-06e81d51f11a",
+      "eventType": "fraud_or_illegal_practice",
+      "severity": 0.75,
+      "entities": [
+        "Polrestabes Surabaya",
+        "Sekolah Dasar Surabaya"
+      ],
+      "headline": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
+      "headlineZh": "泗水小学教师盗用家长数据网贷被捕",
+      "summaryZh": "泗水一名小学教师涉嫌盗用37名家长身份数据申请网贷，造成约22亿盾损失，已被警方逮捕。",
+      "rationale": "警方立案逮捕的具体案件",
+      "independentSourceCount": 6,
+      "domains": [
+        "cnnindonesia.com",
+        "detik.com",
+        "kompas.tv",
+        "merdeka.com",
+        "news.detik.com",
+        "surabaya.kompas.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "34edfaf7307d9e27",
+        "0047c05141546920",
+        "5a360fd104806080",
+        "85be050ce094765a",
+        "f5467ec75705ca29",
+        "487e9d6f93d0a4e9",
+        "513456ee0988ad61",
+        "922423a5c7783d20",
+        "1505abea0ed20614",
+        "8c61057b4bb11070",
+        "8a1cb3c26776c63b"
+      ],
+      "articles": [
+        {
+          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M",
+          "link": "https://www.cnnindonesia.com/nasional/20261231064208-12-1444680/guru-sd-surabaya-pakai-data-wali-murid-buat-pinjol-kuras-duit-rp2-m"
+        },
+        {
+          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M - CNN Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
+        },
+        {
+          "title": "Guru SD di Surabaya yang Diduga Gunakan Data Wali Murid untuk Pinjol Masih Berstatus PNS - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmlKekNLaC1IdmN1a2VabUNYM1dIMm1mU1p4OEI2ZjdxY0lUbFZIMTFzYnV2VUdTTG9XMXpIUDB2NEpwT3l4ZUl5NHBEczhLQm1uVTVJaDNremRjaU03MC1aNkc1ZjFJNllKbmdvX1d5bGdqekhGVmdNTVBBQ1lfZkNvc3ZLWmxtQlRIZDhZUHJ6THVNMktuZS1NOHBEenlPYnhfd2hkeEEwa09tel9nUm00S1BYY0E0SVQxQ3R6UmxUUFBvdElR?oc=5"
+        },
+        {
+          "title": "Kronologi Guru SD di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Korban Capai Rp 2,2 Miliar - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdzRpR3BkdElTbkRidmZDSnczRGlhc19vRmNDR2JZQ0Rudl9zRHpVOElNMFFsR2NFUXdjUVduUUM3WEhjNk1SSm9qdThUYzNiVk5mUEg2MG5PQlVuV09PSkJfOUFEbHdzQW1RVEtmOXlaX25WamVSZWlVejE5QWpIQUlSbmJVUUEzLVNmcVJNbE5zZi1Td0lxQm5jeTM2WEk0OHdQa3NJSV9Gd1ZLNEJ3X2ZEb3pBVHhLQnpTd2JWYTZJbS1nT3hZeFB1NjI5YllGZHB0UG4xMWJCU3RnbUUybV9qVXNlQQ?oc=5"
+        },
+        {
+          "title": "Siasat Guru SD Surabaya Pakai Data Wali Murid untuk Pinjol hingga Rp 2 M - detikcom",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDNfdGdWTFUtM2dfTmZ1d0VBMl9UZkppU1AzRDBkU1cwWE1KcTBPYnhydjV1LTVOcnd6UnpmTWw0eUpQa0ZyWGpjYkJFb0Z6SkVpOTljSWpGY3VacDBxNEVRZ0hRcDFqeV85N18yOGNOeUJmczVfQ1lPbVNSaGRQdmJvWXZldTZRR2VMcXY3T2s3ZDlnRkZTbW9nbHJnWmJjOExpSE84ank3T2dYRndZMmkzNnl2UTZ4ay12ZHIwWXl1cDFoWEs1b9IBzgFBVV95cUxNQVNvamJ3aklCWWdHd25vQ2o5UGFudVhNbjl6aGJTaERKVHhheW8xTmtTejVhUFZoZzdvb21mUkg1MkxudXpTUmxvTFJuUjNyXzBad0J3VkNJZDlCaW1fLW5LSlVhM3NIYk9RZndBdkV4ZzZNZGV2X2kzMlNkXzMwN1plZ3FUQjdNbXBsUU5kMXVCV05UQk5rRVZCdS16NU1vdHZPWEpoVGtfaGx6WnpTaU5yc2theldreUdiMzNWSllISkhCQ1VTRGdvLVprZw?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 11,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-fca726b240fa",
+      "eventType": "consumer_harm",
+      "severity": 0.55,
+      "entities": [
+        "OJK",
+        "Jatim"
+      ],
+      "headline": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
+      "headlineZh": "东爪哇非法网贷投诉逾五千件",
+      "summaryZh": "东爪哇非法网贷投诉达5232件，居全国前五，OJK提醒民众警惕网络诈骗。",
+      "rationale": "官方投诉数据与警示",
+      "independentSourceCount": 2,
+      "domains": [
+        "beritalima.com",
+        "kanalsatu.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "7447fc43ce22f827",
+        "bdd8f5fbf9207273"
+      ],
+      "articles": [
+        {
+          "title": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEJ2UGJXdUxuR21CeHVUM0o0N19TUTNoTy1VSWpOd09sLXU2UEpOMHVvVWRfMENkb0Zqb2oya3NEbWVKVjlxVW9VZjN5S0pidkI0NFhDR1BQdi1PSzdlcDNSSmcwVXRkTzJOZ1I0YmdkbnlDWGxDcDFhQTRlM3U0UTJqZVFObHFtc0w2SVdrVEstbnpCNVNtNXF2Q29oYTJ0Z05teFIxYzEwMlFDTWRibE4wZWZMUQ?oc=5"
+        },
+        {
+          "title": "Pinjol Ilegal Dominasi 5.232 Pengaduan di Jatim, OJK Ingatkan Warga Waspada Penipuan Online - Beritalima.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanZkZDlyM0JuYWRkUkZxOGNrbGFsdkw4TFpDQVc1X1FFUGFvRVEyZktzVWpoQm5uUUFfX2tJeWJRVEo5MmFQalJIdm5laUlUOTlVZDlxZHVBNDRvaHlZY1NYMWZzUTBBV3NMRmNZY3VDQW51QVBobzBzNXZWaFFrUUkzWllrTEViWVZmeHRuSTZBUjQ3LVBwdVNQekVwUGN0SkFvQjBjM0dRdUxsRm9KR1B1dFE?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 2,
+        "negativeShare": 50.0,
+        "platforms": [
+          "youtube"
+        ]
+      }
+    },
+    {
+      "id": "llm-7bc36c730a59",
+      "eventType": "consumer_harm",
+      "severity": 0.9,
+      "entities": [
+        "Lapas Siak"
+      ],
+      "headline": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
+      "headlineZh": "锡亚克监狱职员疑因网贷自杀",
+      "summaryZh": "锡亚克监狱一名职员疑似因网贷压力轻生，生前曾给母亲发消息，尚无官方证实。",
+      "rationale": "致死案件，待官方确认",
+      "independentSourceCount": 1,
+      "domains": [
+        "regional.kompas.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "a95877b9ffb4f060"
+      ],
+      "articles": [
+        {
+          "title": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE1BRGxCeF82eG4wLU5hLVJWeVJTUnh0alNxVW1zTDdCSXZQNDhtNmlGeUVRZFZ2aFFlREVkYlY5cVV2OFZpOGJPM2pUX2kybUt3Wm9kSVZQOEtQVmlCbTllSjdrM0pqcDU4UXlKSlNWLTRvcDJGS3dlN09rd1JvU2pkdVFlWTRpMnkzQ1B3RUtYOWc4eVFuMmhPeFlmNDU0c0xHT3U1RjBiMFhmNHRlVFUzd0JXTEVsRVVYNg?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -219,14 +513,59 @@
       }
     },
     {
-      "id": "llm-5a9387241280",
+      "id": "llm-996658cc9431",
+      "eventType": "regulatory_action",
+      "severity": 0.3,
+      "entities": [
+        "Lapas Banda Naira",
+        "Ditjenpas"
+      ],
+      "headline": "Cegah Judi Online dan Pinjol, Lapas Banda Naira Sidak Handphone Petugas - Direktorat Jenderal Pemasyarakatan",
+      "headlineZh": "班达奈拉监狱突击检查职员手机",
+      "summaryZh": "班达奈拉监狱突击检查职员手机，防范网赌与网贷，属机构内部常规执法。",
+      "rationale": "机构内部检查，影响局部",
+      "independentSourceCount": 2,
+      "domains": [
+        "ditjenpas.go.id",
+        "kompasiana.com"
+      ],
+      "hasPrimarySource": false,
+      "articleIds": [
+        "83692dda18b2c2ff",
+        "d88468290889018d"
+      ],
+      "articles": [
+        {
+          "title": "Cegah Judi Online dan Pinjol, Lapas Banda Naira Sidak Handphone Petugas - Direktorat Jenderal Pemasyarakatan",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3JRSTViSnpZR1VILU9VaEFYdFVJTjViNHlxNHZ4cm9JSXo2eUZoWlpJQ1RmaEs0TXd4c0E4ZWNwLTNlZFowX0FJZElfSVp1eUROWmI5YUtkZFJndHN3ZXJNbmxCTWw0UXRxVmN3YmtwdW1PVkw0eWVqLWZ0TlE5N0U5RVpscEpjRmF1ZVFUc3JUSERQX0xSTXlwTzBvZHc?oc=5"
+        },
+        {
+          "title": "Cegah Judi Online dan Pinjol, Lapas Bandanaira Sidak Handphone Petugas - Kompasiana.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQzZEc0ZXVHZRM3haUE9ZRHNBOHdTXzZIWlVCbW9FZFFLYjZJd2o0WElGRGwwNl8xSXJiX3RjeHk5WVFYcVpab244RWMzZGgyMGtzM1BBUy1lWDlGVGI3VzFMem14THFLLUxnSWs3ZEo3MmE4SEZCSUhpNFU3TWlUaE5CUmlRS20zNVVCUklyRFBDT3NGWm5ua3NIbjN0YlZuU3E2V2VwM1JwR0d2dlNZaUo4dUlnT1pjMTRtOG0zMkZVVVRyR3hzR3k3YnIwRzh6b21JT2hYQURCbTlIN280ZnNETQ?oc=5"
+        }
+      ],
+      "bodyBackedSourceCount": 2,
+      "veracity": "confirmed",
+      "watchedEntity": false,
+      "machineClassified": true,
+      "social": {
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
+        "platforms": []
+      }
+    },
+    {
+      "id": "llm-243c38750436",
       "eventType": "credit_quality_stress",
       "severity": 0.55,
-      "entities": [],
+      "entities": [
+        "Pindar"
+      ],
       "headline": "Utang Pindar Tembus Rp106 Triliun Saat Kredit Macet Naik - https://www.suaralandak.co.id/",
-      "headlineZh": "Pindar债务达106万亿坏账上升",
-      "summaryZh": "报道称Pindar未偿债务达106万亿盾且不良贷款上升，反映资产质量承压。",
-      "rationale": "资产质量数据，值得记录",
+      "headlineZh": "网贷余额破106万亿盾坏账上升",
+      "summaryZh": "报道称网贷未偿余额突破106万亿盾同时坏账上升，反映资产质量承压。",
+      "rationale": "资产质量数据，待核实",
       "independentSourceCount": 1,
       "domains": [
         "suaralandak.co.id"
@@ -246,119 +585,41 @@
       "watchedEntity": false,
       "machineClassified": true,
       "social": {
-        "status": "no_entities",
-        "mentionCount": null,
-        "negativeShare": null,
+        "status": "ok",
+        "mentionCount": 0,
+        "negativeShare": 0.0,
         "platforms": []
-      }
-    },
-    {
-      "id": "llm-ffa4ada6c3ac",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK"
-      ],
-      "headline": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-      "headlineZh": "辟谣：OJK未对网贷违约者豁免",
-      "summaryZh": "警方辟谣网传OJK对网贷违约客户实施债务豁免，此前传闻不实。",
-      "rationale": "官方辟谣，须留痕",
-      "independentSourceCount": 1,
-      "domains": [
-        "tribratanews.polri.go.id"
-      ],
-      "hasPrimarySource": true,
-      "articleIds": [
-        "482c6f5cc6e4838f"
-      ],
-      "articles": [
-        {
-          "title": "[HOAKS] OJK Lakukan Pemutihan Nasabah Pinjol Gagal Bayar - Tribratanews",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHNGWFVteEhuMUFxaTBkOWZGMFpoOEE0dW5uZTZBQjdIM05LQUtpUXhiRXVDSVJJOTQ5elFjbXI4LXRNNjNHdTBuTi1aN1JGVDZNNzhvS1M0ODh2cUVPV0RtblFEMlhNamZlbW9DQkQ1eFlPeWVmZ0tGd2lodFo4am1QcnoxaFNoQndWSHdmcnNwTXZuWjJaS1NTbw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "debunked",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
-      },
-      "demotedReason": "debunked"
-    },
-    {
-      "id": "llm-35ddf90117a0",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "OJK",
-        "Mafirion"
-      ],
-      "headline": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-      "headlineZh": "Mafirion要求OJK停运全部网贷",
-      "summaryZh": "Mafirion公开要求OJK停止全部网贷运营而非仅停发新牌照，属公开呼吁。",
-      "rationale": "公开呼吁监管行动，值得记录",
-      "independentSourceCount": 1,
-      "domains": [
-        "rentak.id"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "fd752a8c058b5d1a"
-      ],
-      "articles": [
-        {
-          "title": "Mafirion Desak OJK Hentikan Operasional Seluruh Pinjol, Bukan Cuma Izin Baru - rentak.id",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2VNbE5UTXdhVVBqVmtodW9xRTljdmtxMjdMdkswNzB2UEV0dzRwcl94V210c3huUWFheWlKTnhYNmhfdlplUmRjcWlaZ2l6ZVFBc1RQZUIyQUlQZ2xMV1RGZ1V2MU5hMGN5V3hubUFJOXZZdVVzR0g5eVE2RTdfdXA0VnlKY0l1dmpUUHRjUkQ0SmJYVl9CaVJR?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 1,
-        "negativeShare": 0.0,
-        "platforms": [
-          "youtube"
-        ]
       }
     }
   ],
   "coverage": {
     "successfulChannels": [
       "google_news",
+      "media_rss",
       "google_trends",
       "youtube"
     ],
     "failedOrUnavailableChannels": {
-      "media_rss": "Collector ran successfully but found no relevant records.",
       "gdelt": "HTTP Error 429: Too Many Requests",
       "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 28,
-    "socialItemCount48h": 81
+    "articleCount48h": 42,
+    "socialItemCount48h": 42
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 517,
-    "classifiedCount": 166,
-    "irrelevantDropped": 74,
+    "inputCount": 494,
+    "classifiedCount": 168,
+    "irrelevantDropped": 72,
     "model": "deepseek-chat",
-    "fallbackCount": 277,
+    "fallbackCount": 254,
     "labelCounts": {
-      "NEG": 94,
+      "NEG": 93,
       "MIX": 54,
-      "POS": 18
+      "POS": 21
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
