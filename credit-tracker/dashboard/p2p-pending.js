@@ -1,5 +1,5 @@
 const P2P_PENDING = {
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "players": [
     {
       "name": "AdaKami",
@@ -39,7 +39,7 @@ const P2P_PENDING = {
     },
     {
       "name": "Kredit Pintar",
-      "dataDate": "10/12/2026",
+      "dataDate": "10/0/2027",
       "note": null,
       "disb": 0.653,
       "out": 0.22,
