@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-01T08:55:59.570204+00:00",
+  "generatedAt": "2027-01-02T08:32:03.878769+00:00",
   "summary": {
     "kind": "daily",
-    "title": "【日频异常触发】风险警报｜待确认｜2027-01-01",
+    "title": "【日频异常触发】风险警报｜待确认｜2027-01-02",
     "risk": true,
     "level": "orange",
     "lines": [
       "**为什么收到**\n这是日频扫描触发的额外风险通知；只有风险事件或采集异常时发送，正常日保持静默。",
       "**风险状态**\nPinjol/Pindar 舆情：HIGH_PENDING；制度/政治骤变：AMBER。",
-      "**制度/政治骤变**\n\n🟠 **关键官员更替/清洗｜PLN大规模改组董事会，任命多名新董事**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜三项新规于2027年1月1日生效，涵盖零超载、最低工资等**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜雅加达Transjakarta票价自1月2日起上调至5000印尼盾**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions\n\n🟠 **仓促立法/政策骤变｜Danantara资源出口门户系统正式启用，出口商须注册**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：institutions",
-      "**Pinjol/Pindar 舆情事件**\n\n**泗水小学教师盗用家长数据网贷被捕**\n泗水一名小学教师盗用37名家长数据办理网贷，造成约22亿盾损失，已被警方逮捕，PKB议员要求彻查。\n证据：5个独立来源。",
-      "**已折叠的低证据线索**\n另有 3 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
+      "**制度/政治骤变**\n\n🟠 **市场失序(汇股债)｜印尼盾走弱，政府准备投放10万吨廉价大豆以稳定市场**\n严重度 0.55｜1个独立来源（cnnindonesia.com）｜影响支柱：currency",
+      "**Pinjol/Pindar 舆情事件**\n\n**泗水教师盗用家长数据办网贷被立案**\n泗水一名小学教师涉嫌盗用学生家长数据办理网贷，37人报案损失约22亿盾，已被列为嫌疑人，议员要求彻查。\n证据：4个独立来源。",
+      "**已折叠的低证据线索**\n另有 1 条命中关键词但只有单一来源、且无原始来源的条目（多为科普提醒或个人转述），未逐条列出。需要时在 `daily-credit-alert-pending.json` 的 `lowEvidenceLeads` 查阅。",
       "**需要你决定什么**\n风险事件请确认：①确认留痕并纳入周评证据；②降级为观察；③驳回。若是采集异常，请检查工作流并重新运行。日频事件本身不改分；每周三的自动周更会逐条核实后再决定是否计分。"
     ],
     "reviewUrl": "https://github.com/The-Wage-Slaves/indonesia-credit-and-social-tracker/tree/bot/daily-risk-alerts/stability-monitor/data/daily-events",
-    "decisionId": "daily:2027-01-01:high_pending:amber:success"
+    "decisionId": "daily:2027-01-02:high_pending:amber:success"
   },
   "feishu": "sent"
 }

@@ -1,75 +1,69 @@
 {
   "schemaVersion": 1,
   "status": "pending-human-review",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "level": "high_pending",
   "signals": {
-    "newsDailyVolumeRisk": 35.4,
-    "socialDailyVolumeRisk": 24.7,
-    "negativeSocialShare": 30.1,
+    "newsDailyVolumeRisk": 34.1,
+    "socialDailyVolumeRisk": 16.3,
+    "negativeSocialShare": 22.6,
     "negativeSocialPlatforms": [
       "youtube"
     ],
     "crossChannelSpike": false
   },
   "notes": {
-    "newsVolume": "today=3; prior-7d median=16.0; robust z=-0.97",
-    "socialVolume": "today=6; prior-7d median=41.0; robust z=-1.69"
+    "newsVolume": "today=6; prior-7d median=17.0; robust z=-1.06",
+    "socialVolume": "today=3; prior-7d median=33.0; robust z=-2.25"
   },
   "verifiedRedEvents": [],
   "highRiskPendingEvents": [
     {
-      "id": "llm-7f2753ed18a2",
+      "id": "llm-ae50f30f18bd",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polri",
-        "Surabaya"
+        "Polrestabes Surabaya",
+        "SD Surabaya",
+        "DPR RI"
       ],
-      "headline": "Gus Abduh PKB: Usut Tuntas Penipuan Rp 2,2 Miliar Berkedok Pinjol oleh Oknum Guru - FPKB DPR RI",
-      "headlineZh": "泗水小学教师盗用家长数据网贷被捕",
-      "summaryZh": "泗水一名小学教师盗用37名家长数据办理网贷，造成约22亿盾损失，已被警方逮捕，PKB议员要求彻查。",
-      "rationale": "警方立案逮捕，具体违法事件",
-      "independentSourceCount": 5,
+      "headline": "Kronologi Oknum Guru di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Suara Surabaya",
+      "headlineZh": "泗水教师盗用家长数据办网贷被立案",
+      "summaryZh": "泗水一名小学教师涉嫌盗用学生家长数据办理网贷，37人报案损失约22亿盾，已被列为嫌疑人，议员要求彻查。",
+      "rationale": "警方立案的欺诈案，有机构介入",
+      "independentSourceCount": 4,
       "domains": [
-        "cnnindonesia.com",
-        "detik.com",
         "fraksipkb.com",
-        "kompas.tv",
-        "surabaya.kompas.com"
+        "pekalongan.suaramerdeka.com",
+        "porosjakarta.com",
+        "suarasurabaya.net"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "e92d75369e2eb5ab",
+        "fa8bbf28d12768b3",
         "b7665d89af000bdd",
-        "17ccc189978bd653",
-        "0047c05141546920",
-        "5a360fd104806080",
-        "18a7efd308f55f9c",
-        "f5467ec75705ca29"
+        "290885445c99462b"
       ],
       "articles": [
+        {
+          "title": "Kronologi Oknum Guru di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Suara Surabaya",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzRQWmE0Q0ZONi1fUkh4emhWRlc4TjBRV19waWFHX29nRURrcmdBeHhQdTIxT1dkdmVSbkZvenJ3WV9WR0FqemNmdnVwX0dxQkgzUWd4NDVOT0RFbFo1SEhVWFU1d1c5YnNnNmtSS0lpbmltMGJPblgzVG9YR3E0cW9FbVF3cnkyclFGWm5UY3NCd2VYeXRCYlptTlprMUpwODZvSlJLWEszRGQ0SU1pNmlKRDZCRmRYdU5kaUpfempaN0dKY2czeVRKN0Y3cXBTLWwybjkwRGJTZw?oc=5"
+        },
+        {
+          "title": "Data Wali Murid Dipakai Pinjol, Guru SD di Surabaya Jadi Tersangka, Polisi Masih Buka Laporan Korban - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1BkQXFYc2lVMEpzZ1lpNXBab2ZtclF5NzlIT0FfZDhRVTUwaFdSUWxQVGtsd0Q0cUFMY0I1ZE5qOUtJd2M5UUtueG1wWnVNdEZSZ2FkdXlpUXFKTXVRNk1paUpGRU00anYtSTFpeFNqMDliWGx0QlZZcGoxOU1JYjBSSU01NHhsaWNNNDJMWlZmdVJWZGhZWnpRRWNQT0pDQ0I5WEN2ZUt6YTJ5TUtzWERzVVF5THVoTGpQaVQ2MllQOU8wdnZTM3pwZ3FPSFljSWVUVDh4WjBwV2FIbW55d3R4TTlFM0k3WkVxbdIB8gFBVV95cUxNdnVpRkk2a081ZUhCMUhxRFBZdmtFeFNuVFZVcmY5ZHI1enkwTlZvSWt2YmxHY0dlOTRQTFB0ZFlWc3ZDMUctOURKX1RwRk9jZ2IxQWFPSlJpZFZneGhXb3ZmWVdMcGM3MExtal9oUTZ5Rm5xTWEwNVMxdDh6YUcwZHprZkZaX0hRdi0xazB3dnYyTTdvazBLOWVSckhNRDVPdVBzVF9xakF3S1k1MnUyMW53YmhteXZkSWdaUmNJSzJmRE92TTB4dWl6NW1vT0lLUnNIYlp6d2VTVmQzTVN6dm8yODh3LWEwUGNhX3pNNUN5QQ?oc=5"
+        },
         {
           "title": "Gus Abduh PKB: Usut Tuntas Penipuan Rp 2,2 Miliar Berkedok Pinjol oleh Oknum Guru - FPKB DPR RI",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLVVkUkMtZm8xQ19GOGhfVUZHeC1nMmRScTdmeTdvOHJlLTFqRU9nbmRWbU5IY3pZUng5Rm1EakxqUF9YbXFiSHJPWVJuOVI2cVYweFdrODN4X2xqcEhlQlNORkU5eWdEYnZLM0tkS3Q1Ul8ycnpGUDVLSlgxYnRWWEUtc3J2UXl2VUEyelR6QzdLcmZuX2JtWnc2S3EzR0ppR0prXzNmenZKTGl4SFJDOG1STlZXRVNC?oc=5"
         },
         {
-          "title": "Guru Pakai Data 37 Wali Murid untuk Pinjol Akhirnya Ditangkap, Kerugian Rp2 Miliar | KOMPAS SIANG - Kompas.tv",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3F3OGRHWGdhTm04SG53Z0J0VFdhVk1qakN6T3VvTFp4RkVxLXdKTnpadEJDUHdUV1h1Y3dxTnJiTGIxRng4enlfT3ZHdy1yWFBXazhseGEzTlFvQ3Fmc19tUnhSTUtMYVRtMEF1X1JUaDk3cEZPVHNwRTJBOFlpRVhjakJXS3YwLXJEdG0xd0NudFB4YTRHM2luRVc4RzhUekNYNkVWTFktdEw5TTVjNmJNemE5dFkzQjJRcF9rTElVZFdHMjcwa2hQNEvSAdIBQVVfeXFMUFlqSEItaHRhMXVqQmF4Q0Y1SUNNLUF1ZW91MTRVRW9WcGRVR2Z4bFJRMFJtZVByNHZzNGdpcWpOYml1MnVRT2ZHOVdCekVjT3NqZkhrUnNHd09tS05OYVl5dGtVRWdFTDlKbG92YkhwX1RsemVDTFVOandoYXpTQWlYc05lUHF6VmQ1VHdpeFhZOGkxbFFzd2UwT3FDSGI1akF6NEFVb202ZjNOaW5ySGxjczFLRzBHSDM1M1Z3MUFjVF9TeGZ6Uk9JYVBhTl90TDRR?oc=5"
-        },
-        {
-          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
-        },
-        {
-          "title": "Guru SD di Surabaya yang Diduga Gunakan Data Wali Murid untuk Pinjol Masih Berstatus PNS - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmlKekNLaC1IdmN1a2VabUNYM1dIMm1mU1p4OEI2ZjdxY0lUbFZIMTFzYnV2VUdTTG9XMXpIUDB2NEpwT3l4ZUl5NHBEczhLQm1uVTVJaDNremRjaU03MC1aNkc1ZjFJNllKbmdvX1d5bGdqekhGVmdNTVBBQ1lfZkNvc3ZLWmxtQlRIZDhZUHJ6THVNMktuZS1NOHBEenlPYnhfd2hkeEEwa09tel9nUm00S1BYY0E0SVQxQ3R6UmxUUFBvdElR?oc=5"
-        },
-        {
-          "title": "Kronologi Guru SD di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Korban Capai Rp 2,2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEpOOUdjbEpPcV9zbk5ONnpHaEFQSlVZR2Y0eFVqekVxZVY1TFRka0FrMmxuVE9CQjZGNXZNblFjVUZweVdGUEM2cmV4UUtVcVBnVzFHWnprSXVpYXZvcHBUV2JlSVhsLU9pSWFoQlBTUnhMR2VPa19WY0NGd2d2R2dqMmVvSzhaNEF0NHlBcFdHM0w2cHBBZWs0NVZEbGxCcGV5WHZ3UHBGN2V0RGV3Q3NPVU1OVXQzOTF1RFpobWVrZjJrbmozVzRSeERnREg4bnhZUQ?oc=5"
+          "title": "Kasus Pinjol Guru SD di Surabaya Rugikan 37 Orang Rp2,2 Miliar, DPR Minta Polisi Usut Data Wali Murid - Poros Jakarta - Poros Jakarta",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWtEWURZY2ctSFFGOEZhc3F0YW1Ubm5qSXY4R2ZVc3BGX3hfRzFucXlQaDdIbGstMzRwWG16ZFhOOXExbXBEMnJncWFEdFFIbmxUaW1VTW84bXhTZDd1RlBtV3pUaDFKdVVORVAtSWRWZ3pBNThjZ3Q0X0h3bUdRN1RqWk5XNzI4S2dVRUZHYkxmTzQ4M3lYRjlJUjN6R0RxSk9KaDExRF9DNnltYXN5d3paWHBQbkkyVlRsa2ZxTi05LXFSWVc4d1FYYncwcmZka0wtcmVVWDJDNGdhZF81aERR0gHnAUFVX3lxTE8wdmRSVjB4ODd3RE5iQkpHeWotc0d0bTc1TzhBUEZTcDQ5UGR4Y2ZEWVRtYjY2WFNpQ3lNd1Q3NU1jXzBLbnFQS3I0NDM0REVLbXZ2SlROMS1mWGIzbkQtQ3lSQTg1b2hxY2FmMDNPMHpWZTlMV3dKbVRvWHFvX1BFVVI1T09pQ3JvVndPU3l5SmtXRXl5MDlsZEhYNkJQUERlQW03WkhpZmVKeUk5U19rSzlvV18yOUFMbEEwbVJCQWdHZF9uTnVfTDJldXA2MkNTV3BoTmdZTkozOGFndE9GeEFXa01Iaw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 6,
+      "bodyBackedSourceCount": 4,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -83,113 +77,28 @@
   ],
   "lowEvidenceLeads": [
     {
-      "id": "llm-13c1d3d6ee22",
-      "eventType": "consumer_harm",
+      "id": "llm-5c4ba7030d7b",
+      "eventType": "credit_quality_stress",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "SIPASTI"
+        "Jawa Timur"
       ],
-      "headline": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
-      "headlineZh": "东爪哇网贷投诉5232件，非法网贷4497件",
-      "summaryZh": "东爪哇 SIPASTI 记录2026年1-10月5232件金融投诉，其中4497件涉非法网贷，OJK提醒民众警惕。",
-      "rationale": "官方投诉数据，具体统计事件",
-      "independentSourceCount": 3,
-      "domains": [
-        "beritalima.com",
-        "kabarindo.com",
-        "kanalsatu.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7447fc43ce22f827",
-        "bdd8f5fbf9207273",
-        "f821fcd443382004"
-      ],
-      "articles": [
-        {
-          "title": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEJ2UGJXdUxuR21CeHVUM0o0N19TUTNoTy1VSWpOd09sLXU2UEpOMHVvVWRfMENkb0Zqb2oya3NEbWVKVjlxVW9VZjN5S0pidkI0NFhDR1BQdi1PSzdlcDNSSmcwVXRkTzJOZ1I0YmdkbnlDWGxDcDFhQTRlM3U0UTJqZVFObHFtc0w2SVdrVEstbnpCNVNtNXF2Q29oYTJ0Z05teFIxYzEwMlFDTWRibE4wZWZMUQ?oc=5"
-        },
-        {
-          "title": "Pinjol Ilegal Dominasi 5.232 Pengaduan di Jatim, OJK Ingatkan Warga Waspada Penipuan Online - Beritalima.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanZkZDlyM0JuYWRkUkZxOGNrbGFsdkw4TFpDQVc1X1FFUGFvRVEyZktzVWpoQm5uUUFfX2tJeWJRVEo5MmFQalJIdm5laUlUOTlVZDlxZHVBNDRvaHlZY1NYMWZzUTBBV3NMRmNZY3VDQW51QVBobzBzNXZWaFFrUUkzWllrTEViWVZmeHRuSTZBUjQ3LVBwdVNQekVwUGN0SkFvQjBjM0dRdUxsRm9KR1B1dFE?oc=5"
-        },
-        {
-          "title": "Tercatat 5.232 Pengaduan Melalui SIPASTI di Jatim pada Januari–Oktober 2026, Termasuk 4.497 Pengaduan Pinjol Ilegal - Kabarindo.com - Kabarindo.com",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMXp6RE01VXFvcno3VXRNOGdpcEJHODM3ekJrQjdSTEgtbGRqR0cxVExWdjREWTJ2dFlJVGViRXJCSGxsSXI1S2NxaG1wakxVeWRtN1VOV1RFaEdsMWpGMDFsckhDakx1SU5oMnpkOUZWMVZleE5lWUpsbmxiSVA0R1ZpTTRFaTlaZ3ZNUmgyTC1NbEFpOXRzazVSZmM1V0YzMnZmZDhjdm5fU1lkaVJWRU81UXhleDU3c0hzTWIxRTgwamI4VVhCYV9NVTNTb3JfWWJKdTZsNXNCd29YWWhKOHpzWnVTRVNRY2JfZnZSbVhka0dYeXfSAfsBQVVfeXFMUHhSakgtOEV3RldVOVEtb2s2andwRkJDVHBURlE5aXlwb2tENXI5blhYTmVjQkRFWGRrbWZONlgyOFVwZEtNN2ZlakM2R0d3NTRvYkJDMFNJZTh3RUtOOHdRZHhSVFdWbmlWcVltZy11SnQtaThfZlJlY0N2a0Y1QTdERDVMUW9Lb0k5b1BIQ210TjBZM1hjaDhxN0JmWmtRREhlX2NLakwxME51YkkzOVVhMU1qUzFBcHhTSkNET0pfS29xaUxXenEyUldQUzBSSXY4Z0RiUmpvbEpCb0MwMlBpTWlqWVpBTVdxWmVCemRURmg1Y3A5SkRWc1k?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-645a69206d46",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "KDM"
-      ],
-      "headline": "Lawan Pinjol, KDM Siapkan Rp1 Triliun untuk Pinjaman Tanpa Bunga - TINTAHIJAU.com",
-      "headlineZh": "KDM准备1万亿盾无息贷款对抗网贷",
-      "summaryZh": "地方官员 KDM 宣布准备1万亿盾无息贷款以对抗网贷，属地方政策表态，尚无官方确认细节。",
-      "rationale": "地方官员公开政策表态",
+      "headline": "Pinjol Warga Jawa Timur Tembus Rp12 Triliun, Risiko Gagal Bayar Melonjak Tajam - Suarajatim.id",
+      "headlineZh": "东爪哇网贷余额达12万亿盾违约风险升",
+      "summaryZh": "报道称东爪哇居民网贷余额达12万亿盾，逾期违约风险显著上升，值得留痕。",
+      "rationale": "资产质量承压报道，待核实",
       "independentSourceCount": 1,
       "domains": [
-        "tintahijau.com"
+        "jatim.suara.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "8c5de0b4901b4b7b"
+        "fee57f5b31885328"
       ],
       "articles": [
         {
-          "title": "Lawan Pinjol, KDM Siapkan Rp1 Triliun untuk Pinjaman Tanpa Bunga - TINTAHIJAU.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1dhTWFxY2gtOFdaRTQta1VzeEFqTk50ZEFHNWdLSGZVYWJaSVN6RVMxZTFYRWNQZ1RVRDdiQmtIeUpPSEJOWDR4a0dXa1ZBLU9KZzFVV2UzekVFa2tfVVJ0RGExTkx1bWhmVFdtNXA2cC1VR29qMUhfUmxkbnJNUGNtejNhZU1OcFpPLWdmVUpfem84Nk16cnZpSlgyXzVlZVZEUk1kaw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-7bc36c730a59",
-      "eventType": "consumer_harm",
-      "severity": 0.9,
-      "entities": [
-        "Lapas Siak"
-      ],
-      "headline": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
-      "headlineZh": "Siak监狱职员疑因网贷自杀",
-      "summaryZh": "Siak 监狱一名职员疑似因网贷压力自杀，生前曾给母亲发 WhatsApp，属致死案件待证实。",
-      "rationale": "致死案件，具体事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "regional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a95877b9ffb4f060"
-      ],
-      "articles": [
-        {
-          "title": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE1BRGxCeF82eG4wLU5hLVJWeVJTUnh0alNxVW1zTDdCSXZQNDhtNmlGeUVRZFZ2aFFlREVkYlY5cVV2OFZpOGJPM2pUX2kybUt3Wm9kSVZQOEtQVmlCbTllSjdrM0pqcDU4UXlKSlNWLTRvcDJGS3dlN09rd1JvU2pkdVFlWTRpMnkzQ1B3RUtYOWc4eVFuMmhPeFlmNDU0c0xHT3U1RjBiMFhmNHRlVFUzd0JXTEVsRVVYNg?oc=5"
+          "title": "Pinjol Warga Jawa Timur Tembus Rp12 Triliun, Risiko Gagal Bayar Melonjak Tajam - Suarajatim.id",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW9ZUk8xZ3d3ZkFIOGpsb2YxWFlGLUdvSlBpdXAyVDdJX2EycVFUMjN2dU9RSXBaSzA1WmI2NEFOQkljejVHQTZ5dVBIR3piOG1hRzdYYmZGbTMzbkZITGc1bEFZOUQxRVJqeEtVMWljLWg5eXpWSlUxcFYyTHpkWnl1NGg1ODlSZENfcTNSbzcxSks5b2h4Yy1LYzN4eFphNzFoc2hsZmJwV3RwMmUyaUNJY0ZlSmlhYTZBVUFsdklwQdIBxwFBVV95cUxNWF9HOVJLblFtYWpSTG52aVYycGRUa1UzcE9tV0d0b29WbE82MDVBSDQ1cDdaZEtTbHBJcnJIMXNjVUt2Q1Npc2YteS1tZkZMbFgyb0FoLWQydWxaOTQxOWpURFYxdHJobDJ2aFhIY1dLQWlDU1F4eFNFTTlzUEVTTjNhM1pNQ0Rnanpmcm5XQl9MYlpLczRhM0RWV241TVowUVlxMWQ0ZjVjOVF6VGViWVlEOUt3dWJxMk5RZTh1LUtpcE9OXy0w?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -208,68 +117,63 @@
   "eventAdjudication": {
     "method": "deepseek_credit_event_v1",
     "status": "ok",
-    "candidateCount": 16,
-    "eventGroupCount": 4,
-    "rejectedNonEvents": 5,
+    "candidateCount": 13,
+    "eventGroupCount": 2,
+    "rejectedNonEvents": 8,
     "unassignedCount": 0,
     "articleBodyStatus": {
-      "ok": 16
+      "ok": 12,
+      "fetch_failed": 1
     },
     "socialCrossCheck": "applied"
   },
   "events": [
     {
-      "id": "llm-7f2753ed18a2",
+      "id": "llm-ae50f30f18bd",
       "eventType": "fraud_or_illegal_practice",
       "severity": 0.75,
       "entities": [
-        "Polri",
-        "Surabaya"
+        "Polrestabes Surabaya",
+        "SD Surabaya",
+        "DPR RI"
       ],
-      "headline": "Gus Abduh PKB: Usut Tuntas Penipuan Rp 2,2 Miliar Berkedok Pinjol oleh Oknum Guru - FPKB DPR RI",
-      "headlineZh": "泗水小学教师盗用家长数据网贷被捕",
-      "summaryZh": "泗水一名小学教师盗用37名家长数据办理网贷，造成约22亿盾损失，已被警方逮捕，PKB议员要求彻查。",
-      "rationale": "警方立案逮捕，具体违法事件",
-      "independentSourceCount": 5,
+      "headline": "Kronologi Oknum Guru di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Suara Surabaya",
+      "headlineZh": "泗水教师盗用家长数据办网贷被立案",
+      "summaryZh": "泗水一名小学教师涉嫌盗用学生家长数据办理网贷，37人报案损失约22亿盾，已被列为嫌疑人，议员要求彻查。",
+      "rationale": "警方立案的欺诈案，有机构介入",
+      "independentSourceCount": 4,
       "domains": [
-        "cnnindonesia.com",
-        "detik.com",
         "fraksipkb.com",
-        "kompas.tv",
-        "surabaya.kompas.com"
+        "pekalongan.suaramerdeka.com",
+        "porosjakarta.com",
+        "suarasurabaya.net"
       ],
       "hasPrimarySource": false,
       "articleIds": [
+        "e92d75369e2eb5ab",
+        "fa8bbf28d12768b3",
         "b7665d89af000bdd",
-        "17ccc189978bd653",
-        "0047c05141546920",
-        "5a360fd104806080",
-        "18a7efd308f55f9c",
-        "f5467ec75705ca29"
+        "290885445c99462b"
       ],
       "articles": [
+        {
+          "title": "Kronologi Oknum Guru di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Capai Rp2 Miliar - Suara Surabaya",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzRQWmE0Q0ZONi1fUkh4emhWRlc4TjBRV19waWFHX29nRURrcmdBeHhQdTIxT1dkdmVSbkZvenJ3WV9WR0FqemNmdnVwX0dxQkgzUWd4NDVOT0RFbFo1SEhVWFU1d1c5YnNnNmtSS0lpbmltMGJPblgzVG9YR3E0cW9FbVF3cnkyclFGWm5UY3NCd2VYeXRCYlptTlprMUpwODZvSlJLWEszRGQ0SU1pNmlKRDZCRmRYdU5kaUpfempaN0dKY2czeVRKN0Y3cXBTLWwybjkwRGJTZw?oc=5"
+        },
+        {
+          "title": "Data Wali Murid Dipakai Pinjol, Guru SD di Surabaya Jadi Tersangka, Polisi Masih Buka Laporan Korban - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1BkQXFYc2lVMEpzZ1lpNXBab2ZtclF5NzlIT0FfZDhRVTUwaFdSUWxQVGtsd0Q0cUFMY0I1ZE5qOUtJd2M5UUtueG1wWnVNdEZSZ2FkdXlpUXFKTXVRNk1paUpGRU00anYtSTFpeFNqMDliWGx0QlZZcGoxOU1JYjBSSU01NHhsaWNNNDJMWlZmdVJWZGhZWnpRRWNQT0pDQ0I5WEN2ZUt6YTJ5TUtzWERzVVF5THVoTGpQaVQ2MllQOU8wdnZTM3pwZ3FPSFljSWVUVDh4WjBwV2FIbW55d3R4TTlFM0k3WkVxbdIB8gFBVV95cUxNdnVpRkk2a081ZUhCMUhxRFBZdmtFeFNuVFZVcmY5ZHI1enkwTlZvSWt2YmxHY0dlOTRQTFB0ZFlWc3ZDMUctOURKX1RwRk9jZ2IxQWFPSlJpZFZneGhXb3ZmWVdMcGM3MExtal9oUTZ5Rm5xTWEwNVMxdDh6YUcwZHprZkZaX0hRdi0xazB3dnYyTTdvazBLOWVSckhNRDVPdVBzVF9xakF3S1k1MnUyMW53YmhteXZkSWdaUmNJSzJmRE92TTB4dWl6NW1vT0lLUnNIYlp6d2VTVmQzTVN6dm8yODh3LWEwUGNhX3pNNUN5QQ?oc=5"
+        },
         {
           "title": "Gus Abduh PKB: Usut Tuntas Penipuan Rp 2,2 Miliar Berkedok Pinjol oleh Oknum Guru - FPKB DPR RI",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLVVkUkMtZm8xQ19GOGhfVUZHeC1nMmRScTdmeTdvOHJlLTFqRU9nbmRWbU5IY3pZUng5Rm1EakxqUF9YbXFiSHJPWVJuOVI2cVYweFdrODN4X2xqcEhlQlNORkU5eWdEYnZLM0tkS3Q1Ul8ycnpGUDVLSlgxYnRWWEUtc3J2UXl2VUEyelR6QzdLcmZuX2JtWnc2S3EzR0ppR0prXzNmenZKTGl4SFJDOG1STlZXRVNC?oc=5"
         },
         {
-          "title": "Guru Pakai Data 37 Wali Murid untuk Pinjol Akhirnya Ditangkap, Kerugian Rp2 Miliar | KOMPAS SIANG - Kompas.tv",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3F3OGRHWGdhTm04SG53Z0J0VFdhVk1qakN6T3VvTFp4RkVxLXdKTnpadEJDUHdUV1h1Y3dxTnJiTGIxRng4enlfT3ZHdy1yWFBXazhseGEzTlFvQ3Fmc19tUnhSTUtMYVRtMEF1X1JUaDk3cEZPVHNwRTJBOFlpRVhjakJXS3YwLXJEdG0xd0NudFB4YTRHM2luRVc4RzhUekNYNkVWTFktdEw5TTVjNmJNemE5dFkzQjJRcF9rTElVZFdHMjcwa2hQNEvSAdIBQVVfeXFMUFlqSEItaHRhMXVqQmF4Q0Y1SUNNLUF1ZW91MTRVRW9WcGRVR2Z4bFJRMFJtZVByNHZzNGdpcWpOYml1MnVRT2ZHOVdCekVjT3NqZkhrUnNHd09tS05OYVl5dGtVRWdFTDlKbG92YkhwX1RsemVDTFVOandoYXpTQWlYc05lUHF6VmQ1VHdpeFhZOGkxbFFzd2UwT3FDSGI1akF6NEFVb202ZjNOaW5ySGxjczFLRzBHSDM1M1Z3MUFjVF9TeGZ6Uk9JYVBhTl90TDRR?oc=5"
-        },
-        {
-          "title": "Guru SD Surabaya Pakai Data Wali Murid Buat Pinjol, Kuras Duit Rp2 M - CNN Indonesia",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
-        },
-        {
-          "title": "Guru SD di Surabaya yang Diduga Gunakan Data Wali Murid untuk Pinjol Masih Berstatus PNS - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmlKekNLaC1IdmN1a2VabUNYM1dIMm1mU1p4OEI2ZjdxY0lUbFZIMTFzYnV2VUdTTG9XMXpIUDB2NEpwT3l4ZUl5NHBEczhLQm1uVTVJaDNremRjaU03MC1aNkc1ZjFJNllKbmdvX1d5bGdqekhGVmdNTVBBQ1lfZkNvc3ZLWmxtQlRIZDhZUHJ6THVNMktuZS1NOHBEenlPYnhfd2hkeEEwa09tel9nUm00S1BYY0E0SVQxQ3R6UmxUUFBvdElR?oc=5"
-        },
-        {
-          "title": "Kronologi Guru SD di Surabaya Gunakan Data Wali Murid untuk Pinjol, Kerugian Korban Capai Rp 2,2 Miliar - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEpOOUdjbEpPcV9zbk5ONnpHaEFQSlVZR2Y0eFVqekVxZVY1TFRka0FrMmxuVE9CQjZGNXZNblFjVUZweVdGUEM2cmV4UUtVcVBnVzFHWnprSXVpYXZvcHBUV2JlSVhsLU9pSWFoQlBTUnhMR2VPa19WY0NGd2d2R2dqMmVvSzhaNEF0NHlBcFdHM0w2cHBBZWs0NVZEbGxCcGV5WHZ3UHBGN2V0RGV3Q3NPVU1OVXQzOTF1RFpobWVrZjJrbmozVzRSeERnREg4bnhZUQ?oc=5"
+          "title": "Kasus Pinjol Guru SD di Surabaya Rugikan 37 Orang Rp2,2 Miliar, DPR Minta Polisi Usut Data Wali Murid - Poros Jakarta - Poros Jakarta",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWtEWURZY2ctSFFGOEZhc3F0YW1Ubm5qSXY4R2ZVc3BGX3hfRzFucXlQaDdIbGstMzRwWG16ZFhOOXExbXBEMnJncWFEdFFIbmxUaW1VTW84bXhTZDd1RlBtV3pUaDFKdVVORVAtSWRWZ3pBNThjZ3Q0X0h3bUdRN1RqWk5XNzI4S2dVRUZHYkxmTzQ4M3lYRjlJUjN6R0RxSk9KaDExRF9DNnltYXN5d3paWHBQbkkyVlRsa2ZxTi05LXFSWVc4d1FYYncwcmZka0wtcmVVWDJDNGdhZF81aERR0gHnAUFVX3lxTE8wdmRSVjB4ODd3RE5iQkpHeWotc0d0bTc1TzhBUEZTcDQ5UGR4Y2ZEWVRtYjY2WFNpQ3lNd1Q3NU1jXzBLbnFQS3I0NDM0REVLbXZ2SlROMS1mWGIzbkQtQ3lSQTg1b2hxY2FmMDNPMHpWZTlMV3dKbVRvWHFvX1BFVVI1T09pQ3JvVndPU3l5SmtXRXl5MDlsZEhYNkJQUERlQW03WkhpZmVKeUk5U19rSzlvV18yOUFMbEEwbVJCQWdHZF9uTnVfTDJldXA2MkNTV3BoTmdZTkozOGFndE9GeEFXa01Iaw?oc=5"
         }
       ],
-      "bodyBackedSourceCount": 6,
+      "bodyBackedSourceCount": 4,
       "veracity": "confirmed",
       "watchedEntity": false,
       "machineClassified": true,
@@ -281,113 +185,28 @@
       }
     },
     {
-      "id": "llm-13c1d3d6ee22",
-      "eventType": "consumer_harm",
+      "id": "llm-5c4ba7030d7b",
+      "eventType": "credit_quality_stress",
       "severity": 0.55,
       "entities": [
-        "OJK",
-        "SIPASTI"
+        "Jawa Timur"
       ],
-      "headline": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
-      "headlineZh": "东爪哇网贷投诉5232件，非法网贷4497件",
-      "summaryZh": "东爪哇 SIPASTI 记录2026年1-10月5232件金融投诉，其中4497件涉非法网贷，OJK提醒民众警惕。",
-      "rationale": "官方投诉数据，具体统计事件",
-      "independentSourceCount": 3,
-      "domains": [
-        "beritalima.com",
-        "kabarindo.com",
-        "kanalsatu.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "7447fc43ce22f827",
-        "bdd8f5fbf9207273",
-        "f821fcd443382004"
-      ],
-      "articles": [
-        {
-          "title": "Jatim Masuk Lima Besar Aduan Keuangan Ilegal, Pinjol dan Investasi Bodong Marak - kanalsatu.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEJ2UGJXdUxuR21CeHVUM0o0N19TUTNoTy1VSWpOd09sLXU2UEpOMHVvVWRfMENkb0Zqb2oya3NEbWVKVjlxVW9VZjN5S0pidkI0NFhDR1BQdi1PSzdlcDNSSmcwVXRkTzJOZ1I0YmdkbnlDWGxDcDFhQTRlM3U0UTJqZVFObHFtc0w2SVdrVEstbnpCNVNtNXF2Q29oYTJ0Z05teFIxYzEwMlFDTWRibE4wZWZMUQ?oc=5"
-        },
-        {
-          "title": "Pinjol Ilegal Dominasi 5.232 Pengaduan di Jatim, OJK Ingatkan Warga Waspada Penipuan Online - Beritalima.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanZkZDlyM0JuYWRkUkZxOGNrbGFsdkw4TFpDQVc1X1FFUGFvRVEyZktzVWpoQm5uUUFfX2tJeWJRVEo5MmFQalJIdm5laUlUOTlVZDlxZHVBNDRvaHlZY1NYMWZzUTBBV3NMRmNZY3VDQW51QVBobzBzNXZWaFFrUUkzWllrTEViWVZmeHRuSTZBUjQ3LVBwdVNQekVwUGN0SkFvQjBjM0dRdUxsRm9KR1B1dFE?oc=5"
-        },
-        {
-          "title": "Tercatat 5.232 Pengaduan Melalui SIPASTI di Jatim pada Januari–Oktober 2026, Termasuk 4.497 Pengaduan Pinjol Ilegal - Kabarindo.com - Kabarindo.com",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMXp6RE01VXFvcno3VXRNOGdpcEJHODM3ekJrQjdSTEgtbGRqR0cxVExWdjREWTJ2dFlJVGViRXJCSGxsSXI1S2NxaG1wakxVeWRtN1VOV1RFaEdsMWpGMDFsckhDakx1SU5oMnpkOUZWMVZleE5lWUpsbmxiSVA0R1ZpTTRFaTlaZ3ZNUmgyTC1NbEFpOXRzazVSZmM1V0YzMnZmZDhjdm5fU1lkaVJWRU81UXhleDU3c0hzTWIxRTgwamI4VVhCYV9NVTNTb3JfWWJKdTZsNXNCd29YWWhKOHpzWnVTRVNRY2JfZnZSbVhka0dYeXfSAfsBQVVfeXFMUHhSakgtOEV3RldVOVEtb2s2andwRkJDVHBURlE5aXlwb2tENXI5blhYTmVjQkRFWGRrbWZONlgyOFVwZEtNN2ZlakM2R0d3NTRvYkJDMFNJZTh3RUtOOHdRZHhSVFdWbmlWcVltZy11SnQtaThfZlJlY0N2a0Y1QTdERDVMUW9Lb0k5b1BIQ210TjBZM1hjaDhxN0JmWmtRREhlX2NLakwxME51YkkzOVVhMU1qUzFBcHhTSkNET0pfS29xaUxXenEyUldQUzBSSXY4Z0RiUmpvbEpCb0MwMlBpTWlqWVpBTVdxWmVCemRURmg1Y3A5SkRWc1k?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 3,
-      "veracity": "confirmed",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-645a69206d46",
-      "eventType": "regulatory_action",
-      "severity": 0.55,
-      "entities": [
-        "KDM"
-      ],
-      "headline": "Lawan Pinjol, KDM Siapkan Rp1 Triliun untuk Pinjaman Tanpa Bunga - TINTAHIJAU.com",
-      "headlineZh": "KDM准备1万亿盾无息贷款对抗网贷",
-      "summaryZh": "地方官员 KDM 宣布准备1万亿盾无息贷款以对抗网贷，属地方政策表态，尚无官方确认细节。",
-      "rationale": "地方官员公开政策表态",
+      "headline": "Pinjol Warga Jawa Timur Tembus Rp12 Triliun, Risiko Gagal Bayar Melonjak Tajam - Suarajatim.id",
+      "headlineZh": "东爪哇网贷余额达12万亿盾违约风险升",
+      "summaryZh": "报道称东爪哇居民网贷余额达12万亿盾，逾期违约风险显著上升，值得留痕。",
+      "rationale": "资产质量承压报道，待核实",
       "independentSourceCount": 1,
       "domains": [
-        "tintahijau.com"
+        "jatim.suara.com"
       ],
       "hasPrimarySource": false,
       "articleIds": [
-        "8c5de0b4901b4b7b"
+        "fee57f5b31885328"
       ],
       "articles": [
         {
-          "title": "Lawan Pinjol, KDM Siapkan Rp1 Triliun untuk Pinjaman Tanpa Bunga - TINTAHIJAU.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1dhTWFxY2gtOFdaRTQta1VzeEFqTk50ZEFHNWdLSGZVYWJaSVN6RVMxZTFYRWNQZ1RVRDdiQmtIeUpPSEJOWDR4a0dXa1ZBLU9KZzFVV2UzekVFa2tfVVJ0RGExTkx1bWhmVFdtNXA2cC1VR29qMUhfUmxkbnJNUGNtejNhZU1OcFpPLWdmVUpfem84Nk16cnZpSlgyXzVlZVZEUk1kaw?oc=5"
-        }
-      ],
-      "bodyBackedSourceCount": 1,
-      "veracity": "unverified",
-      "watchedEntity": false,
-      "machineClassified": true,
-      "social": {
-        "status": "ok",
-        "mentionCount": 0,
-        "negativeShare": 0.0,
-        "platforms": []
-      }
-    },
-    {
-      "id": "llm-7bc36c730a59",
-      "eventType": "consumer_harm",
-      "severity": 0.9,
-      "entities": [
-        "Lapas Siak"
-      ],
-      "headline": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
-      "headlineZh": "Siak监狱职员疑因网贷自杀",
-      "summaryZh": "Siak 监狱一名职员疑似因网贷压力自杀，生前曾给母亲发 WhatsApp，属致死案件待证实。",
-      "rationale": "致死案件，具体事件",
-      "independentSourceCount": 1,
-      "domains": [
-        "regional.kompas.com"
-      ],
-      "hasPrimarySource": false,
-      "articleIds": [
-        "a95877b9ffb4f060"
-      ],
-      "articles": [
-        {
-          "title": "Pegawai Lapas Siak Diduga Akhiri Hidup karena Pinjol, Sempat WA Ibu - Kompas.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE1BRGxCeF82eG4wLU5hLVJWeVJTUnh0alNxVW1zTDdCSXZQNDhtNmlGeUVRZFZ2aFFlREVkYlY5cVV2OFZpOGJPM2pUX2kybUt3Wm9kSVZQOEtQVmlCbTllSjdrM0pqcDU4UXlKSlNWLTRvcDJGS3dlN09rd1JvU2pkdVFlWTRpMnkzQ1B3RUtYOWc4eVFuMmhPeFlmNDU0c0xHT3U1RjBiMFhmNHRlVFUzd0JXTEVsRVVYNg?oc=5"
+          "title": "Pinjol Warga Jawa Timur Tembus Rp12 Triliun, Risiko Gagal Bayar Melonjak Tajam - Suarajatim.id",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW9ZUk8xZ3d3ZkFIOGpsb2YxWFlGLUdvSlBpdXAyVDdJX2EycVFUMjN2dU9RSXBaSzA1WmI2NEFOQkljejVHQTZ5dVBIR3piOG1hRzdYYmZGbTMzbkZITGc1bEFZOUQxRVJqeEtVMWljLWg5eXpWSlUxcFYyTHpkWnl1NGg1ODlSZENfcTNSbzcxSks5b2h4Yy1LYzN4eFphNzFoc2hsZmJwV3RwMmUyaUNJY0ZlSmlhYTZBVUFsdklwQdIBxwFBVV95cUxNWF9HOVJLblFtYWpSTG52aVYycGRUa1UzcE9tV0d0b29WbE82MDVBSDQ1cDdaZEtTbHBJcnJIMXNjVUt2Q1Npc2YteS1tZkZMbFgyb0FoLWQydWxaOTQxOWpURFYxdHJobDJ2aFhIY1dLQWlDU1F4eFNFTTlzUEVTTjNhM1pNQ0Rnanpmcm5XQl9MYlpLczRhM0RWV241TVowUVlxMWQ0ZjVjOVF6VGViWVlEOUt3dWJxMk5RZTh1LUtpcE9OXy0w?oc=5"
         }
       ],
       "bodyBackedSourceCount": 1,
@@ -410,26 +229,26 @@
     ],
     "failedOrUnavailableChannels": {
       "media_rss": "Collector ran successfully but found no relevant records.",
-      "gdelt": "HTTP Error 429: Too Many Requests",
+      "gdelt": "'timeline'",
       "kaskus": "Kaskus hot_threads unavailable after retries: HTTP Error 429: Too Many Requests",
       "reddit": "Reddit searches failed: indonesia: HTTP Error 403: Blocked | finansial: HTTP Error 403: Blocked",
       "x": "X_BEARER_TOKEN is not configured"
     },
-    "articleCount48h": 19,
-    "socialItemCount48h": 17
+    "articleCount48h": 16,
+    "socialItemCount48h": 19
   },
   "socialClassifier": {
     "method": "deepseek_credit_social_v1",
     "status": "ok",
-    "inputCount": 508,
-    "classifiedCount": 176,
-    "irrelevantDropped": 64,
+    "inputCount": 525,
+    "classifiedCount": 180,
+    "irrelevantDropped": 60,
     "model": "deepseek-chat",
-    "fallbackCount": 268,
+    "fallbackCount": 285,
     "labelCounts": {
-      "NEG": 101,
-      "MIX": 53,
-      "POS": 22
+      "NEG": 108,
+      "MIX": 48,
+      "POS": 24
     }
   },
   "rule": "Keyword matching only selects candidates. An LLM reads the fetched article body, decides whether each item is a concrete event (rejecting advisories, opinion and personal anecdotes), and groups reports of the same event so independent-source counts are real. Red requires an alertable type, severity>=0.75, corroboration (>=2 independent sources or a primary source) and >=3 matching social mentions. Without the social echo the same evidence stays high-risk pending. Everything else is a low-evidence lead that is recorded but never pushed. Acknowledged event ids are suppressed. If adjudication cannot run, the day is reported as degraded rather than normal.",
